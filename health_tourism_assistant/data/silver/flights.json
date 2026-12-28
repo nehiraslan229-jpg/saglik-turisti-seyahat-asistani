@@ -1,0 +1,3002 @@
+[
+  {
+    "flight_id": "FLT-00001",
+    "trip_id": "TRP-00001",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-02-17 16:00",
+    "delay_minutes": "29",
+    "flight_cost_eur": "455.12"
+  },
+  {
+    "flight_id": "FLT-00002",
+    "trip_id": "TRP-00002",
+    "origin_country": "Hollanda",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-11-14 18:00",
+    "delay_minutes": "42",
+    "flight_cost_eur": "632.32"
+  },
+  {
+    "flight_id": "FLT-00003",
+    "trip_id": "TRP-00003",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-05-14 12:00",
+    "delay_minutes": "108",
+    "flight_cost_eur": "329.05"
+  },
+  {
+    "flight_id": "FLT-00004",
+    "trip_id": "TRP-00004",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-01-04 11:00",
+    "delay_minutes": "33",
+    "flight_cost_eur": "875.22"
+  },
+  {
+    "flight_id": "FLT-00005",
+    "trip_id": "TRP-00005",
+    "origin_country": "BAE",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-18 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "605.12"
+  },
+  {
+    "flight_id": "FLT-00006",
+    "trip_id": "TRP-00006",
+    "origin_country": "Rusya",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-04-25 10:00",
+    "delay_minutes": "90",
+    "flight_cost_eur": "1342.15"
+  },
+  {
+    "flight_id": "FLT-00007",
+    "trip_id": "TRP-00007",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-02-04 11:00",
+    "delay_minutes": "33",
+    "flight_cost_eur": "1082.57"
+  },
+  {
+    "flight_id": "FLT-00008",
+    "trip_id": "TRP-00008",
+    "origin_country": "İtalya",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-08-24 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "288.99"
+  },
+  {
+    "flight_id": "FLT-00009",
+    "trip_id": "TRP-00009",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-11-07 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "604.64"
+  },
+  {
+    "flight_id": "FLT-00010",
+    "trip_id": "TRP-00010",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-03 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "854.48"
+  },
+  {
+    "flight_id": "FLT-00011",
+    "trip_id": "TRP-00011",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-02-24 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "385.83"
+  },
+  {
+    "flight_id": "FLT-00012",
+    "trip_id": "TRP-00012",
+    "origin_country": "Hollanda",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-11-24 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "315.59"
+  },
+  {
+    "flight_id": "FLT-00013",
+    "trip_id": "TRP-00013",
+    "origin_country": "İtalya",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-02-26 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "299.04"
+  },
+  {
+    "flight_id": "FLT-00014",
+    "trip_id": "TRP-00014",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-10-20 11:00",
+    "delay_minutes": "23",
+    "flight_cost_eur": "1014.25"
+  },
+  {
+    "flight_id": "FLT-00015",
+    "trip_id": "TRP-00015",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-04-02 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1127.04"
+  },
+  {
+    "flight_id": "FLT-00016",
+    "trip_id": "TRP-00016",
+    "origin_country": "BAE",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-17 17:00",
+    "delay_minutes": "179",
+    "flight_cost_eur": "595.3"
+  },
+  {
+    "flight_id": "FLT-00017",
+    "trip_id": "TRP-00017",
+    "origin_country": "BAE",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-15 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "610.49"
+  },
+  {
+    "flight_id": "FLT-00018",
+    "trip_id": "TRP-00018",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-16 14:00",
+    "delay_minutes": "60",
+    "flight_cost_eur": "375.63"
+  },
+  {
+    "flight_id": "FLT-00019",
+    "trip_id": "TRP-00019",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-10-13 13:00",
+    "delay_minutes": "15",
+    "flight_cost_eur": "333.35"
+  },
+  {
+    "flight_id": "FLT-00020",
+    "trip_id": "TRP-00020",
+    "origin_country": "BAE",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-07-24 18:00",
+    "delay_minutes": "160",
+    "flight_cost_eur": "1174.88"
+  },
+  {
+    "flight_id": "FLT-00021",
+    "trip_id": "TRP-00021",
+    "origin_country": "BAE",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-10-27 10:00",
+    "delay_minutes": "11",
+    "flight_cost_eur": "535.26"
+  },
+  {
+    "flight_id": "FLT-00022",
+    "trip_id": "TRP-00022",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-11-21 10:00",
+    "delay_minutes": "36",
+    "flight_cost_eur": "346.35"
+  },
+  {
+    "flight_id": "FLT-00023",
+    "trip_id": "TRP-00023",
+    "origin_country": "Polonya",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-04-06 17:00",
+    "delay_minutes": "30",
+    "flight_cost_eur": "302.43"
+  },
+  {
+    "flight_id": "FLT-00024",
+    "trip_id": "TRP-00024",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-04-08 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "354.26"
+  },
+  {
+    "flight_id": "FLT-00025",
+    "trip_id": "TRP-00025",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-07-21 10:00",
+    "delay_minutes": "38",
+    "flight_cost_eur": "364.22"
+  },
+  {
+    "flight_id": "FLT-00026",
+    "trip_id": "TRP-00026",
+    "origin_country": "BAE",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-04-11 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1027.24"
+  },
+  {
+    "flight_id": "FLT-00027",
+    "trip_id": "TRP-00027",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-09-16 15:00",
+    "delay_minutes": "40",
+    "flight_cost_eur": "748.83"
+  },
+  {
+    "flight_id": "FLT-00028",
+    "trip_id": "TRP-00028",
+    "origin_country": "İspanya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-27 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "608.57"
+  },
+  {
+    "flight_id": "FLT-00029",
+    "trip_id": "TRP-00029",
+    "origin_country": "İspanya",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-05-05 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "334.87"
+  },
+  {
+    "flight_id": "FLT-00030",
+    "trip_id": "TRP-00030",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-12-13 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "297.79"
+  },
+  {
+    "flight_id": "FLT-00031",
+    "trip_id": "TRP-00031",
+    "origin_country": "Hollanda",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-03-27 18:00",
+    "delay_minutes": "92",
+    "flight_cost_eur": "723.92"
+  },
+  {
+    "flight_id": "FLT-00032",
+    "trip_id": "TRP-00032",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-11-10 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "506.11"
+  },
+  {
+    "flight_id": "FLT-00033",
+    "trip_id": "TRP-00033",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Ankara",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-06-14 10:00",
+    "delay_minutes": "202",
+    "flight_cost_eur": "1097.98"
+  },
+  {
+    "flight_id": "FLT-00034",
+    "trip_id": "TRP-00034",
+    "origin_country": "Almanya",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-06-13 12:00",
+    "delay_minutes": "50",
+    "flight_cost_eur": "327.78"
+  },
+  {
+    "flight_id": "FLT-00035",
+    "trip_id": "TRP-00035",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-09-21 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "677.86"
+  },
+  {
+    "flight_id": "FLT-00036",
+    "trip_id": "TRP-00036",
+    "origin_country": "BAE",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-12-03 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1350.59"
+  },
+  {
+    "flight_id": "FLT-00037",
+    "trip_id": "TRP-00037",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-12-19 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "564.97"
+  },
+  {
+    "flight_id": "FLT-00038",
+    "trip_id": "TRP-00038",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-08-21 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1260.99"
+  },
+  {
+    "flight_id": "FLT-00039",
+    "trip_id": "TRP-00039",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-25 18:00",
+    "delay_minutes": "110",
+    "flight_cost_eur": "1006.61"
+  },
+  {
+    "flight_id": "FLT-00040",
+    "trip_id": "TRP-00040",
+    "origin_country": "İtalya",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-17 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "557.11"
+  },
+  {
+    "flight_id": "FLT-00041",
+    "trip_id": "TRP-00041",
+    "origin_country": "Rusya",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-15 09:00",
+    "delay_minutes": "212",
+    "flight_cost_eur": "471.05"
+  },
+  {
+    "flight_id": "FLT-00042",
+    "trip_id": "TRP-00042",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-04 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "428.04"
+  },
+  {
+    "flight_id": "FLT-00043",
+    "trip_id": "TRP-00043",
+    "origin_country": "İtalya",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-04-18 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "665.86"
+  },
+  {
+    "flight_id": "FLT-00044",
+    "trip_id": "TRP-00044",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-08-22 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "876.75"
+  },
+  {
+    "flight_id": "FLT-00045",
+    "trip_id": "TRP-00045",
+    "origin_country": "BAE",
+    "destination_city": "Ankara",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-06-26 13:00",
+    "delay_minutes": "64",
+    "flight_cost_eur": "1009.87"
+  },
+  {
+    "flight_id": "FLT-00046",
+    "trip_id": "TRP-00046",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-10-14 13:00",
+    "delay_minutes": "31",
+    "flight_cost_eur": "875.57"
+  },
+  {
+    "flight_id": "FLT-00047",
+    "trip_id": "TRP-00047",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-11 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "427.4"
+  },
+  {
+    "flight_id": "FLT-00048",
+    "trip_id": "TRP-00048",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-11-26 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1264.8"
+  },
+  {
+    "flight_id": "FLT-00049",
+    "trip_id": "TRP-00049",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-02-06 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "932.06"
+  },
+  {
+    "flight_id": "FLT-00050",
+    "trip_id": "TRP-00050",
+    "origin_country": "İspanya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-05-19 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "645.89"
+  },
+  {
+    "flight_id": "FLT-00051",
+    "trip_id": "TRP-00051",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-03-23 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "303.76"
+  },
+  {
+    "flight_id": "FLT-00052",
+    "trip_id": "TRP-00052",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-08-18 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "289.99"
+  },
+  {
+    "flight_id": "FLT-00053",
+    "trip_id": "TRP-00053",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-08-05 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1062.71"
+  },
+  {
+    "flight_id": "FLT-00054",
+    "trip_id": "TRP-00054",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-08-26 18:00",
+    "delay_minutes": "10",
+    "flight_cost_eur": "949.05"
+  },
+  {
+    "flight_id": "FLT-00055",
+    "trip_id": "TRP-00055",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-12-27 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "625.34"
+  },
+  {
+    "flight_id": "FLT-00056",
+    "trip_id": "TRP-00056",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-11-11 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "659.64"
+  },
+  {
+    "flight_id": "FLT-00057",
+    "trip_id": "TRP-00057",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-05-05 09:00",
+    "delay_minutes": "35",
+    "flight_cost_eur": "1494.39"
+  },
+  {
+    "flight_id": "FLT-00058",
+    "trip_id": "TRP-00058",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-07 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1916.77"
+  },
+  {
+    "flight_id": "FLT-00059",
+    "trip_id": "TRP-00059",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-07-27 13:00",
+    "delay_minutes": "18",
+    "flight_cost_eur": "756.84"
+  },
+  {
+    "flight_id": "FLT-00060",
+    "trip_id": "TRP-00060",
+    "origin_country": "Hollanda",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-08 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "373.44"
+  },
+  {
+    "flight_id": "FLT-00061",
+    "trip_id": "TRP-00061",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-10-03 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "345.83"
+  },
+  {
+    "flight_id": "FLT-00062",
+    "trip_id": "TRP-00062",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-01-19 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1038.37"
+  },
+  {
+    "flight_id": "FLT-00063",
+    "trip_id": "TRP-00063",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-11-13 15:00",
+    "delay_minutes": "207",
+    "flight_cost_eur": "368.87"
+  },
+  {
+    "flight_id": "FLT-00064",
+    "trip_id": "TRP-00064",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-12-25 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "730.43"
+  },
+  {
+    "flight_id": "FLT-00065",
+    "trip_id": "TRP-00065",
+    "origin_country": "İtalya",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-02-09 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "622.13"
+  },
+  {
+    "flight_id": "FLT-00066",
+    "trip_id": "TRP-00066",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-08-04 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "770.41"
+  },
+  {
+    "flight_id": "FLT-00067",
+    "trip_id": "TRP-00067",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-04-23 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "851.72"
+  },
+  {
+    "flight_id": "FLT-00068",
+    "trip_id": "TRP-00068",
+    "origin_country": "İtalya",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-05-17 18:00",
+    "delay_minutes": "42",
+    "flight_cost_eur": "738.81"
+  },
+  {
+    "flight_id": "FLT-00069",
+    "trip_id": "TRP-00069",
+    "origin_country": "Polonya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-08-24 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "267.31"
+  },
+  {
+    "flight_id": "FLT-00070",
+    "trip_id": "TRP-00070",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-07-20 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "409.02"
+  },
+  {
+    "flight_id": "FLT-00071",
+    "trip_id": "TRP-00071",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-09-05 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "658.53"
+  },
+  {
+    "flight_id": "FLT-00072",
+    "trip_id": "TRP-00072",
+    "origin_country": "İtalya",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-11-11 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "284.18"
+  },
+  {
+    "flight_id": "FLT-00073",
+    "trip_id": "TRP-00073",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-09-27 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "730.94"
+  },
+  {
+    "flight_id": "FLT-00074",
+    "trip_id": "TRP-00074",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-07-04 12:00",
+    "delay_minutes": "31",
+    "flight_cost_eur": "695.55"
+  },
+  {
+    "flight_id": "FLT-00075",
+    "trip_id": "TRP-00075",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-03-23 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "478.33"
+  },
+  {
+    "flight_id": "FLT-00076",
+    "trip_id": "TRP-00076",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-08-05 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "656.65"
+  },
+  {
+    "flight_id": "FLT-00077",
+    "trip_id": "TRP-00077",
+    "origin_country": "Fransa",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-05-22 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "948.95"
+  },
+  {
+    "flight_id": "FLT-00078",
+    "trip_id": "TRP-00078",
+    "origin_country": "Hollanda",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-08-21 11:00",
+    "delay_minutes": "29",
+    "flight_cost_eur": "368.96"
+  },
+  {
+    "flight_id": "FLT-00079",
+    "trip_id": "TRP-00079",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-02-15 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1317.41"
+  },
+  {
+    "flight_id": "FLT-00080",
+    "trip_id": "TRP-00080",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-01-14 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "715.72"
+  },
+  {
+    "flight_id": "FLT-00081",
+    "trip_id": "TRP-00081",
+    "origin_country": "BAE",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-09-05 13:00",
+    "delay_minutes": "168",
+    "flight_cost_eur": "511.21"
+  },
+  {
+    "flight_id": "FLT-00082",
+    "trip_id": "TRP-00082",
+    "origin_country": "BAE",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-05-24 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "602.99"
+  },
+  {
+    "flight_id": "FLT-00083",
+    "trip_id": "TRP-00083",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-11-15 10:00",
+    "delay_minutes": "72",
+    "flight_cost_eur": "661.21"
+  },
+  {
+    "flight_id": "FLT-00084",
+    "trip_id": "TRP-00084",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-08-18 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "292.33"
+  },
+  {
+    "flight_id": "FLT-00085",
+    "trip_id": "TRP-00085",
+    "origin_country": "BAE",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-09-04 12:00",
+    "delay_minutes": "26",
+    "flight_cost_eur": "1277.18"
+  },
+  {
+    "flight_id": "FLT-00086",
+    "trip_id": "TRP-00086",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-26 15:00",
+    "delay_minutes": "81",
+    "flight_cost_eur": "1193.87"
+  },
+  {
+    "flight_id": "FLT-00087",
+    "trip_id": "TRP-00087",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-26 10:00",
+    "delay_minutes": "18",
+    "flight_cost_eur": "1181.42"
+  },
+  {
+    "flight_id": "FLT-00088",
+    "trip_id": "TRP-00088",
+    "origin_country": "Rusya",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-08-12 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "804.46"
+  },
+  {
+    "flight_id": "FLT-00089",
+    "trip_id": "TRP-00089",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-09-07 18:00",
+    "delay_minutes": "25",
+    "flight_cost_eur": "858.13"
+  },
+  {
+    "flight_id": "FLT-00090",
+    "trip_id": "TRP-00090",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-05-10 16:00",
+    "delay_minutes": "21",
+    "flight_cost_eur": "821.37"
+  },
+  {
+    "flight_id": "FLT-00091",
+    "trip_id": "TRP-00091",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-08-13 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "897.6"
+  },
+  {
+    "flight_id": "FLT-00092",
+    "trip_id": "TRP-00092",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-10-19 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1226.54"
+  },
+  {
+    "flight_id": "FLT-00093",
+    "trip_id": "TRP-00093",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-07 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "849.03"
+  },
+  {
+    "flight_id": "FLT-00094",
+    "trip_id": "TRP-00094",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-09-27 10:00",
+    "delay_minutes": "104",
+    "flight_cost_eur": "513.07"
+  },
+  {
+    "flight_id": "FLT-00095",
+    "trip_id": "TRP-00095",
+    "origin_country": "Polonya",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-25 12:00",
+    "delay_minutes": "19",
+    "flight_cost_eur": "751.04"
+  },
+  {
+    "flight_id": "FLT-00096",
+    "trip_id": "TRP-00096",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-11-12 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1030.01"
+  },
+  {
+    "flight_id": "FLT-00097",
+    "trip_id": "TRP-00097",
+    "origin_country": "Polonya",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-04-23 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "358.17"
+  },
+  {
+    "flight_id": "FLT-00098",
+    "trip_id": "TRP-00098",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-02-25 12:00",
+    "delay_minutes": "20",
+    "flight_cost_eur": "439.02"
+  },
+  {
+    "flight_id": "FLT-00099",
+    "trip_id": "TRP-00099",
+    "origin_country": "Fransa",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-12-05 08:00",
+    "delay_minutes": "59",
+    "flight_cost_eur": "336.28"
+  },
+  {
+    "flight_id": "FLT-00100",
+    "trip_id": "TRP-00100",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-04-22 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "833.59"
+  },
+  {
+    "flight_id": "FLT-00101",
+    "trip_id": "TRP-00101",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-23 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "362.74"
+  },
+  {
+    "flight_id": "FLT-00102",
+    "trip_id": "TRP-00102",
+    "origin_country": "İtalya",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-08-22 14:00",
+    "delay_minutes": "36",
+    "flight_cost_eur": "358.81"
+  },
+  {
+    "flight_id": "FLT-00103",
+    "trip_id": "TRP-00103",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-10-06 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "625.66"
+  },
+  {
+    "flight_id": "FLT-00104",
+    "trip_id": "TRP-00104",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-05-01 12:00",
+    "delay_minutes": "73",
+    "flight_cost_eur": "680.48"
+  },
+  {
+    "flight_id": "FLT-00105",
+    "trip_id": "TRP-00105",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-12-20 15:00",
+    "delay_minutes": "50",
+    "flight_cost_eur": "384.51"
+  },
+  {
+    "flight_id": "FLT-00106",
+    "trip_id": "TRP-00106",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-09 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "575.42"
+  },
+  {
+    "flight_id": "FLT-00107",
+    "trip_id": "TRP-00107",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-08 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "545.45"
+  },
+  {
+    "flight_id": "FLT-00108",
+    "trip_id": "TRP-00108",
+    "origin_country": "Hollanda",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-04-17 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "367.98"
+  },
+  {
+    "flight_id": "FLT-00109",
+    "trip_id": "TRP-00109",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-12-26 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1235.95"
+  },
+  {
+    "flight_id": "FLT-00110",
+    "trip_id": "TRP-00110",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-11-24 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "369.26"
+  },
+  {
+    "flight_id": "FLT-00111",
+    "trip_id": "TRP-00111",
+    "origin_country": "Polonya",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-08-11 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "263.68"
+  },
+  {
+    "flight_id": "FLT-00112",
+    "trip_id": "TRP-00112",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-05-17 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1086.28"
+  },
+  {
+    "flight_id": "FLT-00113",
+    "trip_id": "TRP-00113",
+    "origin_country": "BAE",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-05 12:00",
+    "delay_minutes": "92",
+    "flight_cost_eur": "893.98"
+  },
+  {
+    "flight_id": "FLT-00114",
+    "trip_id": "TRP-00114",
+    "origin_country": "İspanya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-02-23 10:00",
+    "delay_minutes": "115",
+    "flight_cost_eur": "960.75"
+  },
+  {
+    "flight_id": "FLT-00115",
+    "trip_id": "TRP-00115",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-07-11 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "754.97"
+  },
+  {
+    "flight_id": "FLT-00116",
+    "trip_id": "TRP-00116",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-07-14 15:00",
+    "delay_minutes": "48",
+    "flight_cost_eur": "1034.62"
+  },
+  {
+    "flight_id": "FLT-00117",
+    "trip_id": "TRP-00117",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-19 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "391.08"
+  },
+  {
+    "flight_id": "FLT-00118",
+    "trip_id": "TRP-00118",
+    "origin_country": "Polonya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-15 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "602.67"
+  },
+  {
+    "flight_id": "FLT-00119",
+    "trip_id": "TRP-00119",
+    "origin_country": "Rusya",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-11-26 11:00",
+    "delay_minutes": "166",
+    "flight_cost_eur": "765.8"
+  },
+  {
+    "flight_id": "FLT-00120",
+    "trip_id": "TRP-00120",
+    "origin_country": "BAE",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-01-18 08:00",
+    "delay_minutes": "88",
+    "flight_cost_eur": "479"
+  },
+  {
+    "flight_id": "FLT-00121",
+    "trip_id": "TRP-00121",
+    "origin_country": "İtalya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-06-10 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "699.4"
+  },
+  {
+    "flight_id": "FLT-00122",
+    "trip_id": "TRP-00122",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-10-16 16:00",
+    "delay_minutes": "38",
+    "flight_cost_eur": "1768.24"
+  },
+  {
+    "flight_id": "FLT-00123",
+    "trip_id": "TRP-00123",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-02-27 13:00",
+    "delay_minutes": "181",
+    "flight_cost_eur": "1297.47"
+  },
+  {
+    "flight_id": "FLT-00124",
+    "trip_id": "TRP-00124",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-27 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "383.58"
+  },
+  {
+    "flight_id": "FLT-00125",
+    "trip_id": "TRP-00125",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-16 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1138.39"
+  },
+  {
+    "flight_id": "FLT-00126",
+    "trip_id": "TRP-00126",
+    "origin_country": "Fransa",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-02-19 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "894.69"
+  },
+  {
+    "flight_id": "FLT-00127",
+    "trip_id": "TRP-00127",
+    "origin_country": "Hollanda",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-04-08 17:00",
+    "delay_minutes": "218",
+    "flight_cost_eur": "1316.56"
+  },
+  {
+    "flight_id": "FLT-00128",
+    "trip_id": "TRP-00128",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-15 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "715.38"
+  },
+  {
+    "flight_id": "FLT-00129",
+    "trip_id": "TRP-00129",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-10-13 11:00",
+    "delay_minutes": "61",
+    "flight_cost_eur": "933.66"
+  },
+  {
+    "flight_id": "FLT-00130",
+    "trip_id": "TRP-00130",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-06-15 12:00",
+    "delay_minutes": "24",
+    "flight_cost_eur": "781.51"
+  },
+  {
+    "flight_id": "FLT-00131",
+    "trip_id": "TRP-00131",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-26 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "743.39"
+  },
+  {
+    "flight_id": "FLT-00132",
+    "trip_id": "TRP-00132",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-11 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "299.42"
+  },
+  {
+    "flight_id": "FLT-00133",
+    "trip_id": "TRP-00133",
+    "origin_country": "Fransa",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-05-18 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "367.84"
+  },
+  {
+    "flight_id": "FLT-00134",
+    "trip_id": "TRP-00134",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-01-06 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "870.09"
+  },
+  {
+    "flight_id": "FLT-00135",
+    "trip_id": "TRP-00135",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-04-04 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "884.49"
+  },
+  {
+    "flight_id": "FLT-00136",
+    "trip_id": "TRP-00136",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-08-08 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "835.3"
+  },
+  {
+    "flight_id": "FLT-00137",
+    "trip_id": "TRP-00137",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-07-18 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1014.81"
+  },
+  {
+    "flight_id": "FLT-00138",
+    "trip_id": "TRP-00138",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-12-24 10:00",
+    "delay_minutes": "23",
+    "flight_cost_eur": "707.31"
+  },
+  {
+    "flight_id": "FLT-00139",
+    "trip_id": "TRP-00139",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-07 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "843.78"
+  },
+  {
+    "flight_id": "FLT-00140",
+    "trip_id": "TRP-00140",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-13 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "750.87"
+  },
+  {
+    "flight_id": "FLT-00141",
+    "trip_id": "TRP-00141",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-12-03 13:00",
+    "delay_minutes": "81",
+    "flight_cost_eur": "980.06"
+  },
+  {
+    "flight_id": "FLT-00142",
+    "trip_id": "TRP-00142",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-09-11 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1028.59"
+  },
+  {
+    "flight_id": "FLT-00143",
+    "trip_id": "TRP-00143",
+    "origin_country": "İspanya",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-06-21 18:00",
+    "delay_minutes": "128",
+    "flight_cost_eur": "709.47"
+  },
+  {
+    "flight_id": "FLT-00144",
+    "trip_id": "TRP-00144",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-07-26 13:00",
+    "delay_minutes": "90",
+    "flight_cost_eur": "317.61"
+  },
+  {
+    "flight_id": "FLT-00145",
+    "trip_id": "TRP-00145",
+    "origin_country": "Fransa",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-12-03 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "404.01"
+  },
+  {
+    "flight_id": "FLT-00146",
+    "trip_id": "TRP-00146",
+    "origin_country": "Almanya",
+    "destination_city": "Ankara",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-17 18:00",
+    "delay_minutes": "42",
+    "flight_cost_eur": "727.64"
+  },
+  {
+    "flight_id": "FLT-00147",
+    "trip_id": "TRP-00147",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-04-09 17:00",
+    "delay_minutes": "29",
+    "flight_cost_eur": "423.84"
+  },
+  {
+    "flight_id": "FLT-00148",
+    "trip_id": "TRP-00148",
+    "origin_country": "Polonya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-10-22 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "257"
+  },
+  {
+    "flight_id": "FLT-00149",
+    "trip_id": "TRP-00149",
+    "origin_country": "Rusya",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-10-10 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "995.14"
+  },
+  {
+    "flight_id": "FLT-00150",
+    "trip_id": "TRP-00150",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-11-18 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "903.43"
+  },
+  {
+    "flight_id": "FLT-00151",
+    "trip_id": "TRP-00151",
+    "origin_country": "Rusya",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-23 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "988.02"
+  },
+  {
+    "flight_id": "FLT-00152",
+    "trip_id": "TRP-00152",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-03-12 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "874.4"
+  },
+  {
+    "flight_id": "FLT-00153",
+    "trip_id": "TRP-00153",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-04-13 18:00",
+    "delay_minutes": "42",
+    "flight_cost_eur": "1415.22"
+  },
+  {
+    "flight_id": "FLT-00154",
+    "trip_id": "TRP-00154",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-09-15 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "435.34"
+  },
+  {
+    "flight_id": "FLT-00155",
+    "trip_id": "TRP-00155",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-04-13 10:00",
+    "delay_minutes": "69",
+    "flight_cost_eur": "364.39"
+  },
+  {
+    "flight_id": "FLT-00156",
+    "trip_id": "TRP-00156",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-09-10 15:00",
+    "delay_minutes": "38",
+    "flight_cost_eur": "559.02"
+  },
+  {
+    "flight_id": "FLT-00157",
+    "trip_id": "TRP-00157",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-01-01 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "921.12"
+  },
+  {
+    "flight_id": "FLT-00158",
+    "trip_id": "TRP-00158",
+    "origin_country": "İtalya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-02-21 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "359.17"
+  },
+  {
+    "flight_id": "FLT-00159",
+    "trip_id": "TRP-00159",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-07-03 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "456.08"
+  },
+  {
+    "flight_id": "FLT-00160",
+    "trip_id": "TRP-00160",
+    "origin_country": "Polonya",
+    "destination_city": "Ankara",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-12-15 12:00",
+    "delay_minutes": "40",
+    "flight_cost_eur": "342.87"
+  },
+  {
+    "flight_id": "FLT-00161",
+    "trip_id": "TRP-00161",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-04-07 17:00",
+    "delay_minutes": "259",
+    "flight_cost_eur": "364.47"
+  },
+  {
+    "flight_id": "FLT-00162",
+    "trip_id": "TRP-00162",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-11-06 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "705.89"
+  },
+  {
+    "flight_id": "FLT-00163",
+    "trip_id": "TRP-00163",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-03 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "366.15"
+  },
+  {
+    "flight_id": "FLT-00164",
+    "trip_id": "TRP-00164",
+    "origin_country": "BAE",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-01-24 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1055.33"
+  },
+  {
+    "flight_id": "FLT-00165",
+    "trip_id": "TRP-00165",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-19 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1232.26"
+  },
+  {
+    "flight_id": "FLT-00166",
+    "trip_id": "TRP-00166",
+    "origin_country": "Hollanda",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-06-01 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "595.52"
+  },
+  {
+    "flight_id": "FLT-00167",
+    "trip_id": "TRP-00167",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-07-27 13:00",
+    "delay_minutes": "27",
+    "flight_cost_eur": "652"
+  },
+  {
+    "flight_id": "FLT-00168",
+    "trip_id": "TRP-00168",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-10-15 16:00",
+    "delay_minutes": "14",
+    "flight_cost_eur": "334.08"
+  },
+  {
+    "flight_id": "FLT-00169",
+    "trip_id": "TRP-00169",
+    "origin_country": "İtalya",
+    "destination_city": "Ankara",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-09-24 16:00",
+    "delay_minutes": "102",
+    "flight_cost_eur": "349.86"
+  },
+  {
+    "flight_id": "FLT-00170",
+    "trip_id": "TRP-00170",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-08-12 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "300.56"
+  },
+  {
+    "flight_id": "FLT-00171",
+    "trip_id": "TRP-00171",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-06 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "607.9"
+  },
+  {
+    "flight_id": "FLT-00172",
+    "trip_id": "TRP-00172",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-22 13:00",
+    "delay_minutes": "32",
+    "flight_cost_eur": "342.51"
+  },
+  {
+    "flight_id": "FLT-00173",
+    "trip_id": "TRP-00173",
+    "origin_country": "Fransa",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-07-09 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1362.48"
+  },
+  {
+    "flight_id": "FLT-00174",
+    "trip_id": "TRP-00174",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-12 13:00",
+    "delay_minutes": "180",
+    "flight_cost_eur": "1105.25"
+  },
+  {
+    "flight_id": "FLT-00175",
+    "trip_id": "TRP-00175",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-10-21 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "477.96"
+  },
+  {
+    "flight_id": "FLT-00176",
+    "trip_id": "TRP-00176",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-09-21 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "548.43"
+  },
+  {
+    "flight_id": "FLT-00177",
+    "trip_id": "TRP-00177",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-01-16 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "308.11"
+  },
+  {
+    "flight_id": "FLT-00178",
+    "trip_id": "TRP-00178",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-09-15 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "642.22"
+  },
+  {
+    "flight_id": "FLT-00179",
+    "trip_id": "TRP-00179",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-18 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1217.58"
+  },
+  {
+    "flight_id": "FLT-00180",
+    "trip_id": "TRP-00180",
+    "origin_country": "İtalya",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-05 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "638"
+  },
+  {
+    "flight_id": "FLT-00181",
+    "trip_id": "TRP-00181",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-22 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "475.71"
+  },
+  {
+    "flight_id": "FLT-00182",
+    "trip_id": "TRP-00182",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-24 09:00",
+    "delay_minutes": "161",
+    "flight_cost_eur": "309.48"
+  },
+  {
+    "flight_id": "FLT-00183",
+    "trip_id": "TRP-00183",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-09-08 16:00",
+    "delay_minutes": "31",
+    "flight_cost_eur": "846.21"
+  },
+  {
+    "flight_id": "FLT-00184",
+    "trip_id": "TRP-00184",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-20 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "475.33"
+  },
+  {
+    "flight_id": "FLT-00185",
+    "trip_id": "TRP-00185",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-08-05 17:00",
+    "delay_minutes": "22",
+    "flight_cost_eur": "948.12"
+  },
+  {
+    "flight_id": "FLT-00186",
+    "trip_id": "TRP-00186",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-07-05 16:00",
+    "delay_minutes": "32",
+    "flight_cost_eur": "312.55"
+  },
+  {
+    "flight_id": "FLT-00187",
+    "trip_id": "TRP-00187",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-05-23 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "975.53"
+  },
+  {
+    "flight_id": "FLT-00188",
+    "trip_id": "TRP-00188",
+    "origin_country": "Polonya",
+    "destination_city": "Ankara",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-09-25 16:00",
+    "delay_minutes": "22",
+    "flight_cost_eur": "373"
+  },
+  {
+    "flight_id": "FLT-00189",
+    "trip_id": "TRP-00189",
+    "origin_country": "Hollanda",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-19 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "366.48"
+  },
+  {
+    "flight_id": "FLT-00190",
+    "trip_id": "TRP-00190",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-09-12 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "299"
+  },
+  {
+    "flight_id": "FLT-00191",
+    "trip_id": "TRP-00191",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-26 15:00",
+    "delay_minutes": "38",
+    "flight_cost_eur": "609.19"
+  },
+  {
+    "flight_id": "FLT-00192",
+    "trip_id": "TRP-00192",
+    "origin_country": "Hollanda",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-08-17 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "403.87"
+  },
+  {
+    "flight_id": "FLT-00193",
+    "trip_id": "TRP-00193",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-27 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "449.91"
+  },
+  {
+    "flight_id": "FLT-00194",
+    "trip_id": "TRP-00194",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-02-23 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "746.42"
+  },
+  {
+    "flight_id": "FLT-00195",
+    "trip_id": "TRP-00195",
+    "origin_country": "İspanya",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-02-01 17:00",
+    "delay_minutes": "29",
+    "flight_cost_eur": "338.27"
+  },
+  {
+    "flight_id": "FLT-00196",
+    "trip_id": "TRP-00196",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-25 09:00",
+    "delay_minutes": "20",
+    "flight_cost_eur": "1025.75"
+  },
+  {
+    "flight_id": "FLT-00197",
+    "trip_id": "TRP-00197",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-08-15 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1097.33"
+  },
+  {
+    "flight_id": "FLT-00198",
+    "trip_id": "TRP-00198",
+    "origin_country": "BAE",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-02 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "546.8"
+  },
+  {
+    "flight_id": "FLT-00199",
+    "trip_id": "TRP-00199",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-08-12 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "994.39"
+  },
+  {
+    "flight_id": "FLT-00200",
+    "trip_id": "TRP-00200",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-07-03 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "479.36"
+  },
+  {
+    "flight_id": "FLT-00201",
+    "trip_id": "TRP-00201",
+    "origin_country": "Fransa",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-03 14:00",
+    "delay_minutes": "224",
+    "flight_cost_eur": "348.67"
+  },
+  {
+    "flight_id": "FLT-00202",
+    "trip_id": "TRP-00202",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-07 18:00",
+    "delay_minutes": "71",
+    "flight_cost_eur": "1027.34"
+  },
+  {
+    "flight_id": "FLT-00203",
+    "trip_id": "TRP-00203",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-19 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "364.43"
+  },
+  {
+    "flight_id": "FLT-00204",
+    "trip_id": "TRP-00204",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-10-18 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "970.96"
+  },
+  {
+    "flight_id": "FLT-00205",
+    "trip_id": "TRP-00205",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-09-24 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "938.51"
+  },
+  {
+    "flight_id": "FLT-00206",
+    "trip_id": "TRP-00206",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-19 17:00",
+    "delay_minutes": "35",
+    "flight_cost_eur": "631.01"
+  },
+  {
+    "flight_id": "FLT-00207",
+    "trip_id": "TRP-00207",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-19 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "775.51"
+  },
+  {
+    "flight_id": "FLT-00208",
+    "trip_id": "TRP-00208",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-24 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "610.34"
+  },
+  {
+    "flight_id": "FLT-00209",
+    "trip_id": "TRP-00209",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-10 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "403.32"
+  },
+  {
+    "flight_id": "FLT-00210",
+    "trip_id": "TRP-00210",
+    "origin_country": "İspanya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-07-05 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "410.02"
+  },
+  {
+    "flight_id": "FLT-00211",
+    "trip_id": "TRP-00211",
+    "origin_country": "Almanya",
+    "destination_city": "Ankara",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-26 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "616.17"
+  },
+  {
+    "flight_id": "FLT-00212",
+    "trip_id": "TRP-00212",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-10-01 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "800.09"
+  },
+  {
+    "flight_id": "FLT-00213",
+    "trip_id": "TRP-00213",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-10-19 14:00",
+    "delay_minutes": "14",
+    "flight_cost_eur": "839.97"
+  },
+  {
+    "flight_id": "FLT-00214",
+    "trip_id": "TRP-00214",
+    "origin_country": "Fransa",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-04 18:00",
+    "delay_minutes": "99",
+    "flight_cost_eur": "342.69"
+  },
+  {
+    "flight_id": "FLT-00215",
+    "trip_id": "TRP-00215",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-04-05 18:00",
+    "delay_minutes": "84",
+    "flight_cost_eur": "384.2"
+  },
+  {
+    "flight_id": "FLT-00216",
+    "trip_id": "TRP-00216",
+    "origin_country": "Polonya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-08-01 10:00",
+    "delay_minutes": "35",
+    "flight_cost_eur": "516.18"
+  },
+  {
+    "flight_id": "FLT-00217",
+    "trip_id": "TRP-00217",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-04-10 09:00",
+    "delay_minutes": "192",
+    "flight_cost_eur": "819.89"
+  },
+  {
+    "flight_id": "FLT-00218",
+    "trip_id": "TRP-00218",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-12-18 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "377.78"
+  },
+  {
+    "flight_id": "FLT-00219",
+    "trip_id": "TRP-00219",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-26 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "402.8"
+  },
+  {
+    "flight_id": "FLT-00220",
+    "trip_id": "TRP-00220",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-05-23 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "345.15"
+  },
+  {
+    "flight_id": "FLT-00221",
+    "trip_id": "TRP-00221",
+    "origin_country": "Hollanda",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-17 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "915.55"
+  },
+  {
+    "flight_id": "FLT-00222",
+    "trip_id": "TRP-00222",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-01-03 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "730.74"
+  },
+  {
+    "flight_id": "FLT-00223",
+    "trip_id": "TRP-00223",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-10-03 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "823.86"
+  },
+  {
+    "flight_id": "FLT-00224",
+    "trip_id": "TRP-00224",
+    "origin_country": "Rusya",
+    "destination_city": "Ankara",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-26 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "827.11"
+  },
+  {
+    "flight_id": "FLT-00225",
+    "trip_id": "TRP-00225",
+    "origin_country": "Hollanda",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-07-07 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "668.46"
+  },
+  {
+    "flight_id": "FLT-00226",
+    "trip_id": "TRP-00226",
+    "origin_country": "Almanya",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-10-17 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "352.38"
+  },
+  {
+    "flight_id": "FLT-00227",
+    "trip_id": "TRP-00227",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-07-03 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "673.86"
+  },
+  {
+    "flight_id": "FLT-00228",
+    "trip_id": "TRP-00228",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-12-24 11:00",
+    "delay_minutes": "27",
+    "flight_cost_eur": "465.61"
+  },
+  {
+    "flight_id": "FLT-00229",
+    "trip_id": "TRP-00229",
+    "origin_country": "Polonya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-03-08 15:00",
+    "delay_minutes": "96",
+    "flight_cost_eur": "690.69"
+  },
+  {
+    "flight_id": "FLT-00230",
+    "trip_id": "TRP-00230",
+    "origin_country": "Polonya",
+    "destination_city": "Ankara",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-08-07 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "555.85"
+  },
+  {
+    "flight_id": "FLT-00231",
+    "trip_id": "TRP-00231",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-03-27 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1710.85"
+  },
+  {
+    "flight_id": "FLT-00232",
+    "trip_id": "TRP-00232",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-14 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "736.15"
+  },
+  {
+    "flight_id": "FLT-00233",
+    "trip_id": "TRP-00233",
+    "origin_country": "Hollanda",
+    "destination_city": "Ankara",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-22 14:00",
+    "delay_minutes": "24",
+    "flight_cost_eur": "765.58"
+  },
+  {
+    "flight_id": "FLT-00234",
+    "trip_id": "TRP-00234",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-06 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1274.16"
+  },
+  {
+    "flight_id": "FLT-00235",
+    "trip_id": "TRP-00235",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-16 08:00",
+    "delay_minutes": "132",
+    "flight_cost_eur": "345.37"
+  },
+  {
+    "flight_id": "FLT-00236",
+    "trip_id": "TRP-00236",
+    "origin_country": "Rusya",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-04-06 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "922.01"
+  },
+  {
+    "flight_id": "FLT-00237",
+    "trip_id": "TRP-00237",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-14 17:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "453.22"
+  },
+  {
+    "flight_id": "FLT-00238",
+    "trip_id": "TRP-00238",
+    "origin_country": "Fransa",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-11-22 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1443.84"
+  },
+  {
+    "flight_id": "FLT-00239",
+    "trip_id": "TRP-00239",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-03-14 16:00",
+    "delay_minutes": "99",
+    "flight_cost_eur": "585.8"
+  },
+  {
+    "flight_id": "FLT-00240",
+    "trip_id": "TRP-00240",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Antalya",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-09-25 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1159.63"
+  },
+  {
+    "flight_id": "FLT-00241",
+    "trip_id": "TRP-00241",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-09-06 18:00",
+    "delay_minutes": "170",
+    "flight_cost_eur": "861.19"
+  },
+  {
+    "flight_id": "FLT-00242",
+    "trip_id": "TRP-00242",
+    "origin_country": "Fransa",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-11 14:00",
+    "delay_minutes": "264",
+    "flight_cost_eur": "899.91"
+  },
+  {
+    "flight_id": "FLT-00243",
+    "trip_id": "TRP-00243",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-11-14 10:00",
+    "delay_minutes": "54",
+    "flight_cost_eur": "827.09"
+  },
+  {
+    "flight_id": "FLT-00244",
+    "trip_id": "TRP-00244",
+    "origin_country": "Fransa",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-26 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "993.11"
+  },
+  {
+    "flight_id": "FLT-00245",
+    "trip_id": "TRP-00245",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-12-27 17:00",
+    "delay_minutes": "19",
+    "flight_cost_eur": "827.57"
+  },
+  {
+    "flight_id": "FLT-00246",
+    "trip_id": "TRP-00246",
+    "origin_country": "Polonya",
+    "destination_city": "İzmir",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-11 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "591.14"
+  },
+  {
+    "flight_id": "FLT-00247",
+    "trip_id": "TRP-00247",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-05-12 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1242.79"
+  },
+  {
+    "flight_id": "FLT-00248",
+    "trip_id": "TRP-00248",
+    "origin_country": "Fransa",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-02-23 12:00",
+    "delay_minutes": "17",
+    "flight_cost_eur": "751.06"
+  },
+  {
+    "flight_id": "FLT-00249",
+    "trip_id": "TRP-00249",
+    "origin_country": "Polonya",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-12-16 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "714.03"
+  },
+  {
+    "flight_id": "FLT-00250",
+    "trip_id": "TRP-00250",
+    "origin_country": "Rusya",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-22 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "384.21"
+  },
+  {
+    "flight_id": "FLT-00251",
+    "trip_id": "TRP-00251",
+    "origin_country": "İspanya",
+    "destination_city": "Ankara",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-03-17 09:00",
+    "delay_minutes": "186",
+    "flight_cost_eur": "429"
+  },
+  {
+    "flight_id": "FLT-00252",
+    "trip_id": "TRP-00252",
+    "origin_country": "İtalya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-07-17 11:00",
+    "delay_minutes": "28",
+    "flight_cost_eur": "346.54"
+  },
+  {
+    "flight_id": "FLT-00253",
+    "trip_id": "TRP-00253",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-04-15 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "858.46"
+  },
+  {
+    "flight_id": "FLT-00254",
+    "trip_id": "TRP-00254",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-02-01 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "482.56"
+  },
+  {
+    "flight_id": "FLT-00255",
+    "trip_id": "TRP-00255",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-02-10 13:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "377.86"
+  },
+  {
+    "flight_id": "FLT-00256",
+    "trip_id": "TRP-00256",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-09-18 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "310.5"
+  },
+  {
+    "flight_id": "FLT-00257",
+    "trip_id": "TRP-00257",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-12-02 11:00",
+    "delay_minutes": "215",
+    "flight_cost_eur": "441.76"
+  },
+  {
+    "flight_id": "FLT-00258",
+    "trip_id": "TRP-00258",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-01-07 09:00",
+    "delay_minutes": "24",
+    "flight_cost_eur": "718.09"
+  },
+  {
+    "flight_id": "FLT-00259",
+    "trip_id": "TRP-00259",
+    "origin_country": "Polonya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-15 08:00",
+    "delay_minutes": "32",
+    "flight_cost_eur": "334.25"
+  },
+  {
+    "flight_id": "FLT-00260",
+    "trip_id": "TRP-00260",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-01-11 15:00",
+    "delay_minutes": "11",
+    "flight_cost_eur": "674.08"
+  },
+  {
+    "flight_id": "FLT-00261",
+    "trip_id": "TRP-00261",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-17 13:00",
+    "delay_minutes": "10",
+    "flight_cost_eur": "1059.05"
+  },
+  {
+    "flight_id": "FLT-00262",
+    "trip_id": "TRP-00262",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-04-03 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "489.42"
+  },
+  {
+    "flight_id": "FLT-00263",
+    "trip_id": "TRP-00263",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-08-17 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "470.5"
+  },
+  {
+    "flight_id": "FLT-00264",
+    "trip_id": "TRP-00264",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-11-18 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "850.32"
+  },
+  {
+    "flight_id": "FLT-00265",
+    "trip_id": "TRP-00265",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-23 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "329.05"
+  },
+  {
+    "flight_id": "FLT-00266",
+    "trip_id": "TRP-00266",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-08-15 16:00",
+    "delay_minutes": "84",
+    "flight_cost_eur": "390.99"
+  },
+  {
+    "flight_id": "FLT-00267",
+    "trip_id": "TRP-00267",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-06-02 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "720.71"
+  },
+  {
+    "flight_id": "FLT-00268",
+    "trip_id": "TRP-00268",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-24 17:00",
+    "delay_minutes": "235",
+    "flight_cost_eur": "425.14"
+  },
+  {
+    "flight_id": "FLT-00269",
+    "trip_id": "TRP-00269",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İzmir",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-23 10:00",
+    "delay_minutes": "21",
+    "flight_cost_eur": "1283.29"
+  },
+  {
+    "flight_id": "FLT-00270",
+    "trip_id": "TRP-00270",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-07-05 17:00",
+    "delay_minutes": "18",
+    "flight_cost_eur": "458.27"
+  },
+  {
+    "flight_id": "FLT-00271",
+    "trip_id": "TRP-00271",
+    "origin_country": "İtalya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-15 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "350.85"
+  },
+  {
+    "flight_id": "FLT-00272",
+    "trip_id": "TRP-00272",
+    "origin_country": "Fransa",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-24 08:00",
+    "delay_minutes": "16",
+    "flight_cost_eur": "456.22"
+  },
+  {
+    "flight_id": "FLT-00273",
+    "trip_id": "TRP-00273",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-02 17:00",
+    "delay_minutes": "28",
+    "flight_cost_eur": "484.1"
+  },
+  {
+    "flight_id": "FLT-00274",
+    "trip_id": "TRP-00274",
+    "origin_country": "Rusya",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-10-19 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1348.92"
+  },
+  {
+    "flight_id": "FLT-00275",
+    "trip_id": "TRP-00275",
+    "origin_country": "BAE",
+    "destination_city": "İzmir",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-04-23 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "498.49"
+  },
+  {
+    "flight_id": "FLT-00276",
+    "trip_id": "TRP-00276",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-05-27 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "820.6"
+  },
+  {
+    "flight_id": "FLT-00277",
+    "trip_id": "TRP-00277",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-11-03 12:00",
+    "delay_minutes": "26",
+    "flight_cost_eur": "467.8"
+  },
+  {
+    "flight_id": "FLT-00278",
+    "trip_id": "TRP-00278",
+    "origin_country": "İngiltere",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-16 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1318.56"
+  },
+  {
+    "flight_id": "FLT-00279",
+    "trip_id": "TRP-00279",
+    "origin_country": "Fransa",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-12-04 10:00",
+    "delay_minutes": "188",
+    "flight_cost_eur": "456.94"
+  },
+  {
+    "flight_id": "FLT-00280",
+    "trip_id": "TRP-00280",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-12-22 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "669.79"
+  },
+  {
+    "flight_id": "FLT-00281",
+    "trip_id": "TRP-00281",
+    "origin_country": "İspanya",
+    "destination_city": "Ankara",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-07-14 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "366.69"
+  },
+  {
+    "flight_id": "FLT-00282",
+    "trip_id": "TRP-00282",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-06-02 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "790.78"
+  },
+  {
+    "flight_id": "FLT-00283",
+    "trip_id": "TRP-00283",
+    "origin_country": "İspanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-01-25 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "756.73"
+  },
+  {
+    "flight_id": "FLT-00284",
+    "trip_id": "TRP-00284",
+    "origin_country": "Almanya",
+    "destination_city": "Ankara",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-05-09 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "419.26"
+  },
+  {
+    "flight_id": "FLT-00285",
+    "trip_id": "TRP-00285",
+    "origin_country": "Rusya",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-11-03 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "415.16"
+  },
+  {
+    "flight_id": "FLT-00286",
+    "trip_id": "TRP-00286",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-11-13 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "712.24"
+  },
+  {
+    "flight_id": "FLT-00287",
+    "trip_id": "TRP-00287",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-08-05 18:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1168.88"
+  },
+  {
+    "flight_id": "FLT-00288",
+    "trip_id": "TRP-00288",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-06-26 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "614.02"
+  },
+  {
+    "flight_id": "FLT-00289",
+    "trip_id": "TRP-00289",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-06-27 16:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "296.06"
+  },
+  {
+    "flight_id": "FLT-00290",
+    "trip_id": "TRP-00290",
+    "origin_country": "Almanya",
+    "destination_city": "Antalya",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-08 12:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "585.81"
+  },
+  {
+    "flight_id": "FLT-00291",
+    "trip_id": "TRP-00291",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-05-07 11:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "315.12"
+  },
+  {
+    "flight_id": "FLT-00292",
+    "trip_id": "TRP-00292",
+    "origin_country": "İngiltere",
+    "destination_city": "İzmir",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-03-21 15:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "477.22"
+  },
+  {
+    "flight_id": "FLT-00293",
+    "trip_id": "TRP-00293",
+    "origin_country": "Almanya",
+    "destination_city": "İstanbul",
+    "airline": "Pegasus",
+    "scheduled_arrival": "2025-05-02 10:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "667.19"
+  },
+  {
+    "flight_id": "FLT-00294",
+    "trip_id": "TRP-00294",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "Turkish Airlines",
+    "scheduled_arrival": "2025-03-25 14:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1662.79"
+  },
+  {
+    "flight_id": "FLT-00295",
+    "trip_id": "TRP-00295",
+    "origin_country": "Hollanda",
+    "destination_city": "İstanbul",
+    "airline": "Lufthansa",
+    "scheduled_arrival": "2025-09-06 15:00",
+    "delay_minutes": "74",
+    "flight_cost_eur": "1075.44"
+  },
+  {
+    "flight_id": "FLT-00296",
+    "trip_id": "TRP-00296",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-10-19 09:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "800.33"
+  },
+  {
+    "flight_id": "FLT-00297",
+    "trip_id": "TRP-00297",
+    "origin_country": "Suudi Arabistan",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-08-22 09:00",
+    "delay_minutes": "21",
+    "flight_cost_eur": "1162.22"
+  },
+  {
+    "flight_id": "FLT-00298",
+    "trip_id": "TRP-00298",
+    "origin_country": "İngiltere",
+    "destination_city": "Antalya",
+    "airline": "SunExpress",
+    "scheduled_arrival": "2025-04-15 11:00",
+    "delay_minutes": "45",
+    "flight_cost_eur": "686.02"
+  },
+  {
+    "flight_id": "FLT-00299",
+    "trip_id": "TRP-00299",
+    "origin_country": "BAE",
+    "destination_city": "Ankara",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-06-15 18:00",
+    "delay_minutes": "17",
+    "flight_cost_eur": "909.88"
+  },
+  {
+    "flight_id": "FLT-00300",
+    "trip_id": "TRP-00300",
+    "origin_country": "İngiltere",
+    "destination_city": "İstanbul",
+    "airline": "AJet",
+    "scheduled_arrival": "2025-07-13 08:00",
+    "delay_minutes": "0",
+    "flight_cost_eur": "1110.41"
+  }
+]

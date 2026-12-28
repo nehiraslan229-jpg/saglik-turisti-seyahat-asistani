@@ -1,0 +1,25 @@
+clinic_id,name,city,specialty,base_price_eur,satisfaction_score,languages,accreditation,latitude,longitude
+CLN-001,Akdeniz Sağlık Merkezi 1,İstanbul,Diş Tedavisi,3638,4.19,Arapça|Fransızca|Rusça|Türkçe,ISO-9001,41.06302,28.97425
+CLN-002,Ege Sağlık Merkezi 2,Antalya,Saç Ekimi,2155,4.43,Arapça|Fransızca|Türkçe,Sağlık Bakanlığı Uluslararası,36.91349,30.63888
+CLN-003,Boğaziçi Sağlık Merkezi 3,İzmir,Estetik Cerrahi,4321,3.96,Arapça|Fransızca|Türkçe|İngilizce,JCI,38.46623,27.14735
+CLN-004,Körfez Sağlık Merkezi 4,Ankara,Göz Tedavisi,2775,4.24,Fransızca|Türkçe|İngilizce,ISO-9001,39.86402,32.79241
+CLN-005,Akdeniz Sağlık Merkezi 5,İstanbul,Ortopedi,6109,4.68,Arapça|Rusça|Türkçe|İngilizce,Sağlık Bakanlığı Uluslararası,41.0094,28.93403
+CLN-006,Nişantaşı Sağlık Merkezi 6,Antalya,Check-Up Paketi,1229,4.63,Almanca|Türkçe|İngilizce,Sağlık Bakanlığı Uluslararası,36.8351,30.77986
+CLN-007,Boğaziçi Sağlık Merkezi 7,İzmir,Termal ve Fizik Tedavi,1777,4.41,Almanca|Fransızca|Türkçe|İngilizce,ISO-9001,38.48363,27.07944
+CLN-008,Akdeniz Sağlık Merkezi 8,Ankara,Diş Tedavisi,3617,4.76,Almanca|Fransızca|Rusça|Türkçe,JCI,40.00775,32.86912
+CLN-009,Nişantaşı Sağlık Merkezi 9,İstanbul,Saç Ekimi,2381,4.67,Almanca|Arapça|Rusça|Türkçe,JCI,41.00066,29.02987
+CLN-010,Hisar Sağlık Merkezi 10,Antalya,Estetik Cerrahi,4443,4.01,Almanca|Fransızca|Rusça|Türkçe,Sağlık Bakanlığı Uluslararası,36.8689,30.75619
+CLN-011,Anadolu Sağlık Merkezi 11,İzmir,Göz Tedavisi,3054,4.09,Arapça|Fransızca|Türkçe|İngilizce,Sağlık Bakanlığı Uluslararası,38.45365,27.10128
+CLN-012,Akdeniz Sağlık Merkezi 12,Ankara,Ortopedi,7833,4.83,Arapça|Rusça|Türkçe|İngilizce,JCI,39.97726,32.84364
+CLN-013,Boğaziçi Sağlık Merkezi 13,İstanbul,Check-Up Paketi,1277,4.57,Almanca|Fransızca|Türkçe,Sağlık Bakanlığı Uluslararası,41.06942,28.93475
+CLN-014,Çamlıca Sağlık Merkezi 14,Antalya,Termal ve Fizik Tedavi,2333,4.21,Almanca|Arapça|Türkçe|İngilizce,JCI,36.87239,30.64267
+CLN-015,Kordon Sağlık Merkezi 15,İzmir,Diş Tedavisi,2441,4.08,Arapça|Fransızca|Türkçe,ISO-9001,38.39258,27.127
+CLN-016,Marmara Sağlık Merkezi 16,Ankara,Saç Ekimi,3412,4.24,Almanca|Arapça|Rusça|Türkçe,ISO-9001,39.95003,32.86665
+CLN-017,Ege Sağlık Merkezi 17,İstanbul,Estetik Cerrahi,6011,4.13,Almanca|Arapça|Türkçe|İngilizce,JCI,41.03745,28.95053
+CLN-018,Hisar Sağlık Merkezi 18,Antalya,Göz Tedavisi,1753,4.41,Almanca|Türkçe|İngilizce,ISO-9001,36.92871,30.77519
+CLN-019,Hisar Sağlık Merkezi 19,İzmir,Ortopedi,8954,4.84,Arapça|Fransızca|Türkçe|İngilizce,ISO-9001,38.37069,27.16061
+CLN-020,Kordon Sağlık Merkezi 20,Ankara,Check-Up Paketi,1068,4.8,Almanca|Arapça|Rusça|Türkçe,Sağlık Bakanlığı Uluslararası,39.96994,32.79273
+CLN-021,Çamlıca Sağlık Merkezi 21,İstanbul,Termal ve Fizik Tedavi,2417,4.94,Rusça|Türkçe|İngilizce,Sağlık Bakanlığı Uluslararası,41.02794,29.02895
+CLN-022,Konyaaltı Sağlık Merkezi 22,Antalya,Diş Tedavisi,4147,4.27,Almanca|Arapça|Rusça|Türkçe,Sağlık Bakanlığı Uluslararası,36.91579,30.6877
+CLN-023,Anadolu Sağlık Merkezi 23,İzmir,Saç Ekimi,2966,4.66,Almanca|Arapça|Türkçe|İngilizce,Sağlık Bakanlığı Uluslararası,38.48062,27.13774
+CLN-024,Boğaziçi Sağlık Merkezi 24,Ankara,Estetik Cerrahi,4422,4.36,Almanca|Arapça|Türkçe|İngilizce,ISO-9001,39.96586,32.90374

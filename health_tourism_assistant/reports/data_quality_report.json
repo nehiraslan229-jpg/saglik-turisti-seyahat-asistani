@@ -1,0 +1,335 @@
+{
+  "scale": "small",
+  "generatedAt": "2026-12-27T23:43:29.459Z",
+  "durationMs": 191.7,
+  "totals": {
+    "bronzeRecords": 3186,
+    "silverRecords": 3174,
+    "removedRecords": 12,
+    "goldSummaryTables": 6
+  },
+  "tables": [
+    {
+      "table": "patients",
+      "bronzeCount": 307,
+      "silverCount": 300,
+      "removedCount": 7,
+      "duplicatesRemoved": 4,
+      "invalidRemoved": 2,
+      "missingRemoved": 1,
+      "completenessPct": 97.7
+    },
+    {
+      "table": "trips",
+      "bronzeCount": 304,
+      "silverCount": 300,
+      "removedCount": 4,
+      "duplicatesRemoved": 2,
+      "invalidRemoved": 2,
+      "missingRemoved": 0,
+      "completenessPct": 98.7
+    },
+    {
+      "table": "clinics",
+      "bronzeCount": 24,
+      "silverCount": 24,
+      "removedCount": 0,
+      "duplicatesRemoved": 0,
+      "invalidRemoved": 0,
+      "missingRemoved": 0,
+      "completenessPct": 100
+    },
+    {
+      "table": "hotels",
+      "bronzeCount": 30,
+      "silverCount": 30,
+      "removedCount": 0,
+      "duplicatesRemoved": 0,
+      "invalidRemoved": 0,
+      "missingRemoved": 0,
+      "completenessPct": 100
+    },
+    {
+      "table": "flights",
+      "bronzeCount": 300,
+      "silverCount": 300,
+      "removedCount": 0,
+      "duplicatesRemoved": 0,
+      "invalidRemoved": 0,
+      "missingRemoved": 0,
+      "completenessPct": 100
+    },
+    {
+      "table": "appointments",
+      "bronzeCount": 300,
+      "silverCount": 300,
+      "removedCount": 0,
+      "duplicatesRemoved": 0,
+      "invalidRemoved": 0,
+      "missingRemoved": 0,
+      "completenessPct": 100
+    },
+    {
+      "table": "expenses",
+      "bronzeCount": 1501,
+      "silverCount": 1500,
+      "removedCount": 1,
+      "duplicatesRemoved": 0,
+      "invalidRemoved": 1,
+      "missingRemoved": 0,
+      "completenessPct": 99.9
+    },
+    {
+      "table": "reviews",
+      "bronzeCount": 300,
+      "silverCount": 300,
+      "removedCount": 0,
+      "duplicatesRemoved": 0,
+      "invalidRemoved": 0,
+      "missingRemoved": 0,
+      "completenessPct": 100
+    }
+  ],
+  "issues": [
+    {
+      "table": "patients",
+      "issueType": "Tekrarlanan kayıt",
+      "recordId": "PAT-00001",
+      "detail": "Aynı patient_id değeri birden fazla kez bulundu.",
+      "resolution": "Tekilleştirildi (dropDuplicates)."
+    },
+    {
+      "table": "patients",
+      "issueType": "Tekrarlanan kayıt",
+      "recordId": "PAT-00002",
+      "detail": "Aynı patient_id değeri birden fazla kez bulundu.",
+      "resolution": "Tekilleştirildi (dropDuplicates)."
+    },
+    {
+      "table": "patients",
+      "issueType": "Tekrarlanan kayıt",
+      "recordId": "PAT-00003",
+      "detail": "Aynı patient_id değeri birden fazla kez bulundu.",
+      "resolution": "Tekilleştirildi (dropDuplicates)."
+    },
+    {
+      "table": "patients",
+      "issueType": "Tekrarlanan kayıt",
+      "recordId": "PAT-00004",
+      "detail": "Aynı patient_id değeri birden fazla kez bulundu.",
+      "resolution": "Tekilleştirildi (dropDuplicates)."
+    },
+    {
+      "table": "patients",
+      "issueType": "Hatalı değer",
+      "recordId": "PAT-BAD-001",
+      "detail": "Geçersiz yaş değeri: -7.",
+      "resolution": "18-100 aralığı kuralıyla elendi."
+    },
+    {
+      "table": "patients",
+      "issueType": "Eksik veri",
+      "recordId": "PAT-BAD-002",
+      "detail": "Ülke (country) bilgisi boş.",
+      "resolution": "Silver katmanında elendi."
+    },
+    {
+      "table": "patients",
+      "issueType": "Hatalı değer",
+      "recordId": "PAT-BAD-003",
+      "detail": "Geçersiz yaş değeri: 145.",
+      "resolution": "18-100 aralığı kuralıyla elendi."
+    },
+    {
+      "table": "trips",
+      "issueType": "Tekrarlanan kayıt",
+      "recordId": "TRP-00001",
+      "detail": "Aynı trip_id değeri birden fazla kez bulundu.",
+      "resolution": "Tekilleştirildi (dropDuplicates)."
+    },
+    {
+      "table": "trips",
+      "issueType": "Tekrarlanan kayıt",
+      "recordId": "TRP-00002",
+      "detail": "Aynı trip_id değeri birden fazla kez bulundu.",
+      "resolution": "Tekilleştirildi (dropDuplicates)."
+    },
+    {
+      "table": "trips",
+      "issueType": "Hatalı değer",
+      "recordId": "TRP-BAD-001",
+      "detail": "Negatif/sıfır seyahat maliyeti: €-1450.",
+      "resolution": "Pozitif maliyet kuralıyla elendi."
+    },
+    {
+      "table": "trips",
+      "issueType": "Hatalı değer",
+      "recordId": "TRP-BAD-002",
+      "detail": "Geçersiz seyahat süresi: 0 gün.",
+      "resolution": "Süre > 0 kuralıyla elendi."
+    },
+    {
+      "table": "expenses",
+      "issueType": "Hatalı değer",
+      "recordId": "EXP-BAD-001",
+      "detail": "Negatif harcama tutarı: €-95.",
+      "resolution": "Tutar >= 0 kuralıyla elendi."
+    }
+  ],
+  "samples": {
+    "bronzePatients": [
+      {
+        "patient_id": "PAT-00001",
+        "country": "Rusya",
+        "age": "43",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "Rusça",
+        "companion_count": "0"
+      },
+      {
+        "patient_id": "PAT-00002",
+        "country": "Hollanda",
+        "age": "39",
+        "gender": "Erkek",
+        "preferred_language": "İngilizce",
+        "companion_count": "1"
+      },
+      {
+        "patient_id": "PAT-00003",
+        "country": "İspanya",
+        "age": "49",
+        "gender": "Erkek",
+        "preferred_language": "İngilizce",
+        "companion_count": "0"
+      },
+      {
+        "patient_id": "PAT-00004",
+        "country": "Suudi Arabistan",
+        "age": "43",
+        "gender": "Kadın",
+        "preferred_language": "Arapça",
+        "companion_count": "1"
+      },
+      {
+        "patient_id": "PAT-00005",
+        "country": "BAE",
+        "age": "32",
+        "gender": "Erkek",
+        "preferred_language": "Arapça",
+        "companion_count": "0"
+      },
+      {
+        "patient_id": "PAT-00006",
+        "country": "Rusya",
+        "age": "49",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "Rusça",
+        "companion_count": "2"
+      },
+      {
+        "patient_id": "PAT-00007",
+        "country": "Suudi Arabistan",
+        "age": "43",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "Arapça",
+        "companion_count": "1"
+      },
+      {
+        "patient_id": "PAT-00008",
+        "country": "İtalya",
+        "age": "28",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "İngilizce",
+        "companion_count": "0"
+      }
+    ],
+    "silverPatients": [
+      {
+        "patient_id": "PAT-00001",
+        "country": "Rusya",
+        "age": "43",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "Rusça",
+        "companion_count": "0"
+      },
+      {
+        "patient_id": "PAT-00002",
+        "country": "Hollanda",
+        "age": "39",
+        "gender": "Erkek",
+        "preferred_language": "İngilizce",
+        "companion_count": "1"
+      },
+      {
+        "patient_id": "PAT-00003",
+        "country": "İspanya",
+        "age": "49",
+        "gender": "Erkek",
+        "preferred_language": "İngilizce",
+        "companion_count": "0"
+      },
+      {
+        "patient_id": "PAT-00004",
+        "country": "Suudi Arabistan",
+        "age": "43",
+        "gender": "Kadın",
+        "preferred_language": "Arapça",
+        "companion_count": "1"
+      },
+      {
+        "patient_id": "PAT-00005",
+        "country": "BAE",
+        "age": "32",
+        "gender": "Erkek",
+        "preferred_language": "Arapça",
+        "companion_count": "0"
+      },
+      {
+        "patient_id": "PAT-00006",
+        "country": "Rusya",
+        "age": "49",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "Rusça",
+        "companion_count": "2"
+      },
+      {
+        "patient_id": "PAT-00007",
+        "country": "Suudi Arabistan",
+        "age": "43",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "Arapça",
+        "companion_count": "1"
+      },
+      {
+        "patient_id": "PAT-00008",
+        "country": "İtalya",
+        "age": "28",
+        "gender": "Belirtilmemiş",
+        "preferred_language": "İngilizce",
+        "companion_count": "0"
+      }
+    ],
+    "goldByCity": [
+      {
+        "city": "Ankara",
+        "trip_count": 43,
+        "avg_cost_eur": 6613.18
+      },
+      {
+        "city": "İstanbul",
+        "trip_count": 124,
+        "avg_cost_eur": 6487.72
+      },
+      {
+        "city": "İzmir",
+        "trip_count": 54,
+        "avg_cost_eur": 6324.95
+      },
+      {
+        "city": "Antalya",
+        "trip_count": 79,
+        "avg_cost_eur": 5323.39
+      }
+    ]
+  }
+}

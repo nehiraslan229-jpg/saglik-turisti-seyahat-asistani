@@ -1,0 +1,2402 @@
+[
+  {
+    "appointment_id": "APP-00001",
+    "trip_id": "TRP-00001",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-02-18",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00002",
+    "trip_id": "TRP-00002",
+    "clinic_id": "CLN-020",
+    "appointment_date": "2025-11-15",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00003",
+    "trip_id": "TRP-00003",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-05-15",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00004",
+    "trip_id": "TRP-00004",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-01-05",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00005",
+    "trip_id": "TRP-00005",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-03-19",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00006",
+    "trip_id": "TRP-00006",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-04-26",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00007",
+    "trip_id": "TRP-00007",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-02-05",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00008",
+    "trip_id": "TRP-00008",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-08-25",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00009",
+    "trip_id": "TRP-00009",
+    "clinic_id": "CLN-011",
+    "appointment_date": "2025-11-08",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00010",
+    "trip_id": "TRP-00010",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-05-04",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00011",
+    "trip_id": "TRP-00011",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-02-25",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00012",
+    "trip_id": "TRP-00012",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-11-25",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00013",
+    "trip_id": "TRP-00013",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-02-27",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00014",
+    "trip_id": "TRP-00014",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-10-21",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00015",
+    "trip_id": "TRP-00015",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-04-03",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00016",
+    "trip_id": "TRP-00016",
+    "clinic_id": "CLN-019",
+    "appointment_date": "2025-04-18",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00017",
+    "trip_id": "TRP-00017",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-05-16",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00018",
+    "trip_id": "TRP-00018",
+    "clinic_id": "CLN-014",
+    "appointment_date": "2025-03-17",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00019",
+    "trip_id": "TRP-00019",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-10-14",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00020",
+    "trip_id": "TRP-00020",
+    "clinic_id": "CLN-011",
+    "appointment_date": "2025-07-25",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00021",
+    "trip_id": "TRP-00021",
+    "clinic_id": "CLN-004",
+    "appointment_date": "2025-10-28",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00022",
+    "trip_id": "TRP-00022",
+    "clinic_id": "CLN-012",
+    "appointment_date": "2025-11-22",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00023",
+    "trip_id": "TRP-00023",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-04-07",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00024",
+    "trip_id": "TRP-00024",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-04-09",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00025",
+    "trip_id": "TRP-00025",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-07-22",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00026",
+    "trip_id": "TRP-00026",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-04-12",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00027",
+    "trip_id": "TRP-00027",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-09-17",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00028",
+    "trip_id": "TRP-00028",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-06-28",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00029",
+    "trip_id": "TRP-00029",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-05-06",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00030",
+    "trip_id": "TRP-00030",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-12-14",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00031",
+    "trip_id": "TRP-00031",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-03-28",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00032",
+    "trip_id": "TRP-00032",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-11-11",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00033",
+    "trip_id": "TRP-00033",
+    "clinic_id": "CLN-012",
+    "appointment_date": "2025-06-15",
+    "appointment_time": "14:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00034",
+    "trip_id": "TRP-00034",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-06-14",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00035",
+    "trip_id": "TRP-00035",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-09-22",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00036",
+    "trip_id": "TRP-00036",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-12-04",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00037",
+    "trip_id": "TRP-00037",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-12-20",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00038",
+    "trip_id": "TRP-00038",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-08-22",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00039",
+    "trip_id": "TRP-00039",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-11-26",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00040",
+    "trip_id": "TRP-00040",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-09-18",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00041",
+    "trip_id": "TRP-00041",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-04-16",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00042",
+    "trip_id": "TRP-00042",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-06-05",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00043",
+    "trip_id": "TRP-00043",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-04-19",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00044",
+    "trip_id": "TRP-00044",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-08-23",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00045",
+    "trip_id": "TRP-00045",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-06-27",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00046",
+    "trip_id": "TRP-00046",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-10-15",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00047",
+    "trip_id": "TRP-00047",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-03-12",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00048",
+    "trip_id": "TRP-00048",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-11-27",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00049",
+    "trip_id": "TRP-00049",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-02-07",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00050",
+    "trip_id": "TRP-00050",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-05-20",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00051",
+    "trip_id": "TRP-00051",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-03-24",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00052",
+    "trip_id": "TRP-00052",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-08-19",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00053",
+    "trip_id": "TRP-00053",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-08-06",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00054",
+    "trip_id": "TRP-00054",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-08-27",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00055",
+    "trip_id": "TRP-00055",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-12-28",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00056",
+    "trip_id": "TRP-00056",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-11-12",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00057",
+    "trip_id": "TRP-00057",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-05-06",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00058",
+    "trip_id": "TRP-00058",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-06-08",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00059",
+    "trip_id": "TRP-00059",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-07-28",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00060",
+    "trip_id": "TRP-00060",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-06-09",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00061",
+    "trip_id": "TRP-00061",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-10-04",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00062",
+    "trip_id": "TRP-00062",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-01-20",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00063",
+    "trip_id": "TRP-00063",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-11-14",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00064",
+    "trip_id": "TRP-00064",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-12-26",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00065",
+    "trip_id": "TRP-00065",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-02-10",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00066",
+    "trip_id": "TRP-00066",
+    "clinic_id": "CLN-011",
+    "appointment_date": "2025-08-05",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00067",
+    "trip_id": "TRP-00067",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-04-24",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00068",
+    "trip_id": "TRP-00068",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-05-18",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00069",
+    "trip_id": "TRP-00069",
+    "clinic_id": "CLN-014",
+    "appointment_date": "2025-08-25",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00070",
+    "trip_id": "TRP-00070",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-07-21",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00071",
+    "trip_id": "TRP-00071",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-09-06",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00072",
+    "trip_id": "TRP-00072",
+    "clinic_id": "CLN-019",
+    "appointment_date": "2025-11-12",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00073",
+    "trip_id": "TRP-00073",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-09-28",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00074",
+    "trip_id": "TRP-00074",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-07-05",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00075",
+    "trip_id": "TRP-00075",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-03-24",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00076",
+    "trip_id": "TRP-00076",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-08-06",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00077",
+    "trip_id": "TRP-00077",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-05-23",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00078",
+    "trip_id": "TRP-00078",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-08-22",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00079",
+    "trip_id": "TRP-00079",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-02-16",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00080",
+    "trip_id": "TRP-00080",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-01-15",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00081",
+    "trip_id": "TRP-00081",
+    "clinic_id": "CLN-020",
+    "appointment_date": "2025-09-06",
+    "appointment_time": "10:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00082",
+    "trip_id": "TRP-00082",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-05-25",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00083",
+    "trip_id": "TRP-00083",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-11-16",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00084",
+    "trip_id": "TRP-00084",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-08-19",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00085",
+    "trip_id": "TRP-00085",
+    "clinic_id": "CLN-004",
+    "appointment_date": "2025-09-05",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00086",
+    "trip_id": "TRP-00086",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-09-27",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00087",
+    "trip_id": "TRP-00087",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-05-27",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00088",
+    "trip_id": "TRP-00088",
+    "clinic_id": "CLN-011",
+    "appointment_date": "2025-08-13",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00089",
+    "trip_id": "TRP-00089",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-09-08",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00090",
+    "trip_id": "TRP-00090",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-05-11",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00091",
+    "trip_id": "TRP-00091",
+    "clinic_id": "CLN-019",
+    "appointment_date": "2025-08-14",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00092",
+    "trip_id": "TRP-00092",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-10-20",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00093",
+    "trip_id": "TRP-00093",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-11-08",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00094",
+    "trip_id": "TRP-00094",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-09-28",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00095",
+    "trip_id": "TRP-00095",
+    "clinic_id": "CLN-004",
+    "appointment_date": "2025-06-26",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00096",
+    "trip_id": "TRP-00096",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-11-13",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00097",
+    "trip_id": "TRP-00097",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-04-24",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00098",
+    "trip_id": "TRP-00098",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-02-26",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00099",
+    "trip_id": "TRP-00099",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-12-06",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00100",
+    "trip_id": "TRP-00100",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-04-23",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00101",
+    "trip_id": "TRP-00101",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-06-24",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00102",
+    "trip_id": "TRP-00102",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-08-23",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00103",
+    "trip_id": "TRP-00103",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-10-07",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00104",
+    "trip_id": "TRP-00104",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-05-02",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00105",
+    "trip_id": "TRP-00105",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-12-21",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00106",
+    "trip_id": "TRP-00106",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-11-10",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00107",
+    "trip_id": "TRP-00107",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-05-09",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00108",
+    "trip_id": "TRP-00108",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-04-18",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00109",
+    "trip_id": "TRP-00109",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-12-27",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00110",
+    "trip_id": "TRP-00110",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-11-25",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00111",
+    "trip_id": "TRP-00111",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-08-12",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00112",
+    "trip_id": "TRP-00112",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-05-18",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00113",
+    "trip_id": "TRP-00113",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-06-06",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00114",
+    "trip_id": "TRP-00114",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-02-24",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00115",
+    "trip_id": "TRP-00115",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-07-12",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00116",
+    "trip_id": "TRP-00116",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-07-15",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00117",
+    "trip_id": "TRP-00117",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-09-20",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00118",
+    "trip_id": "TRP-00118",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-06-16",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00119",
+    "trip_id": "TRP-00119",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-11-27",
+    "appointment_time": "10:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00120",
+    "trip_id": "TRP-00120",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-01-19",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00121",
+    "trip_id": "TRP-00121",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-06-11",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00122",
+    "trip_id": "TRP-00122",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-10-17",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00123",
+    "trip_id": "TRP-00123",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-02-28",
+    "appointment_time": "14:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00124",
+    "trip_id": "TRP-00124",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-04-28",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00125",
+    "trip_id": "TRP-00125",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-07-17",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00126",
+    "trip_id": "TRP-00126",
+    "clinic_id": "CLN-019",
+    "appointment_date": "2025-02-20",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00127",
+    "trip_id": "TRP-00127",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-04-09",
+    "appointment_time": "09:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00128",
+    "trip_id": "TRP-00128",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-04-16",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00129",
+    "trip_id": "TRP-00129",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-10-14",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00130",
+    "trip_id": "TRP-00130",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-06-16",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00131",
+    "trip_id": "TRP-00131",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-03-27",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00132",
+    "trip_id": "TRP-00132",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-07-12",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00133",
+    "trip_id": "TRP-00133",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-05-19",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00134",
+    "trip_id": "TRP-00134",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-01-07",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00135",
+    "trip_id": "TRP-00135",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-04-05",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00136",
+    "trip_id": "TRP-00136",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-08-09",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00137",
+    "trip_id": "TRP-00137",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-07-19",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00138",
+    "trip_id": "TRP-00138",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-12-25",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00139",
+    "trip_id": "TRP-00139",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-05-08",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00140",
+    "trip_id": "TRP-00140",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-06-14",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00141",
+    "trip_id": "TRP-00141",
+    "clinic_id": "CLN-004",
+    "appointment_date": "2025-12-04",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00142",
+    "trip_id": "TRP-00142",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-09-12",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00143",
+    "trip_id": "TRP-00143",
+    "clinic_id": "CLN-019",
+    "appointment_date": "2025-06-22",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00144",
+    "trip_id": "TRP-00144",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-07-27",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00145",
+    "trip_id": "TRP-00145",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-12-04",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00146",
+    "trip_id": "TRP-00146",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-06-18",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00147",
+    "trip_id": "TRP-00147",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-04-10",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00148",
+    "trip_id": "TRP-00148",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-10-23",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00149",
+    "trip_id": "TRP-00149",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-10-11",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00150",
+    "trip_id": "TRP-00150",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-11-19",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00151",
+    "trip_id": "TRP-00151",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-04-24",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00152",
+    "trip_id": "TRP-00152",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-03-13",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00153",
+    "trip_id": "TRP-00153",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-04-14",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00154",
+    "trip_id": "TRP-00154",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-09-16",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00155",
+    "trip_id": "TRP-00155",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-04-14",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00156",
+    "trip_id": "TRP-00156",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-09-11",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00157",
+    "trip_id": "TRP-00157",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-01-02",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00158",
+    "trip_id": "TRP-00158",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-02-22",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00159",
+    "trip_id": "TRP-00159",
+    "clinic_id": "CLN-012",
+    "appointment_date": "2025-07-04",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00160",
+    "trip_id": "TRP-00160",
+    "clinic_id": "CLN-012",
+    "appointment_date": "2025-12-16",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00161",
+    "trip_id": "TRP-00161",
+    "clinic_id": "CLN-012",
+    "appointment_date": "2025-04-08",
+    "appointment_time": "10:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00162",
+    "trip_id": "TRP-00162",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-11-07",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00163",
+    "trip_id": "TRP-00163",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-07-04",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00164",
+    "trip_id": "TRP-00164",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-01-25",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00165",
+    "trip_id": "TRP-00165",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-06-20",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00166",
+    "trip_id": "TRP-00166",
+    "clinic_id": "CLN-014",
+    "appointment_date": "2025-06-02",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00167",
+    "trip_id": "TRP-00167",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-07-28",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00168",
+    "trip_id": "TRP-00168",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-10-16",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00169",
+    "trip_id": "TRP-00169",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-09-25",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00170",
+    "trip_id": "TRP-00170",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-08-13",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00171",
+    "trip_id": "TRP-00171",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-05-07",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00172",
+    "trip_id": "TRP-00172",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-03-23",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00173",
+    "trip_id": "TRP-00173",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-07-10",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00174",
+    "trip_id": "TRP-00174",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-03-13",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00175",
+    "trip_id": "TRP-00175",
+    "clinic_id": "CLN-007",
+    "appointment_date": "2025-10-22",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00176",
+    "trip_id": "TRP-00176",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-09-22",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00177",
+    "trip_id": "TRP-00177",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-01-17",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00178",
+    "trip_id": "TRP-00178",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-09-16",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00179",
+    "trip_id": "TRP-00179",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-05-19",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00180",
+    "trip_id": "TRP-00180",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-09-06",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00181",
+    "trip_id": "TRP-00181",
+    "clinic_id": "CLN-004",
+    "appointment_date": "2025-04-23",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00182",
+    "trip_id": "TRP-00182",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-06-25",
+    "appointment_time": "09:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00183",
+    "trip_id": "TRP-00183",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-09-09",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00184",
+    "trip_id": "TRP-00184",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-06-21",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00185",
+    "trip_id": "TRP-00185",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-08-06",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00186",
+    "trip_id": "TRP-00186",
+    "clinic_id": "CLN-007",
+    "appointment_date": "2025-07-06",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00187",
+    "trip_id": "TRP-00187",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-05-24",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00188",
+    "trip_id": "TRP-00188",
+    "clinic_id": "CLN-012",
+    "appointment_date": "2025-09-26",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00189",
+    "trip_id": "TRP-00189",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-05-20",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00190",
+    "trip_id": "TRP-00190",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-09-13",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00191",
+    "trip_id": "TRP-00191",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-06-27",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00192",
+    "trip_id": "TRP-00192",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-08-18",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00193",
+    "trip_id": "TRP-00193",
+    "clinic_id": "CLN-014",
+    "appointment_date": "2025-03-28",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00194",
+    "trip_id": "TRP-00194",
+    "clinic_id": "CLN-011",
+    "appointment_date": "2025-02-24",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00195",
+    "trip_id": "TRP-00195",
+    "clinic_id": "CLN-007",
+    "appointment_date": "2025-02-02",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00196",
+    "trip_id": "TRP-00196",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-09-26",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00197",
+    "trip_id": "TRP-00197",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-08-16",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00198",
+    "trip_id": "TRP-00198",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-03-03",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00199",
+    "trip_id": "TRP-00199",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-08-13",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00200",
+    "trip_id": "TRP-00200",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-07-04",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00201",
+    "trip_id": "TRP-00201",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-11-04",
+    "appointment_time": "09:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00202",
+    "trip_id": "TRP-00202",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-03-08",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00203",
+    "trip_id": "TRP-00203",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-06-20",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00204",
+    "trip_id": "TRP-00204",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-10-19",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00205",
+    "trip_id": "TRP-00205",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-09-25",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00206",
+    "trip_id": "TRP-00206",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-04-20",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00207",
+    "trip_id": "TRP-00207",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-11-20",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00208",
+    "trip_id": "TRP-00208",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-07-25",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00209",
+    "trip_id": "TRP-00209",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-07-11",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00210",
+    "trip_id": "TRP-00210",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-07-06",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00211",
+    "trip_id": "TRP-00211",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-03-27",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00212",
+    "trip_id": "TRP-00212",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-10-02",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00213",
+    "trip_id": "TRP-00213",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-10-20",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00214",
+    "trip_id": "TRP-00214",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-09-05",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00215",
+    "trip_id": "TRP-00215",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-04-06",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00216",
+    "trip_id": "TRP-00216",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-08-02",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00217",
+    "trip_id": "TRP-00217",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-04-11",
+    "appointment_time": "10:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00218",
+    "trip_id": "TRP-00218",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-12-19",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00219",
+    "trip_id": "TRP-00219",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-07-27",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00220",
+    "trip_id": "TRP-00220",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-05-24",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00221",
+    "trip_id": "TRP-00221",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-06-18",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00222",
+    "trip_id": "TRP-00222",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-01-04",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00223",
+    "trip_id": "TRP-00223",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-10-04",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00224",
+    "trip_id": "TRP-00224",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-06-27",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00225",
+    "trip_id": "TRP-00225",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-07-08",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00226",
+    "trip_id": "TRP-00226",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-10-18",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00227",
+    "trip_id": "TRP-00227",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-07-04",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00228",
+    "trip_id": "TRP-00228",
+    "clinic_id": "CLN-004",
+    "appointment_date": "2025-12-25",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00229",
+    "trip_id": "TRP-00229",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-03-09",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00230",
+    "trip_id": "TRP-00230",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-08-08",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00231",
+    "trip_id": "TRP-00231",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-03-28",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00232",
+    "trip_id": "TRP-00232",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-03-15",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00233",
+    "trip_id": "TRP-00233",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-09-23",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00234",
+    "trip_id": "TRP-00234",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-04-07",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00235",
+    "trip_id": "TRP-00235",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-04-17",
+    "appointment_time": "12:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00236",
+    "trip_id": "TRP-00236",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-04-07",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00237",
+    "trip_id": "TRP-00237",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-03-15",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00238",
+    "trip_id": "TRP-00238",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-11-23",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00239",
+    "trip_id": "TRP-00239",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-03-15",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00240",
+    "trip_id": "TRP-00240",
+    "clinic_id": "CLN-014",
+    "appointment_date": "2025-09-26",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00241",
+    "trip_id": "TRP-00241",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-09-07",
+    "appointment_time": "10:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00242",
+    "trip_id": "TRP-00242",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-03-12",
+    "appointment_time": "14:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00243",
+    "trip_id": "TRP-00243",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-11-15",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00244",
+    "trip_id": "TRP-00244",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-11-27",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00245",
+    "trip_id": "TRP-00245",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-12-28",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00246",
+    "trip_id": "TRP-00246",
+    "clinic_id": "CLN-023",
+    "appointment_date": "2025-06-12",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00247",
+    "trip_id": "TRP-00247",
+    "clinic_id": "CLN-018",
+    "appointment_date": "2025-05-13",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00248",
+    "trip_id": "TRP-00248",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-02-24",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00249",
+    "trip_id": "TRP-00249",
+    "clinic_id": "CLN-003",
+    "appointment_date": "2025-12-17",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00250",
+    "trip_id": "TRP-00250",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-11-23",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00251",
+    "trip_id": "TRP-00251",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-03-18",
+    "appointment_time": "14:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00252",
+    "trip_id": "TRP-00252",
+    "clinic_id": "CLN-010",
+    "appointment_date": "2025-07-18",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00253",
+    "trip_id": "TRP-00253",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-04-16",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00254",
+    "trip_id": "TRP-00254",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-02-02",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00255",
+    "trip_id": "TRP-00255",
+    "clinic_id": "CLN-014",
+    "appointment_date": "2025-02-11",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00256",
+    "trip_id": "TRP-00256",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-09-19",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00257",
+    "trip_id": "TRP-00257",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-12-03",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00258",
+    "trip_id": "TRP-00258",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-01-08",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00259",
+    "trip_id": "TRP-00259",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-06-16",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00260",
+    "trip_id": "TRP-00260",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-01-12",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00261",
+    "trip_id": "TRP-00261",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-06-18",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00262",
+    "trip_id": "TRP-00262",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-04-04",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00263",
+    "trip_id": "TRP-00263",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-08-18",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00264",
+    "trip_id": "TRP-00264",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-11-19",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00265",
+    "trip_id": "TRP-00265",
+    "clinic_id": "CLN-019",
+    "appointment_date": "2025-03-24",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00266",
+    "trip_id": "TRP-00266",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-08-16",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00267",
+    "trip_id": "TRP-00267",
+    "clinic_id": "CLN-002",
+    "appointment_date": "2025-06-03",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00268",
+    "trip_id": "TRP-00268",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-07-25",
+    "appointment_time": "15:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00269",
+    "trip_id": "TRP-00269",
+    "clinic_id": "CLN-007",
+    "appointment_date": "2025-07-24",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00270",
+    "trip_id": "TRP-00270",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-07-06",
+    "appointment_time": "11:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00271",
+    "trip_id": "TRP-00271",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-06-16",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00272",
+    "trip_id": "TRP-00272",
+    "clinic_id": "CLN-011",
+    "appointment_date": "2025-03-25",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00273",
+    "trip_id": "TRP-00273",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-06-03",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00274",
+    "trip_id": "TRP-00274",
+    "clinic_id": "CLN-014",
+    "appointment_date": "2025-10-20",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00275",
+    "trip_id": "TRP-00275",
+    "clinic_id": "CLN-011",
+    "appointment_date": "2025-04-24",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00276",
+    "trip_id": "TRP-00276",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-05-28",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00277",
+    "trip_id": "TRP-00277",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-11-04",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00278",
+    "trip_id": "TRP-00278",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-06-17",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00279",
+    "trip_id": "TRP-00279",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-12-05",
+    "appointment_time": "10:00",
+    "status": "Riskli"
+  },
+  {
+    "appointment_id": "APP-00280",
+    "trip_id": "TRP-00280",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-12-23",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00281",
+    "trip_id": "TRP-00281",
+    "clinic_id": "CLN-024",
+    "appointment_date": "2025-07-15",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00282",
+    "trip_id": "TRP-00282",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-06-03",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00283",
+    "trip_id": "TRP-00283",
+    "clinic_id": "CLN-021",
+    "appointment_date": "2025-01-26",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00284",
+    "trip_id": "TRP-00284",
+    "clinic_id": "CLN-008",
+    "appointment_date": "2025-05-10",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00285",
+    "trip_id": "TRP-00285",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-11-04",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00286",
+    "trip_id": "TRP-00286",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-11-14",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00287",
+    "trip_id": "TRP-00287",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-08-06",
+    "appointment_time": "14:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00288",
+    "trip_id": "TRP-00288",
+    "clinic_id": "CLN-006",
+    "appointment_date": "2025-06-27",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00289",
+    "trip_id": "TRP-00289",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-06-28",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00290",
+    "trip_id": "TRP-00290",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-06-09",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00291",
+    "trip_id": "TRP-00291",
+    "clinic_id": "CLN-009",
+    "appointment_date": "2025-05-08",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00292",
+    "trip_id": "TRP-00292",
+    "clinic_id": "CLN-015",
+    "appointment_date": "2025-03-22",
+    "appointment_time": "13:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00293",
+    "trip_id": "TRP-00293",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-05-03",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00294",
+    "trip_id": "TRP-00294",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-03-26",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00295",
+    "trip_id": "TRP-00295",
+    "clinic_id": "CLN-005",
+    "appointment_date": "2025-09-07",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00296",
+    "trip_id": "TRP-00296",
+    "clinic_id": "CLN-017",
+    "appointment_date": "2025-10-20",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00297",
+    "trip_id": "TRP-00297",
+    "clinic_id": "CLN-001",
+    "appointment_date": "2025-08-23",
+    "appointment_time": "15:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00298",
+    "trip_id": "TRP-00298",
+    "clinic_id": "CLN-022",
+    "appointment_date": "2025-04-16",
+    "appointment_time": "12:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00299",
+    "trip_id": "TRP-00299",
+    "clinic_id": "CLN-016",
+    "appointment_date": "2025-06-16",
+    "appointment_time": "09:00",
+    "status": "Planlandı"
+  },
+  {
+    "appointment_id": "APP-00300",
+    "trip_id": "TRP-00300",
+    "clinic_id": "CLN-013",
+    "appointment_date": "2025-07-14",
+    "appointment_time": "10:00",
+    "status": "Planlandı"
+  }
+]

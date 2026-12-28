@@ -1,0 +1,9002 @@
+[
+  {
+    "expense_id": "EXP-000001",
+    "trip_id": "TRP-00001",
+    "category": "Tedavi",
+    "amount_eur": "2622.12"
+  },
+  {
+    "expense_id": "EXP-000002",
+    "trip_id": "TRP-00001",
+    "category": "Otel",
+    "amount_eur": "364"
+  },
+  {
+    "expense_id": "EXP-000003",
+    "trip_id": "TRP-00001",
+    "category": "Uçak",
+    "amount_eur": "455.12"
+  },
+  {
+    "expense_id": "EXP-000004",
+    "trip_id": "TRP-00001",
+    "category": "Transfer",
+    "amount_eur": "120.66"
+  },
+  {
+    "expense_id": "EXP-000005",
+    "trip_id": "TRP-00001",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "359.04"
+  },
+  {
+    "expense_id": "EXP-000006",
+    "trip_id": "TRP-00002",
+    "category": "Tedavi",
+    "amount_eur": "1004.62"
+  },
+  {
+    "expense_id": "EXP-000007",
+    "trip_id": "TRP-00002",
+    "category": "Otel",
+    "amount_eur": "1097.4"
+  },
+  {
+    "expense_id": "EXP-000008",
+    "trip_id": "TRP-00002",
+    "category": "Uçak",
+    "amount_eur": "632.32"
+  },
+  {
+    "expense_id": "EXP-000009",
+    "trip_id": "TRP-00002",
+    "category": "Transfer",
+    "amount_eur": "135.19"
+  },
+  {
+    "expense_id": "EXP-000010",
+    "trip_id": "TRP-00002",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1721.49"
+  },
+  {
+    "expense_id": "EXP-000011",
+    "trip_id": "TRP-00003",
+    "category": "Tedavi",
+    "amount_eur": "3623.27"
+  },
+  {
+    "expense_id": "EXP-000012",
+    "trip_id": "TRP-00003",
+    "category": "Otel",
+    "amount_eur": "455"
+  },
+  {
+    "expense_id": "EXP-000013",
+    "trip_id": "TRP-00003",
+    "category": "Uçak",
+    "amount_eur": "329.05"
+  },
+  {
+    "expense_id": "EXP-000014",
+    "trip_id": "TRP-00003",
+    "category": "Transfer",
+    "amount_eur": "137.73"
+  },
+  {
+    "expense_id": "EXP-000015",
+    "trip_id": "TRP-00003",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "532.95"
+  },
+  {
+    "expense_id": "EXP-000016",
+    "trip_id": "TRP-00004",
+    "category": "Tedavi",
+    "amount_eur": "2326.5"
+  },
+  {
+    "expense_id": "EXP-000017",
+    "trip_id": "TRP-00004",
+    "category": "Otel",
+    "amount_eur": "1486.8"
+  },
+  {
+    "expense_id": "EXP-000018",
+    "trip_id": "TRP-00004",
+    "category": "Uçak",
+    "amount_eur": "875.22"
+  },
+  {
+    "expense_id": "EXP-000019",
+    "trip_id": "TRP-00004",
+    "category": "Transfer",
+    "amount_eur": "150.55"
+  },
+  {
+    "expense_id": "EXP-000020",
+    "trip_id": "TRP-00004",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "890.8"
+  },
+  {
+    "expense_id": "EXP-000021",
+    "trip_id": "TRP-00005",
+    "category": "Tedavi",
+    "amount_eur": "3190.03"
+  },
+  {
+    "expense_id": "EXP-000022",
+    "trip_id": "TRP-00005",
+    "category": "Otel",
+    "amount_eur": "774"
+  },
+  {
+    "expense_id": "EXP-000023",
+    "trip_id": "TRP-00005",
+    "category": "Uçak",
+    "amount_eur": "605.12"
+  },
+  {
+    "expense_id": "EXP-000024",
+    "trip_id": "TRP-00005",
+    "category": "Transfer",
+    "amount_eur": "119.58"
+  },
+  {
+    "expense_id": "EXP-000025",
+    "trip_id": "TRP-00005",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "234.93"
+  },
+  {
+    "expense_id": "EXP-000026",
+    "trip_id": "TRP-00006",
+    "category": "Tedavi",
+    "amount_eur": "4699.93"
+  },
+  {
+    "expense_id": "EXP-000027",
+    "trip_id": "TRP-00006",
+    "category": "Otel",
+    "amount_eur": "2244"
+  },
+  {
+    "expense_id": "EXP-000028",
+    "trip_id": "TRP-00006",
+    "category": "Uçak",
+    "amount_eur": "1342.15"
+  },
+  {
+    "expense_id": "EXP-000029",
+    "trip_id": "TRP-00006",
+    "category": "Transfer",
+    "amount_eur": "173.47"
+  },
+  {
+    "expense_id": "EXP-000030",
+    "trip_id": "TRP-00006",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "951.58"
+  },
+  {
+    "expense_id": "EXP-000031",
+    "trip_id": "TRP-00007",
+    "category": "Tedavi",
+    "amount_eur": "3925.72"
+  },
+  {
+    "expense_id": "EXP-000032",
+    "trip_id": "TRP-00007",
+    "category": "Otel",
+    "amount_eur": "1185.9"
+  },
+  {
+    "expense_id": "EXP-000033",
+    "trip_id": "TRP-00007",
+    "category": "Uçak",
+    "amount_eur": "1082.57"
+  },
+  {
+    "expense_id": "EXP-000034",
+    "trip_id": "TRP-00007",
+    "category": "Transfer",
+    "amount_eur": "149.66"
+  },
+  {
+    "expense_id": "EXP-000035",
+    "trip_id": "TRP-00007",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "608.14"
+  },
+  {
+    "expense_id": "EXP-000036",
+    "trip_id": "TRP-00008",
+    "category": "Tedavi",
+    "amount_eur": "2682.93"
+  },
+  {
+    "expense_id": "EXP-000037",
+    "trip_id": "TRP-00008",
+    "category": "Otel",
+    "amount_eur": "500"
+  },
+  {
+    "expense_id": "EXP-000038",
+    "trip_id": "TRP-00008",
+    "category": "Uçak",
+    "amount_eur": "288.99"
+  },
+  {
+    "expense_id": "EXP-000039",
+    "trip_id": "TRP-00008",
+    "category": "Transfer",
+    "amount_eur": "181.93"
+  },
+  {
+    "expense_id": "EXP-000040",
+    "trip_id": "TRP-00008",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "329.42"
+  },
+  {
+    "expense_id": "EXP-000041",
+    "trip_id": "TRP-00009",
+    "category": "Tedavi",
+    "amount_eur": "3091.72"
+  },
+  {
+    "expense_id": "EXP-000042",
+    "trip_id": "TRP-00009",
+    "category": "Otel",
+    "amount_eur": "855"
+  },
+  {
+    "expense_id": "EXP-000043",
+    "trip_id": "TRP-00009",
+    "category": "Uçak",
+    "amount_eur": "604.64"
+  },
+  {
+    "expense_id": "EXP-000044",
+    "trip_id": "TRP-00009",
+    "category": "Transfer",
+    "amount_eur": "98.24"
+  },
+  {
+    "expense_id": "EXP-000045",
+    "trip_id": "TRP-00009",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "290.45"
+  },
+  {
+    "expense_id": "EXP-000046",
+    "trip_id": "TRP-00010",
+    "category": "Tedavi",
+    "amount_eur": "2719.38"
+  },
+  {
+    "expense_id": "EXP-000047",
+    "trip_id": "TRP-00010",
+    "category": "Otel",
+    "amount_eur": "1522.2"
+  },
+  {
+    "expense_id": "EXP-000048",
+    "trip_id": "TRP-00010",
+    "category": "Uçak",
+    "amount_eur": "854.48"
+  },
+  {
+    "expense_id": "EXP-000049",
+    "trip_id": "TRP-00010",
+    "category": "Transfer",
+    "amount_eur": "161.25"
+  },
+  {
+    "expense_id": "EXP-000050",
+    "trip_id": "TRP-00010",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "535.52"
+  },
+  {
+    "expense_id": "EXP-000051",
+    "trip_id": "TRP-00011",
+    "category": "Tedavi",
+    "amount_eur": "4630.62"
+  },
+  {
+    "expense_id": "EXP-000052",
+    "trip_id": "TRP-00011",
+    "category": "Otel",
+    "amount_eur": "816"
+  },
+  {
+    "expense_id": "EXP-000053",
+    "trip_id": "TRP-00011",
+    "category": "Uçak",
+    "amount_eur": "385.83"
+  },
+  {
+    "expense_id": "EXP-000054",
+    "trip_id": "TRP-00011",
+    "category": "Transfer",
+    "amount_eur": "163.9"
+  },
+  {
+    "expense_id": "EXP-000055",
+    "trip_id": "TRP-00011",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "560.93"
+  },
+  {
+    "expense_id": "EXP-000056",
+    "trip_id": "TRP-00012",
+    "category": "Tedavi",
+    "amount_eur": "4488.4"
+  },
+  {
+    "expense_id": "EXP-000057",
+    "trip_id": "TRP-00012",
+    "category": "Otel",
+    "amount_eur": "415"
+  },
+  {
+    "expense_id": "EXP-000058",
+    "trip_id": "TRP-00012",
+    "category": "Uçak",
+    "amount_eur": "315.59"
+  },
+  {
+    "expense_id": "EXP-000059",
+    "trip_id": "TRP-00012",
+    "category": "Transfer",
+    "amount_eur": "125.49"
+  },
+  {
+    "expense_id": "EXP-000060",
+    "trip_id": "TRP-00012",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "466.35"
+  },
+  {
+    "expense_id": "EXP-000061",
+    "trip_id": "TRP-00013",
+    "category": "Tedavi",
+    "amount_eur": "2964.75"
+  },
+  {
+    "expense_id": "EXP-000062",
+    "trip_id": "TRP-00013",
+    "category": "Otel",
+    "amount_eur": "930"
+  },
+  {
+    "expense_id": "EXP-000063",
+    "trip_id": "TRP-00013",
+    "category": "Uçak",
+    "amount_eur": "299.04"
+  },
+  {
+    "expense_id": "EXP-000064",
+    "trip_id": "TRP-00013",
+    "category": "Transfer",
+    "amount_eur": "104.46"
+  },
+  {
+    "expense_id": "EXP-000065",
+    "trip_id": "TRP-00013",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "389.4"
+  },
+  {
+    "expense_id": "EXP-000066",
+    "trip_id": "TRP-00014",
+    "category": "Tedavi",
+    "amount_eur": "1762.08"
+  },
+  {
+    "expense_id": "EXP-000067",
+    "trip_id": "TRP-00014",
+    "category": "Otel",
+    "amount_eur": "863.76"
+  },
+  {
+    "expense_id": "EXP-000068",
+    "trip_id": "TRP-00014",
+    "category": "Uçak",
+    "amount_eur": "1014.25"
+  },
+  {
+    "expense_id": "EXP-000069",
+    "trip_id": "TRP-00014",
+    "category": "Transfer",
+    "amount_eur": "165.82"
+  },
+  {
+    "expense_id": "EXP-000070",
+    "trip_id": "TRP-00014",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "688.35"
+  },
+  {
+    "expense_id": "EXP-000071",
+    "trip_id": "TRP-00015",
+    "category": "Tedavi",
+    "amount_eur": "1551.2"
+  },
+  {
+    "expense_id": "EXP-000072",
+    "trip_id": "TRP-00015",
+    "category": "Otel",
+    "amount_eur": "995.52"
+  },
+  {
+    "expense_id": "EXP-000073",
+    "trip_id": "TRP-00015",
+    "category": "Uçak",
+    "amount_eur": "1127.04"
+  },
+  {
+    "expense_id": "EXP-000074",
+    "trip_id": "TRP-00015",
+    "category": "Transfer",
+    "amount_eur": "204.96"
+  },
+  {
+    "expense_id": "EXP-000075",
+    "trip_id": "TRP-00015",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "563.55"
+  },
+  {
+    "expense_id": "EXP-000076",
+    "trip_id": "TRP-00016",
+    "category": "Tedavi",
+    "amount_eur": "8519.57"
+  },
+  {
+    "expense_id": "EXP-000077",
+    "trip_id": "TRP-00016",
+    "category": "Otel",
+    "amount_eur": "2580"
+  },
+  {
+    "expense_id": "EXP-000078",
+    "trip_id": "TRP-00016",
+    "category": "Uçak",
+    "amount_eur": "595.3"
+  },
+  {
+    "expense_id": "EXP-000079",
+    "trip_id": "TRP-00016",
+    "category": "Transfer",
+    "amount_eur": "162.62"
+  },
+  {
+    "expense_id": "EXP-000080",
+    "trip_id": "TRP-00016",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "918.73"
+  },
+  {
+    "expense_id": "EXP-000081",
+    "trip_id": "TRP-00017",
+    "category": "Tedavi",
+    "amount_eur": "2057.65"
+  },
+  {
+    "expense_id": "EXP-000082",
+    "trip_id": "TRP-00017",
+    "category": "Otel",
+    "amount_eur": "489"
+  },
+  {
+    "expense_id": "EXP-000083",
+    "trip_id": "TRP-00017",
+    "category": "Uçak",
+    "amount_eur": "610.49"
+  },
+  {
+    "expense_id": "EXP-000084",
+    "trip_id": "TRP-00017",
+    "category": "Transfer",
+    "amount_eur": "180.66"
+  },
+  {
+    "expense_id": "EXP-000085",
+    "trip_id": "TRP-00017",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "265.97"
+  },
+  {
+    "expense_id": "EXP-000086",
+    "trip_id": "TRP-00018",
+    "category": "Tedavi",
+    "amount_eur": "2412.69"
+  },
+  {
+    "expense_id": "EXP-000087",
+    "trip_id": "TRP-00018",
+    "category": "Otel",
+    "amount_eur": "1281"
+  },
+  {
+    "expense_id": "EXP-000088",
+    "trip_id": "TRP-00018",
+    "category": "Uçak",
+    "amount_eur": "375.63"
+  },
+  {
+    "expense_id": "EXP-000089",
+    "trip_id": "TRP-00018",
+    "category": "Transfer",
+    "amount_eur": "128.81"
+  },
+  {
+    "expense_id": "EXP-000090",
+    "trip_id": "TRP-00018",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "585.83"
+  },
+  {
+    "expense_id": "EXP-000091",
+    "trip_id": "TRP-00019",
+    "category": "Tedavi",
+    "amount_eur": "2478.93"
+  },
+  {
+    "expense_id": "EXP-000092",
+    "trip_id": "TRP-00019",
+    "category": "Otel",
+    "amount_eur": "675"
+  },
+  {
+    "expense_id": "EXP-000093",
+    "trip_id": "TRP-00019",
+    "category": "Uçak",
+    "amount_eur": "333.35"
+  },
+  {
+    "expense_id": "EXP-000094",
+    "trip_id": "TRP-00019",
+    "category": "Transfer",
+    "amount_eur": "132.87"
+  },
+  {
+    "expense_id": "EXP-000095",
+    "trip_id": "TRP-00019",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "309.95"
+  },
+  {
+    "expense_id": "EXP-000096",
+    "trip_id": "TRP-00020",
+    "category": "Tedavi",
+    "amount_eur": "3246.17"
+  },
+  {
+    "expense_id": "EXP-000097",
+    "trip_id": "TRP-00020",
+    "category": "Otel",
+    "amount_eur": "1097.4"
+  },
+  {
+    "expense_id": "EXP-000098",
+    "trip_id": "TRP-00020",
+    "category": "Uçak",
+    "amount_eur": "1174.88"
+  },
+  {
+    "expense_id": "EXP-000099",
+    "trip_id": "TRP-00020",
+    "category": "Transfer",
+    "amount_eur": "139.93"
+  },
+  {
+    "expense_id": "EXP-000100",
+    "trip_id": "TRP-00020",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "531.19"
+  },
+  {
+    "expense_id": "EXP-000101",
+    "trip_id": "TRP-00021",
+    "category": "Tedavi",
+    "amount_eur": "3061.87"
+  },
+  {
+    "expense_id": "EXP-000102",
+    "trip_id": "TRP-00021",
+    "category": "Otel",
+    "amount_eur": "760"
+  },
+  {
+    "expense_id": "EXP-000103",
+    "trip_id": "TRP-00021",
+    "category": "Uçak",
+    "amount_eur": "535.26"
+  },
+  {
+    "expense_id": "EXP-000104",
+    "trip_id": "TRP-00021",
+    "category": "Transfer",
+    "amount_eur": "174.54"
+  },
+  {
+    "expense_id": "EXP-000105",
+    "trip_id": "TRP-00021",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "391.15"
+  },
+  {
+    "expense_id": "EXP-000106",
+    "trip_id": "TRP-00022",
+    "category": "Tedavi",
+    "amount_eur": "7569.15"
+  },
+  {
+    "expense_id": "EXP-000107",
+    "trip_id": "TRP-00022",
+    "category": "Otel",
+    "amount_eur": "558"
+  },
+  {
+    "expense_id": "EXP-000108",
+    "trip_id": "TRP-00022",
+    "category": "Uçak",
+    "amount_eur": "346.35"
+  },
+  {
+    "expense_id": "EXP-000109",
+    "trip_id": "TRP-00022",
+    "category": "Transfer",
+    "amount_eur": "138.9"
+  },
+  {
+    "expense_id": "EXP-000110",
+    "trip_id": "TRP-00022",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "639.11"
+  },
+  {
+    "expense_id": "EXP-000111",
+    "trip_id": "TRP-00023",
+    "category": "Tedavi",
+    "amount_eur": "3789.6"
+  },
+  {
+    "expense_id": "EXP-000112",
+    "trip_id": "TRP-00023",
+    "category": "Otel",
+    "amount_eur": "608"
+  },
+  {
+    "expense_id": "EXP-000113",
+    "trip_id": "TRP-00023",
+    "category": "Uçak",
+    "amount_eur": "302.43"
+  },
+  {
+    "expense_id": "EXP-000114",
+    "trip_id": "TRP-00023",
+    "category": "Transfer",
+    "amount_eur": "166.44"
+  },
+  {
+    "expense_id": "EXP-000115",
+    "trip_id": "TRP-00023",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "245.76"
+  },
+  {
+    "expense_id": "EXP-000116",
+    "trip_id": "TRP-00024",
+    "category": "Tedavi",
+    "amount_eur": "2161.21"
+  },
+  {
+    "expense_id": "EXP-000117",
+    "trip_id": "TRP-00024",
+    "category": "Otel",
+    "amount_eur": "510"
+  },
+  {
+    "expense_id": "EXP-000118",
+    "trip_id": "TRP-00024",
+    "category": "Uçak",
+    "amount_eur": "354.26"
+  },
+  {
+    "expense_id": "EXP-000119",
+    "trip_id": "TRP-00024",
+    "category": "Transfer",
+    "amount_eur": "182.15"
+  },
+  {
+    "expense_id": "EXP-000120",
+    "trip_id": "TRP-00024",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "434.54"
+  },
+  {
+    "expense_id": "EXP-000121",
+    "trip_id": "TRP-00025",
+    "category": "Tedavi",
+    "amount_eur": "1909.82"
+  },
+  {
+    "expense_id": "EXP-000122",
+    "trip_id": "TRP-00025",
+    "category": "Otel",
+    "amount_eur": "465"
+  },
+  {
+    "expense_id": "EXP-000123",
+    "trip_id": "TRP-00025",
+    "category": "Uçak",
+    "amount_eur": "364.22"
+  },
+  {
+    "expense_id": "EXP-000124",
+    "trip_id": "TRP-00025",
+    "category": "Transfer",
+    "amount_eur": "99.81"
+  },
+  {
+    "expense_id": "EXP-000125",
+    "trip_id": "TRP-00025",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "244.29"
+  },
+  {
+    "expense_id": "EXP-000126",
+    "trip_id": "TRP-00026",
+    "category": "Tedavi",
+    "amount_eur": "1604.38"
+  },
+  {
+    "expense_id": "EXP-000127",
+    "trip_id": "TRP-00026",
+    "category": "Otel",
+    "amount_eur": "769.36"
+  },
+  {
+    "expense_id": "EXP-000128",
+    "trip_id": "TRP-00026",
+    "category": "Uçak",
+    "amount_eur": "1027.24"
+  },
+  {
+    "expense_id": "EXP-000129",
+    "trip_id": "TRP-00026",
+    "category": "Transfer",
+    "amount_eur": "137.1"
+  },
+  {
+    "expense_id": "EXP-000130",
+    "trip_id": "TRP-00026",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "439.6"
+  },
+  {
+    "expense_id": "EXP-000131",
+    "trip_id": "TRP-00027",
+    "category": "Tedavi",
+    "amount_eur": "1397.55"
+  },
+  {
+    "expense_id": "EXP-000132",
+    "trip_id": "TRP-00027",
+    "category": "Otel",
+    "amount_eur": "1040.76"
+  },
+  {
+    "expense_id": "EXP-000133",
+    "trip_id": "TRP-00027",
+    "category": "Uçak",
+    "amount_eur": "748.83"
+  },
+  {
+    "expense_id": "EXP-000134",
+    "trip_id": "TRP-00027",
+    "category": "Transfer",
+    "amount_eur": "142.81"
+  },
+  {
+    "expense_id": "EXP-000135",
+    "trip_id": "TRP-00027",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "329.53"
+  },
+  {
+    "expense_id": "EXP-000136",
+    "trip_id": "TRP-00028",
+    "category": "Tedavi",
+    "amount_eur": "2307.47"
+  },
+  {
+    "expense_id": "EXP-000137",
+    "trip_id": "TRP-00028",
+    "category": "Otel",
+    "amount_eur": "879.1"
+  },
+  {
+    "expense_id": "EXP-000138",
+    "trip_id": "TRP-00028",
+    "category": "Uçak",
+    "amount_eur": "608.57"
+  },
+  {
+    "expense_id": "EXP-000139",
+    "trip_id": "TRP-00028",
+    "category": "Transfer",
+    "amount_eur": "158.01"
+  },
+  {
+    "expense_id": "EXP-000140",
+    "trip_id": "TRP-00028",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "834.1"
+  },
+  {
+    "expense_id": "EXP-000141",
+    "trip_id": "TRP-00029",
+    "category": "Tedavi",
+    "amount_eur": "4356.36"
+  },
+  {
+    "expense_id": "EXP-000142",
+    "trip_id": "TRP-00029",
+    "category": "Otel",
+    "amount_eur": "855"
+  },
+  {
+    "expense_id": "EXP-000143",
+    "trip_id": "TRP-00029",
+    "category": "Uçak",
+    "amount_eur": "334.87"
+  },
+  {
+    "expense_id": "EXP-000144",
+    "trip_id": "TRP-00029",
+    "category": "Transfer",
+    "amount_eur": "160.34"
+  },
+  {
+    "expense_id": "EXP-000145",
+    "trip_id": "TRP-00029",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "439.44"
+  },
+  {
+    "expense_id": "EXP-000146",
+    "trip_id": "TRP-00030",
+    "category": "Tedavi",
+    "amount_eur": "5877.2"
+  },
+  {
+    "expense_id": "EXP-000147",
+    "trip_id": "TRP-00030",
+    "category": "Otel",
+    "amount_eur": "637"
+  },
+  {
+    "expense_id": "EXP-000148",
+    "trip_id": "TRP-00030",
+    "category": "Uçak",
+    "amount_eur": "297.79"
+  },
+  {
+    "expense_id": "EXP-000149",
+    "trip_id": "TRP-00030",
+    "category": "Transfer",
+    "amount_eur": "183.78"
+  },
+  {
+    "expense_id": "EXP-000150",
+    "trip_id": "TRP-00030",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "623.51"
+  },
+  {
+    "expense_id": "EXP-000151",
+    "trip_id": "TRP-00031",
+    "category": "Tedavi",
+    "amount_eur": "5040.33"
+  },
+  {
+    "expense_id": "EXP-000152",
+    "trip_id": "TRP-00031",
+    "category": "Otel",
+    "amount_eur": "2271.5"
+  },
+  {
+    "expense_id": "EXP-000153",
+    "trip_id": "TRP-00031",
+    "category": "Uçak",
+    "amount_eur": "723.92"
+  },
+  {
+    "expense_id": "EXP-000154",
+    "trip_id": "TRP-00031",
+    "category": "Transfer",
+    "amount_eur": "146.29"
+  },
+  {
+    "expense_id": "EXP-000155",
+    "trip_id": "TRP-00031",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "871.66"
+  },
+  {
+    "expense_id": "EXP-000156",
+    "trip_id": "TRP-00032",
+    "category": "Tedavi",
+    "amount_eur": "2377.29"
+  },
+  {
+    "expense_id": "EXP-000157",
+    "trip_id": "TRP-00032",
+    "category": "Otel",
+    "amount_eur": "1407"
+  },
+  {
+    "expense_id": "EXP-000158",
+    "trip_id": "TRP-00032",
+    "category": "Uçak",
+    "amount_eur": "506.11"
+  },
+  {
+    "expense_id": "EXP-000159",
+    "trip_id": "TRP-00032",
+    "category": "Transfer",
+    "amount_eur": "131.14"
+  },
+  {
+    "expense_id": "EXP-000160",
+    "trip_id": "TRP-00032",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "774.14"
+  },
+  {
+    "expense_id": "EXP-000161",
+    "trip_id": "TRP-00033",
+    "category": "Tedavi",
+    "amount_eur": "8489.33"
+  },
+  {
+    "expense_id": "EXP-000162",
+    "trip_id": "TRP-00033",
+    "category": "Otel",
+    "amount_eur": "2152.32"
+  },
+  {
+    "expense_id": "EXP-000163",
+    "trip_id": "TRP-00033",
+    "category": "Uçak",
+    "amount_eur": "1097.98"
+  },
+  {
+    "expense_id": "EXP-000164",
+    "trip_id": "TRP-00033",
+    "category": "Transfer",
+    "amount_eur": "120.87"
+  },
+  {
+    "expense_id": "EXP-000165",
+    "trip_id": "TRP-00033",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1531.93"
+  },
+  {
+    "expense_id": "EXP-000166",
+    "trip_id": "TRP-00034",
+    "category": "Tedavi",
+    "amount_eur": "3251.67"
+  },
+  {
+    "expense_id": "EXP-000167",
+    "trip_id": "TRP-00034",
+    "category": "Otel",
+    "amount_eur": "558"
+  },
+  {
+    "expense_id": "EXP-000168",
+    "trip_id": "TRP-00034",
+    "category": "Uçak",
+    "amount_eur": "327.78"
+  },
+  {
+    "expense_id": "EXP-000169",
+    "trip_id": "TRP-00034",
+    "category": "Transfer",
+    "amount_eur": "86.74"
+  },
+  {
+    "expense_id": "EXP-000170",
+    "trip_id": "TRP-00034",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "668.43"
+  },
+  {
+    "expense_id": "EXP-000171",
+    "trip_id": "TRP-00035",
+    "category": "Tedavi",
+    "amount_eur": "3453.42"
+  },
+  {
+    "expense_id": "EXP-000172",
+    "trip_id": "TRP-00035",
+    "category": "Otel",
+    "amount_eur": "1132.8"
+  },
+  {
+    "expense_id": "EXP-000173",
+    "trip_id": "TRP-00035",
+    "category": "Uçak",
+    "amount_eur": "677.86"
+  },
+  {
+    "expense_id": "EXP-000174",
+    "trip_id": "TRP-00035",
+    "category": "Transfer",
+    "amount_eur": "162.92"
+  },
+  {
+    "expense_id": "EXP-000175",
+    "trip_id": "TRP-00035",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "915.77"
+  },
+  {
+    "expense_id": "EXP-000176",
+    "trip_id": "TRP-00036",
+    "category": "Tedavi",
+    "amount_eur": "2175.79"
+  },
+  {
+    "expense_id": "EXP-000177",
+    "trip_id": "TRP-00036",
+    "category": "Otel",
+    "amount_eur": "1637.44"
+  },
+  {
+    "expense_id": "EXP-000178",
+    "trip_id": "TRP-00036",
+    "category": "Uçak",
+    "amount_eur": "1350.59"
+  },
+  {
+    "expense_id": "EXP-000179",
+    "trip_id": "TRP-00036",
+    "category": "Transfer",
+    "amount_eur": "146.71"
+  },
+  {
+    "expense_id": "EXP-000180",
+    "trip_id": "TRP-00036",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "595.11"
+  },
+  {
+    "expense_id": "EXP-000181",
+    "trip_id": "TRP-00037",
+    "category": "Tedavi",
+    "amount_eur": "3909.57"
+  },
+  {
+    "expense_id": "EXP-000182",
+    "trip_id": "TRP-00037",
+    "category": "Otel",
+    "amount_eur": "1062"
+  },
+  {
+    "expense_id": "EXP-000183",
+    "trip_id": "TRP-00037",
+    "category": "Uçak",
+    "amount_eur": "564.97"
+  },
+  {
+    "expense_id": "EXP-000184",
+    "trip_id": "TRP-00037",
+    "category": "Transfer",
+    "amount_eur": "134.52"
+  },
+  {
+    "expense_id": "EXP-000185",
+    "trip_id": "TRP-00037",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "399.06"
+  },
+  {
+    "expense_id": "EXP-000186",
+    "trip_id": "TRP-00038",
+    "category": "Tedavi",
+    "amount_eur": "4532.66"
+  },
+  {
+    "expense_id": "EXP-000187",
+    "trip_id": "TRP-00038",
+    "category": "Otel",
+    "amount_eur": "1495.06"
+  },
+  {
+    "expense_id": "EXP-000188",
+    "trip_id": "TRP-00038",
+    "category": "Uçak",
+    "amount_eur": "1260.99"
+  },
+  {
+    "expense_id": "EXP-000189",
+    "trip_id": "TRP-00038",
+    "category": "Transfer",
+    "amount_eur": "120.73"
+  },
+  {
+    "expense_id": "EXP-000190",
+    "trip_id": "TRP-00038",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "633.22"
+  },
+  {
+    "expense_id": "EXP-000191",
+    "trip_id": "TRP-00039",
+    "category": "Tedavi",
+    "amount_eur": "2640.6"
+  },
+  {
+    "expense_id": "EXP-000192",
+    "trip_id": "TRP-00039",
+    "category": "Otel",
+    "amount_eur": "820.08"
+  },
+  {
+    "expense_id": "EXP-000193",
+    "trip_id": "TRP-00039",
+    "category": "Uçak",
+    "amount_eur": "1006.61"
+  },
+  {
+    "expense_id": "EXP-000194",
+    "trip_id": "TRP-00039",
+    "category": "Transfer",
+    "amount_eur": "157.99"
+  },
+  {
+    "expense_id": "EXP-000195",
+    "trip_id": "TRP-00039",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "622.97"
+  },
+  {
+    "expense_id": "EXP-000196",
+    "trip_id": "TRP-00040",
+    "category": "Tedavi",
+    "amount_eur": "2578.76"
+  },
+  {
+    "expense_id": "EXP-000197",
+    "trip_id": "TRP-00040",
+    "category": "Otel",
+    "amount_eur": "885"
+  },
+  {
+    "expense_id": "EXP-000198",
+    "trip_id": "TRP-00040",
+    "category": "Uçak",
+    "amount_eur": "557.11"
+  },
+  {
+    "expense_id": "EXP-000199",
+    "trip_id": "TRP-00040",
+    "category": "Transfer",
+    "amount_eur": "172.63"
+  },
+  {
+    "expense_id": "EXP-000200",
+    "trip_id": "TRP-00040",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "720.85"
+  },
+  {
+    "expense_id": "EXP-000201",
+    "trip_id": "TRP-00041",
+    "category": "Tedavi",
+    "amount_eur": "2774.8"
+  },
+  {
+    "expense_id": "EXP-000202",
+    "trip_id": "TRP-00041",
+    "category": "Otel",
+    "amount_eur": "2016"
+  },
+  {
+    "expense_id": "EXP-000203",
+    "trip_id": "TRP-00041",
+    "category": "Uçak",
+    "amount_eur": "471.05"
+  },
+  {
+    "expense_id": "EXP-000204",
+    "trip_id": "TRP-00041",
+    "category": "Transfer",
+    "amount_eur": "150.55"
+  },
+  {
+    "expense_id": "EXP-000205",
+    "trip_id": "TRP-00041",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "472.28"
+  },
+  {
+    "expense_id": "EXP-000206",
+    "trip_id": "TRP-00042",
+    "category": "Tedavi",
+    "amount_eur": "4916.36"
+  },
+  {
+    "expense_id": "EXP-000207",
+    "trip_id": "TRP-00042",
+    "category": "Otel",
+    "amount_eur": "1539"
+  },
+  {
+    "expense_id": "EXP-000208",
+    "trip_id": "TRP-00042",
+    "category": "Uçak",
+    "amount_eur": "428.04"
+  },
+  {
+    "expense_id": "EXP-000209",
+    "trip_id": "TRP-00042",
+    "category": "Transfer",
+    "amount_eur": "153.94"
+  },
+  {
+    "expense_id": "EXP-000210",
+    "trip_id": "TRP-00042",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "828.37"
+  },
+  {
+    "expense_id": "EXP-000211",
+    "trip_id": "TRP-00043",
+    "category": "Tedavi",
+    "amount_eur": "2817.52"
+  },
+  {
+    "expense_id": "EXP-000212",
+    "trip_id": "TRP-00043",
+    "category": "Otel",
+    "amount_eur": "737.5"
+  },
+  {
+    "expense_id": "EXP-000213",
+    "trip_id": "TRP-00043",
+    "category": "Uçak",
+    "amount_eur": "665.86"
+  },
+  {
+    "expense_id": "EXP-000214",
+    "trip_id": "TRP-00043",
+    "category": "Transfer",
+    "amount_eur": "135.24"
+  },
+  {
+    "expense_id": "EXP-000215",
+    "trip_id": "TRP-00043",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "712.08"
+  },
+  {
+    "expense_id": "EXP-000216",
+    "trip_id": "TRP-00044",
+    "category": "Tedavi",
+    "amount_eur": "1903.69"
+  },
+  {
+    "expense_id": "EXP-000217",
+    "trip_id": "TRP-00044",
+    "category": "Otel",
+    "amount_eur": "1164.66"
+  },
+  {
+    "expense_id": "EXP-000218",
+    "trip_id": "TRP-00044",
+    "category": "Uçak",
+    "amount_eur": "876.75"
+  },
+  {
+    "expense_id": "EXP-000219",
+    "trip_id": "TRP-00044",
+    "category": "Transfer",
+    "amount_eur": "146"
+  },
+  {
+    "expense_id": "EXP-000220",
+    "trip_id": "TRP-00044",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "361.42"
+  },
+  {
+    "expense_id": "EXP-000221",
+    "trip_id": "TRP-00045",
+    "category": "Tedavi",
+    "amount_eur": "3696.8"
+  },
+  {
+    "expense_id": "EXP-000222",
+    "trip_id": "TRP-00045",
+    "category": "Otel",
+    "amount_eur": "1622.5"
+  },
+  {
+    "expense_id": "EXP-000223",
+    "trip_id": "TRP-00045",
+    "category": "Uçak",
+    "amount_eur": "1009.87"
+  },
+  {
+    "expense_id": "EXP-000224",
+    "trip_id": "TRP-00045",
+    "category": "Transfer",
+    "amount_eur": "130.35"
+  },
+  {
+    "expense_id": "EXP-000225",
+    "trip_id": "TRP-00045",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "663.58"
+  },
+  {
+    "expense_id": "EXP-000226",
+    "trip_id": "TRP-00046",
+    "category": "Tedavi",
+    "amount_eur": "3442.54"
+  },
+  {
+    "expense_id": "EXP-000227",
+    "trip_id": "TRP-00046",
+    "category": "Otel",
+    "amount_eur": "751.66"
+  },
+  {
+    "expense_id": "EXP-000228",
+    "trip_id": "TRP-00046",
+    "category": "Uçak",
+    "amount_eur": "875.57"
+  },
+  {
+    "expense_id": "EXP-000229",
+    "trip_id": "TRP-00046",
+    "category": "Transfer",
+    "amount_eur": "163.07"
+  },
+  {
+    "expense_id": "EXP-000230",
+    "trip_id": "TRP-00046",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1157.51"
+  },
+  {
+    "expense_id": "EXP-000231",
+    "trip_id": "TRP-00047",
+    "category": "Tedavi",
+    "amount_eur": "4989.97"
+  },
+  {
+    "expense_id": "EXP-000232",
+    "trip_id": "TRP-00047",
+    "category": "Otel",
+    "amount_eur": "1304"
+  },
+  {
+    "expense_id": "EXP-000233",
+    "trip_id": "TRP-00047",
+    "category": "Uçak",
+    "amount_eur": "427.4"
+  },
+  {
+    "expense_id": "EXP-000234",
+    "trip_id": "TRP-00047",
+    "category": "Transfer",
+    "amount_eur": "103.85"
+  },
+  {
+    "expense_id": "EXP-000235",
+    "trip_id": "TRP-00047",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "816.95"
+  },
+  {
+    "expense_id": "EXP-000236",
+    "trip_id": "TRP-00048",
+    "category": "Tedavi",
+    "amount_eur": "4020.89"
+  },
+  {
+    "expense_id": "EXP-000237",
+    "trip_id": "TRP-00048",
+    "category": "Otel",
+    "amount_eur": "618.8"
+  },
+  {
+    "expense_id": "EXP-000238",
+    "trip_id": "TRP-00048",
+    "category": "Uçak",
+    "amount_eur": "1264.8"
+  },
+  {
+    "expense_id": "EXP-000239",
+    "trip_id": "TRP-00048",
+    "category": "Transfer",
+    "amount_eur": "198.79"
+  },
+  {
+    "expense_id": "EXP-000240",
+    "trip_id": "TRP-00048",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "713.17"
+  },
+  {
+    "expense_id": "EXP-000241",
+    "trip_id": "TRP-00049",
+    "category": "Tedavi",
+    "amount_eur": "4275.93"
+  },
+  {
+    "expense_id": "EXP-000242",
+    "trip_id": "TRP-00049",
+    "category": "Otel",
+    "amount_eur": "601.8"
+  },
+  {
+    "expense_id": "EXP-000243",
+    "trip_id": "TRP-00049",
+    "category": "Uçak",
+    "amount_eur": "932.06"
+  },
+  {
+    "expense_id": "EXP-000244",
+    "trip_id": "TRP-00049",
+    "category": "Transfer",
+    "amount_eur": "125.77"
+  },
+  {
+    "expense_id": "EXP-000245",
+    "trip_id": "TRP-00049",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "494.47"
+  },
+  {
+    "expense_id": "EXP-000246",
+    "trip_id": "TRP-00050",
+    "category": "Tedavi",
+    "amount_eur": "2147.68"
+  },
+  {
+    "expense_id": "EXP-000247",
+    "trip_id": "TRP-00050",
+    "category": "Otel",
+    "amount_eur": "481.44"
+  },
+  {
+    "expense_id": "EXP-000248",
+    "trip_id": "TRP-00050",
+    "category": "Uçak",
+    "amount_eur": "645.89"
+  },
+  {
+    "expense_id": "EXP-000249",
+    "trip_id": "TRP-00050",
+    "category": "Transfer",
+    "amount_eur": "106.37"
+  },
+  {
+    "expense_id": "EXP-000250",
+    "trip_id": "TRP-00050",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "423.7"
+  },
+  {
+    "expense_id": "EXP-000251",
+    "trip_id": "TRP-00051",
+    "category": "Tedavi",
+    "amount_eur": "2192.07"
+  },
+  {
+    "expense_id": "EXP-000252",
+    "trip_id": "TRP-00051",
+    "category": "Otel",
+    "amount_eur": "1764"
+  },
+  {
+    "expense_id": "EXP-000253",
+    "trip_id": "TRP-00051",
+    "category": "Uçak",
+    "amount_eur": "303.76"
+  },
+  {
+    "expense_id": "EXP-000254",
+    "trip_id": "TRP-00051",
+    "category": "Transfer",
+    "amount_eur": "107.13"
+  },
+  {
+    "expense_id": "EXP-000255",
+    "trip_id": "TRP-00051",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "443.55"
+  },
+  {
+    "expense_id": "EXP-000256",
+    "trip_id": "TRP-00052",
+    "category": "Tedavi",
+    "amount_eur": "2692.83"
+  },
+  {
+    "expense_id": "EXP-000257",
+    "trip_id": "TRP-00052",
+    "category": "Otel",
+    "amount_eur": "1540"
+  },
+  {
+    "expense_id": "EXP-000258",
+    "trip_id": "TRP-00052",
+    "category": "Uçak",
+    "amount_eur": "289.99"
+  },
+  {
+    "expense_id": "EXP-000259",
+    "trip_id": "TRP-00052",
+    "category": "Transfer",
+    "amount_eur": "145.94"
+  },
+  {
+    "expense_id": "EXP-000260",
+    "trip_id": "TRP-00052",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "636.74"
+  },
+  {
+    "expense_id": "EXP-000261",
+    "trip_id": "TRP-00053",
+    "category": "Tedavi",
+    "amount_eur": "6770.98"
+  },
+  {
+    "expense_id": "EXP-000262",
+    "trip_id": "TRP-00053",
+    "category": "Otel",
+    "amount_eur": "1496"
+  },
+  {
+    "expense_id": "EXP-000263",
+    "trip_id": "TRP-00053",
+    "category": "Uçak",
+    "amount_eur": "1062.71"
+  },
+  {
+    "expense_id": "EXP-000264",
+    "trip_id": "TRP-00053",
+    "category": "Transfer",
+    "amount_eur": "186.57"
+  },
+  {
+    "expense_id": "EXP-000265",
+    "trip_id": "TRP-00053",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "854.48"
+  },
+  {
+    "expense_id": "EXP-000266",
+    "trip_id": "TRP-00054",
+    "category": "Tedavi",
+    "amount_eur": "3738.63"
+  },
+  {
+    "expense_id": "EXP-000267",
+    "trip_id": "TRP-00054",
+    "category": "Otel",
+    "amount_eur": "2142"
+  },
+  {
+    "expense_id": "EXP-000268",
+    "trip_id": "TRP-00054",
+    "category": "Uçak",
+    "amount_eur": "949.05"
+  },
+  {
+    "expense_id": "EXP-000269",
+    "trip_id": "TRP-00054",
+    "category": "Transfer",
+    "amount_eur": "193.3"
+  },
+  {
+    "expense_id": "EXP-000270",
+    "trip_id": "TRP-00054",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1040.62"
+  },
+  {
+    "expense_id": "EXP-000271",
+    "trip_id": "TRP-00055",
+    "category": "Tedavi",
+    "amount_eur": "4250.43"
+  },
+  {
+    "expense_id": "EXP-000272",
+    "trip_id": "TRP-00055",
+    "category": "Otel",
+    "amount_eur": "1346.38"
+  },
+  {
+    "expense_id": "EXP-000273",
+    "trip_id": "TRP-00055",
+    "category": "Uçak",
+    "amount_eur": "625.34"
+  },
+  {
+    "expense_id": "EXP-000274",
+    "trip_id": "TRP-00055",
+    "category": "Transfer",
+    "amount_eur": "196.68"
+  },
+  {
+    "expense_id": "EXP-000275",
+    "trip_id": "TRP-00055",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1098.94"
+  },
+  {
+    "expense_id": "EXP-000276",
+    "trip_id": "TRP-00056",
+    "category": "Tedavi",
+    "amount_eur": "3933.56"
+  },
+  {
+    "expense_id": "EXP-000277",
+    "trip_id": "TRP-00056",
+    "category": "Otel",
+    "amount_eur": "571.12"
+  },
+  {
+    "expense_id": "EXP-000278",
+    "trip_id": "TRP-00056",
+    "category": "Uçak",
+    "amount_eur": "659.64"
+  },
+  {
+    "expense_id": "EXP-000279",
+    "trip_id": "TRP-00056",
+    "category": "Transfer",
+    "amount_eur": "148.25"
+  },
+  {
+    "expense_id": "EXP-000280",
+    "trip_id": "TRP-00056",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "457.03"
+  },
+  {
+    "expense_id": "EXP-000281",
+    "trip_id": "TRP-00057",
+    "category": "Tedavi",
+    "amount_eur": "2500.15"
+  },
+  {
+    "expense_id": "EXP-000282",
+    "trip_id": "TRP-00057",
+    "category": "Otel",
+    "amount_eur": "1770.72"
+  },
+  {
+    "expense_id": "EXP-000283",
+    "trip_id": "TRP-00057",
+    "category": "Uçak",
+    "amount_eur": "1494.39"
+  },
+  {
+    "expense_id": "EXP-000284",
+    "trip_id": "TRP-00057",
+    "category": "Transfer",
+    "amount_eur": "222.31"
+  },
+  {
+    "expense_id": "EXP-000285",
+    "trip_id": "TRP-00057",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1591.21"
+  },
+  {
+    "expense_id": "EXP-000286",
+    "trip_id": "TRP-00058",
+    "category": "Tedavi",
+    "amount_eur": "5974.72"
+  },
+  {
+    "expense_id": "EXP-000287",
+    "trip_id": "TRP-00058",
+    "category": "Otel",
+    "amount_eur": "3590.4"
+  },
+  {
+    "expense_id": "EXP-000288",
+    "trip_id": "TRP-00058",
+    "category": "Uçak",
+    "amount_eur": "1916.77"
+  },
+  {
+    "expense_id": "EXP-000289",
+    "trip_id": "TRP-00058",
+    "category": "Transfer",
+    "amount_eur": "128.94"
+  },
+  {
+    "expense_id": "EXP-000290",
+    "trip_id": "TRP-00058",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1913"
+  },
+  {
+    "expense_id": "EXP-000291",
+    "trip_id": "TRP-00059",
+    "category": "Tedavi",
+    "amount_eur": "2434.49"
+  },
+  {
+    "expense_id": "EXP-000292",
+    "trip_id": "TRP-00059",
+    "category": "Otel",
+    "amount_eur": "536.9"
+  },
+  {
+    "expense_id": "EXP-000293",
+    "trip_id": "TRP-00059",
+    "category": "Uçak",
+    "amount_eur": "756.84"
+  },
+  {
+    "expense_id": "EXP-000294",
+    "trip_id": "TRP-00059",
+    "category": "Transfer",
+    "amount_eur": "180.07"
+  },
+  {
+    "expense_id": "EXP-000295",
+    "trip_id": "TRP-00059",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "803.31"
+  },
+  {
+    "expense_id": "EXP-000296",
+    "trip_id": "TRP-00060",
+    "category": "Tedavi",
+    "amount_eur": "1569.41"
+  },
+  {
+    "expense_id": "EXP-000297",
+    "trip_id": "TRP-00060",
+    "category": "Otel",
+    "amount_eur": "543"
+  },
+  {
+    "expense_id": "EXP-000298",
+    "trip_id": "TRP-00060",
+    "category": "Uçak",
+    "amount_eur": "373.44"
+  },
+  {
+    "expense_id": "EXP-000299",
+    "trip_id": "TRP-00060",
+    "category": "Transfer",
+    "amount_eur": "101.12"
+  },
+  {
+    "expense_id": "EXP-000300",
+    "trip_id": "TRP-00060",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "180.51"
+  },
+  {
+    "expense_id": "EXP-000301",
+    "trip_id": "TRP-00061",
+    "category": "Tedavi",
+    "amount_eur": "6265.72"
+  },
+  {
+    "expense_id": "EXP-000302",
+    "trip_id": "TRP-00061",
+    "category": "Otel",
+    "amount_eur": "1764"
+  },
+  {
+    "expense_id": "EXP-000303",
+    "trip_id": "TRP-00061",
+    "category": "Uçak",
+    "amount_eur": "345.83"
+  },
+  {
+    "expense_id": "EXP-000304",
+    "trip_id": "TRP-00061",
+    "category": "Transfer",
+    "amount_eur": "176.56"
+  },
+  {
+    "expense_id": "EXP-000305",
+    "trip_id": "TRP-00061",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "422.67"
+  },
+  {
+    "expense_id": "EXP-000306",
+    "trip_id": "TRP-00062",
+    "category": "Tedavi",
+    "amount_eur": "2233.71"
+  },
+  {
+    "expense_id": "EXP-000307",
+    "trip_id": "TRP-00062",
+    "category": "Otel",
+    "amount_eur": "1067.9"
+  },
+  {
+    "expense_id": "EXP-000308",
+    "trip_id": "TRP-00062",
+    "category": "Uçak",
+    "amount_eur": "1038.37"
+  },
+  {
+    "expense_id": "EXP-000309",
+    "trip_id": "TRP-00062",
+    "category": "Transfer",
+    "amount_eur": "161.71"
+  },
+  {
+    "expense_id": "EXP-000310",
+    "trip_id": "TRP-00062",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "522.73"
+  },
+  {
+    "expense_id": "EXP-000311",
+    "trip_id": "TRP-00063",
+    "category": "Tedavi",
+    "amount_eur": "1190.11"
+  },
+  {
+    "expense_id": "EXP-000312",
+    "trip_id": "TRP-00063",
+    "category": "Otel",
+    "amount_eur": "660"
+  },
+  {
+    "expense_id": "EXP-000313",
+    "trip_id": "TRP-00063",
+    "category": "Uçak",
+    "amount_eur": "368.87"
+  },
+  {
+    "expense_id": "EXP-000314",
+    "trip_id": "TRP-00063",
+    "category": "Transfer",
+    "amount_eur": "98.99"
+  },
+  {
+    "expense_id": "EXP-000315",
+    "trip_id": "TRP-00063",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "204.7"
+  },
+  {
+    "expense_id": "EXP-000316",
+    "trip_id": "TRP-00064",
+    "category": "Tedavi",
+    "amount_eur": "6801.44"
+  },
+  {
+    "expense_id": "EXP-000317",
+    "trip_id": "TRP-00064",
+    "category": "Otel",
+    "amount_eur": "2775.36"
+  },
+  {
+    "expense_id": "EXP-000318",
+    "trip_id": "TRP-00064",
+    "category": "Uçak",
+    "amount_eur": "730.43"
+  },
+  {
+    "expense_id": "EXP-000319",
+    "trip_id": "TRP-00064",
+    "category": "Transfer",
+    "amount_eur": "154.05"
+  },
+  {
+    "expense_id": "EXP-000320",
+    "trip_id": "TRP-00064",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "849.14"
+  },
+  {
+    "expense_id": "EXP-000321",
+    "trip_id": "TRP-00065",
+    "category": "Tedavi",
+    "amount_eur": "4352.82"
+  },
+  {
+    "expense_id": "EXP-000322",
+    "trip_id": "TRP-00065",
+    "category": "Otel",
+    "amount_eur": "1281.48"
+  },
+  {
+    "expense_id": "EXP-000323",
+    "trip_id": "TRP-00065",
+    "category": "Uçak",
+    "amount_eur": "622.13"
+  },
+  {
+    "expense_id": "EXP-000324",
+    "trip_id": "TRP-00065",
+    "category": "Transfer",
+    "amount_eur": "176.75"
+  },
+  {
+    "expense_id": "EXP-000325",
+    "trip_id": "TRP-00065",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "930.73"
+  },
+  {
+    "expense_id": "EXP-000326",
+    "trip_id": "TRP-00066",
+    "category": "Tedavi",
+    "amount_eur": "3328.23"
+  },
+  {
+    "expense_id": "EXP-000327",
+    "trip_id": "TRP-00066",
+    "category": "Otel",
+    "amount_eur": "877.92"
+  },
+  {
+    "expense_id": "EXP-000328",
+    "trip_id": "TRP-00066",
+    "category": "Uçak",
+    "amount_eur": "770.41"
+  },
+  {
+    "expense_id": "EXP-000329",
+    "trip_id": "TRP-00066",
+    "category": "Transfer",
+    "amount_eur": "111.84"
+  },
+  {
+    "expense_id": "EXP-000330",
+    "trip_id": "TRP-00066",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "635.55"
+  },
+  {
+    "expense_id": "EXP-000331",
+    "trip_id": "TRP-00067",
+    "category": "Tedavi",
+    "amount_eur": "5579.37"
+  },
+  {
+    "expense_id": "EXP-000332",
+    "trip_id": "TRP-00067",
+    "category": "Otel",
+    "amount_eur": "1420.72"
+  },
+  {
+    "expense_id": "EXP-000333",
+    "trip_id": "TRP-00067",
+    "category": "Uçak",
+    "amount_eur": "851.72"
+  },
+  {
+    "expense_id": "EXP-000334",
+    "trip_id": "TRP-00067",
+    "category": "Transfer",
+    "amount_eur": "147.11"
+  },
+  {
+    "expense_id": "EXP-000335",
+    "trip_id": "TRP-00067",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "368.94"
+  },
+  {
+    "expense_id": "EXP-000336",
+    "trip_id": "TRP-00068",
+    "category": "Tedavi",
+    "amount_eur": "3050.24"
+  },
+  {
+    "expense_id": "EXP-000337",
+    "trip_id": "TRP-00068",
+    "category": "Otel",
+    "amount_eur": "631.3"
+  },
+  {
+    "expense_id": "EXP-000338",
+    "trip_id": "TRP-00068",
+    "category": "Uçak",
+    "amount_eur": "738.81"
+  },
+  {
+    "expense_id": "EXP-000339",
+    "trip_id": "TRP-00068",
+    "category": "Transfer",
+    "amount_eur": "140.75"
+  },
+  {
+    "expense_id": "EXP-000340",
+    "trip_id": "TRP-00068",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "740.06"
+  },
+  {
+    "expense_id": "EXP-000341",
+    "trip_id": "TRP-00069",
+    "category": "Tedavi",
+    "amount_eur": "2626.16"
+  },
+  {
+    "expense_id": "EXP-000342",
+    "trip_id": "TRP-00069",
+    "category": "Otel",
+    "amount_eur": "1043"
+  },
+  {
+    "expense_id": "EXP-000343",
+    "trip_id": "TRP-00069",
+    "category": "Uçak",
+    "amount_eur": "267.31"
+  },
+  {
+    "expense_id": "EXP-000344",
+    "trip_id": "TRP-00069",
+    "category": "Transfer",
+    "amount_eur": "119.21"
+  },
+  {
+    "expense_id": "EXP-000345",
+    "trip_id": "TRP-00069",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "505.3"
+  },
+  {
+    "expense_id": "EXP-000346",
+    "trip_id": "TRP-00070",
+    "category": "Tedavi",
+    "amount_eur": "3656.55"
+  },
+  {
+    "expense_id": "EXP-000347",
+    "trip_id": "TRP-00070",
+    "category": "Otel",
+    "amount_eur": "905"
+  },
+  {
+    "expense_id": "EXP-000348",
+    "trip_id": "TRP-00070",
+    "category": "Uçak",
+    "amount_eur": "409.02"
+  },
+  {
+    "expense_id": "EXP-000349",
+    "trip_id": "TRP-00070",
+    "category": "Transfer",
+    "amount_eur": "134.26"
+  },
+  {
+    "expense_id": "EXP-000350",
+    "trip_id": "TRP-00070",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "347.72"
+  },
+  {
+    "expense_id": "EXP-000351",
+    "trip_id": "TRP-00071",
+    "category": "Tedavi",
+    "amount_eur": "3472.16"
+  },
+  {
+    "expense_id": "EXP-000352",
+    "trip_id": "TRP-00071",
+    "category": "Otel",
+    "amount_eur": "1734.6"
+  },
+  {
+    "expense_id": "EXP-000353",
+    "trip_id": "TRP-00071",
+    "category": "Uçak",
+    "amount_eur": "658.53"
+  },
+  {
+    "expense_id": "EXP-000354",
+    "trip_id": "TRP-00071",
+    "category": "Transfer",
+    "amount_eur": "208.35"
+  },
+  {
+    "expense_id": "EXP-000355",
+    "trip_id": "TRP-00071",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "490.9"
+  },
+  {
+    "expense_id": "EXP-000356",
+    "trip_id": "TRP-00072",
+    "category": "Tedavi",
+    "amount_eur": "8554.1"
+  },
+  {
+    "expense_id": "EXP-000357",
+    "trip_id": "TRP-00072",
+    "category": "Otel",
+    "amount_eur": "1284"
+  },
+  {
+    "expense_id": "EXP-000358",
+    "trip_id": "TRP-00072",
+    "category": "Uçak",
+    "amount_eur": "284.18"
+  },
+  {
+    "expense_id": "EXP-000359",
+    "trip_id": "TRP-00072",
+    "category": "Transfer",
+    "amount_eur": "152.77"
+  },
+  {
+    "expense_id": "EXP-000360",
+    "trip_id": "TRP-00072",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1036.73"
+  },
+  {
+    "expense_id": "EXP-000361",
+    "trip_id": "TRP-00073",
+    "category": "Tedavi",
+    "amount_eur": "1177.31"
+  },
+  {
+    "expense_id": "EXP-000362",
+    "trip_id": "TRP-00073",
+    "category": "Otel",
+    "amount_eur": "322.14"
+  },
+  {
+    "expense_id": "EXP-000363",
+    "trip_id": "TRP-00073",
+    "category": "Uçak",
+    "amount_eur": "730.94"
+  },
+  {
+    "expense_id": "EXP-000364",
+    "trip_id": "TRP-00073",
+    "category": "Transfer",
+    "amount_eur": "188.54"
+  },
+  {
+    "expense_id": "EXP-000365",
+    "trip_id": "TRP-00073",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "359.64"
+  },
+  {
+    "expense_id": "EXP-000366",
+    "trip_id": "TRP-00074",
+    "category": "Tedavi",
+    "amount_eur": "3994.04"
+  },
+  {
+    "expense_id": "EXP-000367",
+    "trip_id": "TRP-00074",
+    "category": "Otel",
+    "amount_eur": "1281.48"
+  },
+  {
+    "expense_id": "EXP-000368",
+    "trip_id": "TRP-00074",
+    "category": "Uçak",
+    "amount_eur": "695.55"
+  },
+  {
+    "expense_id": "EXP-000369",
+    "trip_id": "TRP-00074",
+    "category": "Transfer",
+    "amount_eur": "189.77"
+  },
+  {
+    "expense_id": "EXP-000370",
+    "trip_id": "TRP-00074",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "561.42"
+  },
+  {
+    "expense_id": "EXP-000371",
+    "trip_id": "TRP-00075",
+    "category": "Tedavi",
+    "amount_eur": "2378.9"
+  },
+  {
+    "expense_id": "EXP-000372",
+    "trip_id": "TRP-00075",
+    "category": "Otel",
+    "amount_eur": "510"
+  },
+  {
+    "expense_id": "EXP-000373",
+    "trip_id": "TRP-00075",
+    "category": "Uçak",
+    "amount_eur": "478.33"
+  },
+  {
+    "expense_id": "EXP-000374",
+    "trip_id": "TRP-00075",
+    "category": "Transfer",
+    "amount_eur": "171.72"
+  },
+  {
+    "expense_id": "EXP-000375",
+    "trip_id": "TRP-00075",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "326.79"
+  },
+  {
+    "expense_id": "EXP-000376",
+    "trip_id": "TRP-00076",
+    "category": "Tedavi",
+    "amount_eur": "2306.89"
+  },
+  {
+    "expense_id": "EXP-000377",
+    "trip_id": "TRP-00076",
+    "category": "Otel",
+    "amount_eur": "713.9"
+  },
+  {
+    "expense_id": "EXP-000378",
+    "trip_id": "TRP-00076",
+    "category": "Uçak",
+    "amount_eur": "656.65"
+  },
+  {
+    "expense_id": "EXP-000379",
+    "trip_id": "TRP-00076",
+    "category": "Transfer",
+    "amount_eur": "100.87"
+  },
+  {
+    "expense_id": "EXP-000380",
+    "trip_id": "TRP-00076",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "740.48"
+  },
+  {
+    "expense_id": "EXP-000381",
+    "trip_id": "TRP-00077",
+    "category": "Tedavi",
+    "amount_eur": "2404.87"
+  },
+  {
+    "expense_id": "EXP-000382",
+    "trip_id": "TRP-00077",
+    "category": "Otel",
+    "amount_eur": "391.76"
+  },
+  {
+    "expense_id": "EXP-000383",
+    "trip_id": "TRP-00077",
+    "category": "Uçak",
+    "amount_eur": "948.95"
+  },
+  {
+    "expense_id": "EXP-000384",
+    "trip_id": "TRP-00077",
+    "category": "Transfer",
+    "amount_eur": "186.81"
+  },
+  {
+    "expense_id": "EXP-000385",
+    "trip_id": "TRP-00077",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "441.84"
+  },
+  {
+    "expense_id": "EXP-000386",
+    "trip_id": "TRP-00078",
+    "category": "Tedavi",
+    "amount_eur": "2360.46"
+  },
+  {
+    "expense_id": "EXP-000387",
+    "trip_id": "TRP-00078",
+    "category": "Otel",
+    "amount_eur": "549"
+  },
+  {
+    "expense_id": "EXP-000388",
+    "trip_id": "TRP-00078",
+    "category": "Uçak",
+    "amount_eur": "368.96"
+  },
+  {
+    "expense_id": "EXP-000389",
+    "trip_id": "TRP-00078",
+    "category": "Transfer",
+    "amount_eur": "103.51"
+  },
+  {
+    "expense_id": "EXP-000390",
+    "trip_id": "TRP-00078",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "308.76"
+  },
+  {
+    "expense_id": "EXP-000391",
+    "trip_id": "TRP-00079",
+    "category": "Tedavi",
+    "amount_eur": "5661.29"
+  },
+  {
+    "expense_id": "EXP-000392",
+    "trip_id": "TRP-00079",
+    "category": "Otel",
+    "amount_eur": "2754"
+  },
+  {
+    "expense_id": "EXP-000393",
+    "trip_id": "TRP-00079",
+    "category": "Uçak",
+    "amount_eur": "1317.41"
+  },
+  {
+    "expense_id": "EXP-000394",
+    "trip_id": "TRP-00079",
+    "category": "Transfer",
+    "amount_eur": "213.38"
+  },
+  {
+    "expense_id": "EXP-000395",
+    "trip_id": "TRP-00079",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1182.38"
+  },
+  {
+    "expense_id": "EXP-000396",
+    "trip_id": "TRP-00080",
+    "category": "Tedavi",
+    "amount_eur": "2245.98"
+  },
+  {
+    "expense_id": "EXP-000397",
+    "trip_id": "TRP-00080",
+    "category": "Otel",
+    "amount_eur": "429.52"
+  },
+  {
+    "expense_id": "EXP-000398",
+    "trip_id": "TRP-00080",
+    "category": "Uçak",
+    "amount_eur": "715.72"
+  },
+  {
+    "expense_id": "EXP-000399",
+    "trip_id": "TRP-00080",
+    "category": "Transfer",
+    "amount_eur": "121.37"
+  },
+  {
+    "expense_id": "EXP-000400",
+    "trip_id": "TRP-00080",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "616.73"
+  },
+  {
+    "expense_id": "EXP-000401",
+    "trip_id": "TRP-00081",
+    "category": "Tedavi",
+    "amount_eur": "964.23"
+  },
+  {
+    "expense_id": "EXP-000402",
+    "trip_id": "TRP-00081",
+    "category": "Otel",
+    "amount_eur": "279"
+  },
+  {
+    "expense_id": "EXP-000403",
+    "trip_id": "TRP-00081",
+    "category": "Uçak",
+    "amount_eur": "511.21"
+  },
+  {
+    "expense_id": "EXP-000404",
+    "trip_id": "TRP-00081",
+    "category": "Transfer",
+    "amount_eur": "100.01"
+  },
+  {
+    "expense_id": "EXP-000405",
+    "trip_id": "TRP-00081",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "282.44"
+  },
+  {
+    "expense_id": "EXP-000406",
+    "trip_id": "TRP-00082",
+    "category": "Tedavi",
+    "amount_eur": "3364.44"
+  },
+  {
+    "expense_id": "EXP-000407",
+    "trip_id": "TRP-00082",
+    "category": "Otel",
+    "amount_eur": "1008"
+  },
+  {
+    "expense_id": "EXP-000408",
+    "trip_id": "TRP-00082",
+    "category": "Uçak",
+    "amount_eur": "602.99"
+  },
+  {
+    "expense_id": "EXP-000409",
+    "trip_id": "TRP-00082",
+    "category": "Transfer",
+    "amount_eur": "102.22"
+  },
+  {
+    "expense_id": "EXP-000410",
+    "trip_id": "TRP-00082",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "334.99"
+  },
+  {
+    "expense_id": "EXP-000411",
+    "trip_id": "TRP-00083",
+    "category": "Tedavi",
+    "amount_eur": "6304.92"
+  },
+  {
+    "expense_id": "EXP-000412",
+    "trip_id": "TRP-00083",
+    "category": "Otel",
+    "amount_eur": "644.28"
+  },
+  {
+    "expense_id": "EXP-000413",
+    "trip_id": "TRP-00083",
+    "category": "Uçak",
+    "amount_eur": "661.21"
+  },
+  {
+    "expense_id": "EXP-000414",
+    "trip_id": "TRP-00083",
+    "category": "Transfer",
+    "amount_eur": "163.51"
+  },
+  {
+    "expense_id": "EXP-000415",
+    "trip_id": "TRP-00083",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "603.53"
+  },
+  {
+    "expense_id": "EXP-000416",
+    "trip_id": "TRP-00084",
+    "category": "Tedavi",
+    "amount_eur": "2217.99"
+  },
+  {
+    "expense_id": "EXP-000417",
+    "trip_id": "TRP-00084",
+    "category": "Otel",
+    "amount_eur": "455"
+  },
+  {
+    "expense_id": "EXP-000418",
+    "trip_id": "TRP-00084",
+    "category": "Uçak",
+    "amount_eur": "292.33"
+  },
+  {
+    "expense_id": "EXP-000419",
+    "trip_id": "TRP-00084",
+    "category": "Transfer",
+    "amount_eur": "100.57"
+  },
+  {
+    "expense_id": "EXP-000420",
+    "trip_id": "TRP-00084",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "454.98"
+  },
+  {
+    "expense_id": "EXP-000421",
+    "trip_id": "TRP-00085",
+    "category": "Tedavi",
+    "amount_eur": "2592.4"
+  },
+  {
+    "expense_id": "EXP-000422",
+    "trip_id": "TRP-00085",
+    "category": "Otel",
+    "amount_eur": "1122"
+  },
+  {
+    "expense_id": "EXP-000423",
+    "trip_id": "TRP-00085",
+    "category": "Uçak",
+    "amount_eur": "1277.18"
+  },
+  {
+    "expense_id": "EXP-000424",
+    "trip_id": "TRP-00085",
+    "category": "Transfer",
+    "amount_eur": "195.62"
+  },
+  {
+    "expense_id": "EXP-000425",
+    "trip_id": "TRP-00085",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "439.04"
+  },
+  {
+    "expense_id": "EXP-000426",
+    "trip_id": "TRP-00086",
+    "category": "Tedavi",
+    "amount_eur": "2459.49"
+  },
+  {
+    "expense_id": "EXP-000427",
+    "trip_id": "TRP-00086",
+    "category": "Otel",
+    "amount_eur": "1420.72"
+  },
+  {
+    "expense_id": "EXP-000428",
+    "trip_id": "TRP-00086",
+    "category": "Uçak",
+    "amount_eur": "1193.87"
+  },
+  {
+    "expense_id": "EXP-000429",
+    "trip_id": "TRP-00086",
+    "category": "Transfer",
+    "amount_eur": "207.56"
+  },
+  {
+    "expense_id": "EXP-000430",
+    "trip_id": "TRP-00086",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "471.51"
+  },
+  {
+    "expense_id": "EXP-000431",
+    "trip_id": "TRP-00087",
+    "category": "Tedavi",
+    "amount_eur": "2234.71"
+  },
+  {
+    "expense_id": "EXP-000432",
+    "trip_id": "TRP-00087",
+    "category": "Otel",
+    "amount_eur": "429.52"
+  },
+  {
+    "expense_id": "EXP-000433",
+    "trip_id": "TRP-00087",
+    "category": "Uçak",
+    "amount_eur": "1181.42"
+  },
+  {
+    "expense_id": "EXP-000434",
+    "trip_id": "TRP-00087",
+    "category": "Transfer",
+    "amount_eur": "194.49"
+  },
+  {
+    "expense_id": "EXP-000435",
+    "trip_id": "TRP-00087",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "657"
+  },
+  {
+    "expense_id": "EXP-000436",
+    "trip_id": "TRP-00088",
+    "category": "Tedavi",
+    "amount_eur": "2946.55"
+  },
+  {
+    "expense_id": "EXP-000437",
+    "trip_id": "TRP-00088",
+    "category": "Otel",
+    "amount_eur": "590"
+  },
+  {
+    "expense_id": "EXP-000438",
+    "trip_id": "TRP-00088",
+    "category": "Uçak",
+    "amount_eur": "804.46"
+  },
+  {
+    "expense_id": "EXP-000439",
+    "trip_id": "TRP-00088",
+    "category": "Transfer",
+    "amount_eur": "182.87"
+  },
+  {
+    "expense_id": "EXP-000440",
+    "trip_id": "TRP-00088",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "398.95"
+  },
+  {
+    "expense_id": "EXP-000441",
+    "trip_id": "TRP-00089",
+    "category": "Tedavi",
+    "amount_eur": "1203.24"
+  },
+  {
+    "expense_id": "EXP-000442",
+    "trip_id": "TRP-00089",
+    "category": "Otel",
+    "amount_eur": "1420.72"
+  },
+  {
+    "expense_id": "EXP-000443",
+    "trip_id": "TRP-00089",
+    "category": "Uçak",
+    "amount_eur": "858.13"
+  },
+  {
+    "expense_id": "EXP-000444",
+    "trip_id": "TRP-00089",
+    "category": "Transfer",
+    "amount_eur": "198.51"
+  },
+  {
+    "expense_id": "EXP-000445",
+    "trip_id": "TRP-00089",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "570.39"
+  },
+  {
+    "expense_id": "EXP-000446",
+    "trip_id": "TRP-00090",
+    "category": "Tedavi",
+    "amount_eur": "1298.06"
+  },
+  {
+    "expense_id": "EXP-000447",
+    "trip_id": "TRP-00090",
+    "category": "Otel",
+    "amount_eur": "531"
+  },
+  {
+    "expense_id": "EXP-000448",
+    "trip_id": "TRP-00090",
+    "category": "Uçak",
+    "amount_eur": "821.37"
+  },
+  {
+    "expense_id": "EXP-000449",
+    "trip_id": "TRP-00090",
+    "category": "Transfer",
+    "amount_eur": "193.14"
+  },
+  {
+    "expense_id": "EXP-000450",
+    "trip_id": "TRP-00090",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "281.43"
+  },
+  {
+    "expense_id": "EXP-000451",
+    "trip_id": "TRP-00091",
+    "category": "Tedavi",
+    "amount_eur": "8492.4"
+  },
+  {
+    "expense_id": "EXP-000452",
+    "trip_id": "TRP-00091",
+    "category": "Otel",
+    "amount_eur": "1614.24"
+  },
+  {
+    "expense_id": "EXP-000453",
+    "trip_id": "TRP-00091",
+    "category": "Uçak",
+    "amount_eur": "897.6"
+  },
+  {
+    "expense_id": "EXP-000454",
+    "trip_id": "TRP-00091",
+    "category": "Transfer",
+    "amount_eur": "165.7"
+  },
+  {
+    "expense_id": "EXP-000455",
+    "trip_id": "TRP-00091",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1130.6"
+  },
+  {
+    "expense_id": "EXP-000456",
+    "trip_id": "TRP-00092",
+    "category": "Tedavi",
+    "amount_eur": "6272.09"
+  },
+  {
+    "expense_id": "EXP-000457",
+    "trip_id": "TRP-00092",
+    "category": "Otel",
+    "amount_eur": "2046.8"
+  },
+  {
+    "expense_id": "EXP-000458",
+    "trip_id": "TRP-00092",
+    "category": "Uçak",
+    "amount_eur": "1226.54"
+  },
+  {
+    "expense_id": "EXP-000459",
+    "trip_id": "TRP-00092",
+    "category": "Transfer",
+    "amount_eur": "198.04"
+  },
+  {
+    "expense_id": "EXP-000460",
+    "trip_id": "TRP-00092",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "751.2"
+  },
+  {
+    "expense_id": "EXP-000461",
+    "trip_id": "TRP-00093",
+    "category": "Tedavi",
+    "amount_eur": "1623.79"
+  },
+  {
+    "expense_id": "EXP-000462",
+    "trip_id": "TRP-00093",
+    "category": "Otel",
+    "amount_eur": "961.7"
+  },
+  {
+    "expense_id": "EXP-000463",
+    "trip_id": "TRP-00093",
+    "category": "Uçak",
+    "amount_eur": "849.03"
+  },
+  {
+    "expense_id": "EXP-000464",
+    "trip_id": "TRP-00093",
+    "category": "Transfer",
+    "amount_eur": "151.14"
+  },
+  {
+    "expense_id": "EXP-000465",
+    "trip_id": "TRP-00093",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "655.9"
+  },
+  {
+    "expense_id": "EXP-000466",
+    "trip_id": "TRP-00094",
+    "category": "Tedavi",
+    "amount_eur": "3751.71"
+  },
+  {
+    "expense_id": "EXP-000467",
+    "trip_id": "TRP-00094",
+    "category": "Otel",
+    "amount_eur": "364"
+  },
+  {
+    "expense_id": "EXP-000468",
+    "trip_id": "TRP-00094",
+    "category": "Uçak",
+    "amount_eur": "513.07"
+  },
+  {
+    "expense_id": "EXP-000469",
+    "trip_id": "TRP-00094",
+    "category": "Transfer",
+    "amount_eur": "179.84"
+  },
+  {
+    "expense_id": "EXP-000470",
+    "trip_id": "TRP-00094",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "345.16"
+  },
+  {
+    "expense_id": "EXP-000471",
+    "trip_id": "TRP-00095",
+    "category": "Tedavi",
+    "amount_eur": "2976.93"
+  },
+  {
+    "expense_id": "EXP-000472",
+    "trip_id": "TRP-00095",
+    "category": "Otel",
+    "amount_eur": "973.5"
+  },
+  {
+    "expense_id": "EXP-000473",
+    "trip_id": "TRP-00095",
+    "category": "Uçak",
+    "amount_eur": "751.04"
+  },
+  {
+    "expense_id": "EXP-000474",
+    "trip_id": "TRP-00095",
+    "category": "Transfer",
+    "amount_eur": "153.61"
+  },
+  {
+    "expense_id": "EXP-000475",
+    "trip_id": "TRP-00095",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "287.83"
+  },
+  {
+    "expense_id": "EXP-000476",
+    "trip_id": "TRP-00096",
+    "category": "Tedavi",
+    "amount_eur": "3962.66"
+  },
+  {
+    "expense_id": "EXP-000477",
+    "trip_id": "TRP-00096",
+    "category": "Otel",
+    "amount_eur": "713.9"
+  },
+  {
+    "expense_id": "EXP-000478",
+    "trip_id": "TRP-00096",
+    "category": "Uçak",
+    "amount_eur": "1030.01"
+  },
+  {
+    "expense_id": "EXP-000479",
+    "trip_id": "TRP-00096",
+    "category": "Transfer",
+    "amount_eur": "114.76"
+  },
+  {
+    "expense_id": "EXP-000480",
+    "trip_id": "TRP-00096",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "551.92"
+  },
+  {
+    "expense_id": "EXP-000481",
+    "trip_id": "TRP-00097",
+    "category": "Tedavi",
+    "amount_eur": "4978.2"
+  },
+  {
+    "expense_id": "EXP-000482",
+    "trip_id": "TRP-00097",
+    "category": "Otel",
+    "amount_eur": "2303"
+  },
+  {
+    "expense_id": "EXP-000483",
+    "trip_id": "TRP-00097",
+    "category": "Uçak",
+    "amount_eur": "358.17"
+  },
+  {
+    "expense_id": "EXP-000484",
+    "trip_id": "TRP-00097",
+    "category": "Transfer",
+    "amount_eur": "121.55"
+  },
+  {
+    "expense_id": "EXP-000485",
+    "trip_id": "TRP-00097",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "577.22"
+  },
+  {
+    "expense_id": "EXP-000486",
+    "trip_id": "TRP-00098",
+    "category": "Tedavi",
+    "amount_eur": "4115.12"
+  },
+  {
+    "expense_id": "EXP-000487",
+    "trip_id": "TRP-00098",
+    "category": "Otel",
+    "amount_eur": "804"
+  },
+  {
+    "expense_id": "EXP-000488",
+    "trip_id": "TRP-00098",
+    "category": "Uçak",
+    "amount_eur": "439.02"
+  },
+  {
+    "expense_id": "EXP-000489",
+    "trip_id": "TRP-00098",
+    "category": "Transfer",
+    "amount_eur": "154.4"
+  },
+  {
+    "expense_id": "EXP-000490",
+    "trip_id": "TRP-00098",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "436.84"
+  },
+  {
+    "expense_id": "EXP-000491",
+    "trip_id": "TRP-00099",
+    "category": "Tedavi",
+    "amount_eur": "1566.48"
+  },
+  {
+    "expense_id": "EXP-000492",
+    "trip_id": "TRP-00099",
+    "category": "Otel",
+    "amount_eur": "596"
+  },
+  {
+    "expense_id": "EXP-000493",
+    "trip_id": "TRP-00099",
+    "category": "Uçak",
+    "amount_eur": "336.28"
+  },
+  {
+    "expense_id": "EXP-000494",
+    "trip_id": "TRP-00099",
+    "category": "Transfer",
+    "amount_eur": "176.22"
+  },
+  {
+    "expense_id": "EXP-000495",
+    "trip_id": "TRP-00099",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "419.02"
+  },
+  {
+    "expense_id": "EXP-000496",
+    "trip_id": "TRP-00100",
+    "category": "Tedavi",
+    "amount_eur": "6717.77"
+  },
+  {
+    "expense_id": "EXP-000497",
+    "trip_id": "TRP-00100",
+    "category": "Otel",
+    "amount_eur": "536.9"
+  },
+  {
+    "expense_id": "EXP-000498",
+    "trip_id": "TRP-00100",
+    "category": "Uçak",
+    "amount_eur": "833.59"
+  },
+  {
+    "expense_id": "EXP-000499",
+    "trip_id": "TRP-00100",
+    "category": "Transfer",
+    "amount_eur": "142.01"
+  },
+  {
+    "expense_id": "EXP-000500",
+    "trip_id": "TRP-00100",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "592.24"
+  },
+  {
+    "expense_id": "EXP-000501",
+    "trip_id": "TRP-00101",
+    "category": "Tedavi",
+    "amount_eur": "2255.75"
+  },
+  {
+    "expense_id": "EXP-000502",
+    "trip_id": "TRP-00101",
+    "category": "Otel",
+    "amount_eur": "749"
+  },
+  {
+    "expense_id": "EXP-000503",
+    "trip_id": "TRP-00101",
+    "category": "Uçak",
+    "amount_eur": "362.74"
+  },
+  {
+    "expense_id": "EXP-000504",
+    "trip_id": "TRP-00101",
+    "category": "Transfer",
+    "amount_eur": "103.12"
+  },
+  {
+    "expense_id": "EXP-000505",
+    "trip_id": "TRP-00101",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "452.03"
+  },
+  {
+    "expense_id": "EXP-000506",
+    "trip_id": "TRP-00102",
+    "category": "Tedavi",
+    "amount_eur": "3670.39"
+  },
+  {
+    "expense_id": "EXP-000507",
+    "trip_id": "TRP-00102",
+    "category": "Otel",
+    "amount_eur": "465"
+  },
+  {
+    "expense_id": "EXP-000508",
+    "trip_id": "TRP-00102",
+    "category": "Uçak",
+    "amount_eur": "358.81"
+  },
+  {
+    "expense_id": "EXP-000509",
+    "trip_id": "TRP-00102",
+    "category": "Transfer",
+    "amount_eur": "105.69"
+  },
+  {
+    "expense_id": "EXP-000510",
+    "trip_id": "TRP-00102",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "359.84"
+  },
+  {
+    "expense_id": "EXP-000511",
+    "trip_id": "TRP-00103",
+    "category": "Tedavi",
+    "amount_eur": "6518.7"
+  },
+  {
+    "expense_id": "EXP-000512",
+    "trip_id": "TRP-00103",
+    "category": "Otel",
+    "amount_eur": "644.28"
+  },
+  {
+    "expense_id": "EXP-000513",
+    "trip_id": "TRP-00103",
+    "category": "Uçak",
+    "amount_eur": "625.66"
+  },
+  {
+    "expense_id": "EXP-000514",
+    "trip_id": "TRP-00103",
+    "category": "Transfer",
+    "amount_eur": "108.66"
+  },
+  {
+    "expense_id": "EXP-000515",
+    "trip_id": "TRP-00103",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1007.81"
+  },
+  {
+    "expense_id": "EXP-000516",
+    "trip_id": "TRP-00104",
+    "category": "Tedavi",
+    "amount_eur": "2658.84"
+  },
+  {
+    "expense_id": "EXP-000517",
+    "trip_id": "TRP-00104",
+    "category": "Otel",
+    "amount_eur": "1699.2"
+  },
+  {
+    "expense_id": "EXP-000518",
+    "trip_id": "TRP-00104",
+    "category": "Uçak",
+    "amount_eur": "680.48"
+  },
+  {
+    "expense_id": "EXP-000519",
+    "trip_id": "TRP-00104",
+    "category": "Transfer",
+    "amount_eur": "203.59"
+  },
+  {
+    "expense_id": "EXP-000520",
+    "trip_id": "TRP-00104",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1431.68"
+  },
+  {
+    "expense_id": "EXP-000521",
+    "trip_id": "TRP-00105",
+    "category": "Tedavi",
+    "amount_eur": "4548.77"
+  },
+  {
+    "expense_id": "EXP-000522",
+    "trip_id": "TRP-00105",
+    "category": "Otel",
+    "amount_eur": "1000"
+  },
+  {
+    "expense_id": "EXP-000523",
+    "trip_id": "TRP-00105",
+    "category": "Uçak",
+    "amount_eur": "384.51"
+  },
+  {
+    "expense_id": "EXP-000524",
+    "trip_id": "TRP-00105",
+    "category": "Transfer",
+    "amount_eur": "86.41"
+  },
+  {
+    "expense_id": "EXP-000525",
+    "trip_id": "TRP-00105",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "698.16"
+  },
+  {
+    "expense_id": "EXP-000526",
+    "trip_id": "TRP-00106",
+    "category": "Tedavi",
+    "amount_eur": "3802.94"
+  },
+  {
+    "expense_id": "EXP-000527",
+    "trip_id": "TRP-00106",
+    "category": "Otel",
+    "amount_eur": "762"
+  },
+  {
+    "expense_id": "EXP-000528",
+    "trip_id": "TRP-00106",
+    "category": "Uçak",
+    "amount_eur": "575.42"
+  },
+  {
+    "expense_id": "EXP-000529",
+    "trip_id": "TRP-00106",
+    "category": "Transfer",
+    "amount_eur": "85.49"
+  },
+  {
+    "expense_id": "EXP-000530",
+    "trip_id": "TRP-00106",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "446.19"
+  },
+  {
+    "expense_id": "EXP-000531",
+    "trip_id": "TRP-00107",
+    "category": "Tedavi",
+    "amount_eur": "4352.51"
+  },
+  {
+    "expense_id": "EXP-000532",
+    "trip_id": "TRP-00107",
+    "category": "Otel",
+    "amount_eur": "652"
+  },
+  {
+    "expense_id": "EXP-000533",
+    "trip_id": "TRP-00107",
+    "category": "Uçak",
+    "amount_eur": "545.45"
+  },
+  {
+    "expense_id": "EXP-000534",
+    "trip_id": "TRP-00107",
+    "category": "Transfer",
+    "amount_eur": "138.19"
+  },
+  {
+    "expense_id": "EXP-000535",
+    "trip_id": "TRP-00107",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "349.11"
+  },
+  {
+    "expense_id": "EXP-000536",
+    "trip_id": "TRP-00108",
+    "category": "Tedavi",
+    "amount_eur": "4303.03"
+  },
+  {
+    "expense_id": "EXP-000537",
+    "trip_id": "TRP-00108",
+    "category": "Otel",
+    "amount_eur": "2688"
+  },
+  {
+    "expense_id": "EXP-000538",
+    "trip_id": "TRP-00108",
+    "category": "Uçak",
+    "amount_eur": "367.98"
+  },
+  {
+    "expense_id": "EXP-000539",
+    "trip_id": "TRP-00108",
+    "category": "Transfer",
+    "amount_eur": "118.52"
+  },
+  {
+    "expense_id": "EXP-000540",
+    "trip_id": "TRP-00108",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "680.88"
+  },
+  {
+    "expense_id": "EXP-000541",
+    "trip_id": "TRP-00109",
+    "category": "Tedavi",
+    "amount_eur": "2571.93"
+  },
+  {
+    "expense_id": "EXP-000542",
+    "trip_id": "TRP-00109",
+    "category": "Otel",
+    "amount_eur": "1387.68"
+  },
+  {
+    "expense_id": "EXP-000543",
+    "trip_id": "TRP-00109",
+    "category": "Uçak",
+    "amount_eur": "1235.95"
+  },
+  {
+    "expense_id": "EXP-000544",
+    "trip_id": "TRP-00109",
+    "category": "Transfer",
+    "amount_eur": "168.82"
+  },
+  {
+    "expense_id": "EXP-000545",
+    "trip_id": "TRP-00109",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "434.39"
+  },
+  {
+    "expense_id": "EXP-000546",
+    "trip_id": "TRP-00110",
+    "category": "Tedavi",
+    "amount_eur": "4000.25"
+  },
+  {
+    "expense_id": "EXP-000547",
+    "trip_id": "TRP-00110",
+    "category": "Otel",
+    "amount_eur": "880"
+  },
+  {
+    "expense_id": "EXP-000548",
+    "trip_id": "TRP-00110",
+    "category": "Uçak",
+    "amount_eur": "369.26"
+  },
+  {
+    "expense_id": "EXP-000549",
+    "trip_id": "TRP-00110",
+    "category": "Transfer",
+    "amount_eur": "182.3"
+  },
+  {
+    "expense_id": "EXP-000550",
+    "trip_id": "TRP-00110",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "425.45"
+  },
+  {
+    "expense_id": "EXP-000551",
+    "trip_id": "TRP-00111",
+    "category": "Tedavi",
+    "amount_eur": "2267.1"
+  },
+  {
+    "expense_id": "EXP-000552",
+    "trip_id": "TRP-00111",
+    "category": "Otel",
+    "amount_eur": "775"
+  },
+  {
+    "expense_id": "EXP-000553",
+    "trip_id": "TRP-00111",
+    "category": "Uçak",
+    "amount_eur": "263.68"
+  },
+  {
+    "expense_id": "EXP-000554",
+    "trip_id": "TRP-00111",
+    "category": "Transfer",
+    "amount_eur": "137.95"
+  },
+  {
+    "expense_id": "EXP-000555",
+    "trip_id": "TRP-00111",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "521.04"
+  },
+  {
+    "expense_id": "EXP-000556",
+    "trip_id": "TRP-00112",
+    "category": "Tedavi",
+    "amount_eur": "2245.74"
+  },
+  {
+    "expense_id": "EXP-000557",
+    "trip_id": "TRP-00112",
+    "category": "Otel",
+    "amount_eur": "820.08"
+  },
+  {
+    "expense_id": "EXP-000558",
+    "trip_id": "TRP-00112",
+    "category": "Uçak",
+    "amount_eur": "1086.28"
+  },
+  {
+    "expense_id": "EXP-000559",
+    "trip_id": "TRP-00112",
+    "category": "Transfer",
+    "amount_eur": "223.51"
+  },
+  {
+    "expense_id": "EXP-000560",
+    "trip_id": "TRP-00112",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "644.3"
+  },
+  {
+    "expense_id": "EXP-000561",
+    "trip_id": "TRP-00113",
+    "category": "Tedavi",
+    "amount_eur": "4153.93"
+  },
+  {
+    "expense_id": "EXP-000562",
+    "trip_id": "TRP-00113",
+    "category": "Otel",
+    "amount_eur": "2329.32"
+  },
+  {
+    "expense_id": "EXP-000563",
+    "trip_id": "TRP-00113",
+    "category": "Uçak",
+    "amount_eur": "893.98"
+  },
+  {
+    "expense_id": "EXP-000564",
+    "trip_id": "TRP-00113",
+    "category": "Transfer",
+    "amount_eur": "155.17"
+  },
+  {
+    "expense_id": "EXP-000565",
+    "trip_id": "TRP-00113",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "681.67"
+  },
+  {
+    "expense_id": "EXP-000566",
+    "trip_id": "TRP-00114",
+    "category": "Tedavi",
+    "amount_eur": "1936.54"
+  },
+  {
+    "expense_id": "EXP-000567",
+    "trip_id": "TRP-00114",
+    "category": "Otel",
+    "amount_eur": "665.04"
+  },
+  {
+    "expense_id": "EXP-000568",
+    "trip_id": "TRP-00114",
+    "category": "Uçak",
+    "amount_eur": "960.75"
+  },
+  {
+    "expense_id": "EXP-000569",
+    "trip_id": "TRP-00114",
+    "category": "Transfer",
+    "amount_eur": "162.62"
+  },
+  {
+    "expense_id": "EXP-000570",
+    "trip_id": "TRP-00114",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "603.12"
+  },
+  {
+    "expense_id": "EXP-000571",
+    "trip_id": "TRP-00115",
+    "category": "Tedavi",
+    "amount_eur": "2708.76"
+  },
+  {
+    "expense_id": "EXP-000572",
+    "trip_id": "TRP-00115",
+    "category": "Otel",
+    "amount_eur": "2428.44"
+  },
+  {
+    "expense_id": "EXP-000573",
+    "trip_id": "TRP-00115",
+    "category": "Uçak",
+    "amount_eur": "754.97"
+  },
+  {
+    "expense_id": "EXP-000574",
+    "trip_id": "TRP-00115",
+    "category": "Transfer",
+    "amount_eur": "182.95"
+  },
+  {
+    "expense_id": "EXP-000575",
+    "trip_id": "TRP-00115",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "709.84"
+  },
+  {
+    "expense_id": "EXP-000576",
+    "trip_id": "TRP-00116",
+    "category": "Tedavi",
+    "amount_eur": "6781.85"
+  },
+  {
+    "expense_id": "EXP-000577",
+    "trip_id": "TRP-00116",
+    "category": "Otel",
+    "amount_eur": "1481.04"
+  },
+  {
+    "expense_id": "EXP-000578",
+    "trip_id": "TRP-00116",
+    "category": "Uçak",
+    "amount_eur": "1034.62"
+  },
+  {
+    "expense_id": "EXP-000579",
+    "trip_id": "TRP-00116",
+    "category": "Transfer",
+    "amount_eur": "221.17"
+  },
+  {
+    "expense_id": "EXP-000580",
+    "trip_id": "TRP-00116",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1657.67"
+  },
+  {
+    "expense_id": "EXP-000581",
+    "trip_id": "TRP-00117",
+    "category": "Tedavi",
+    "amount_eur": "6134.25"
+  },
+  {
+    "expense_id": "EXP-000582",
+    "trip_id": "TRP-00117",
+    "category": "Otel",
+    "amount_eur": "1505"
+  },
+  {
+    "expense_id": "EXP-000583",
+    "trip_id": "TRP-00117",
+    "category": "Uçak",
+    "amount_eur": "391.08"
+  },
+  {
+    "expense_id": "EXP-000584",
+    "trip_id": "TRP-00117",
+    "category": "Transfer",
+    "amount_eur": "172.05"
+  },
+  {
+    "expense_id": "EXP-000585",
+    "trip_id": "TRP-00117",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "486.29"
+  },
+  {
+    "expense_id": "EXP-000586",
+    "trip_id": "TRP-00118",
+    "category": "Tedavi",
+    "amount_eur": "4743.66"
+  },
+  {
+    "expense_id": "EXP-000587",
+    "trip_id": "TRP-00118",
+    "category": "Otel",
+    "amount_eur": "3493.98"
+  },
+  {
+    "expense_id": "EXP-000588",
+    "trip_id": "TRP-00118",
+    "category": "Uçak",
+    "amount_eur": "602.67"
+  },
+  {
+    "expense_id": "EXP-000589",
+    "trip_id": "TRP-00118",
+    "category": "Transfer",
+    "amount_eur": "152.67"
+  },
+  {
+    "expense_id": "EXP-000590",
+    "trip_id": "TRP-00118",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1201.36"
+  },
+  {
+    "expense_id": "EXP-000591",
+    "trip_id": "TRP-00119",
+    "category": "Tedavi",
+    "amount_eur": "4250.78"
+  },
+  {
+    "expense_id": "EXP-000592",
+    "trip_id": "TRP-00119",
+    "category": "Otel",
+    "amount_eur": "548.7"
+  },
+  {
+    "expense_id": "EXP-000593",
+    "trip_id": "TRP-00119",
+    "category": "Uçak",
+    "amount_eur": "765.8"
+  },
+  {
+    "expense_id": "EXP-000594",
+    "trip_id": "TRP-00119",
+    "category": "Transfer",
+    "amount_eur": "163.97"
+  },
+  {
+    "expense_id": "EXP-000595",
+    "trip_id": "TRP-00119",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "571.44"
+  },
+  {
+    "expense_id": "EXP-000596",
+    "trip_id": "TRP-00120",
+    "category": "Tedavi",
+    "amount_eur": "2372.24"
+  },
+  {
+    "expense_id": "EXP-000597",
+    "trip_id": "TRP-00120",
+    "category": "Otel",
+    "amount_eur": "535"
+  },
+  {
+    "expense_id": "EXP-000598",
+    "trip_id": "TRP-00120",
+    "category": "Uçak",
+    "amount_eur": "479"
+  },
+  {
+    "expense_id": "EXP-000599",
+    "trip_id": "TRP-00120",
+    "category": "Transfer",
+    "amount_eur": "167.42"
+  },
+  {
+    "expense_id": "EXP-000600",
+    "trip_id": "TRP-00120",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "364.21"
+  },
+  {
+    "expense_id": "EXP-000601",
+    "trip_id": "TRP-00121",
+    "category": "Tedavi",
+    "amount_eur": "1266.66"
+  },
+  {
+    "expense_id": "EXP-000602",
+    "trip_id": "TRP-00121",
+    "category": "Otel",
+    "amount_eur": "776.44"
+  },
+  {
+    "expense_id": "EXP-000603",
+    "trip_id": "TRP-00121",
+    "category": "Uçak",
+    "amount_eur": "699.4"
+  },
+  {
+    "expense_id": "EXP-000604",
+    "trip_id": "TRP-00121",
+    "category": "Transfer",
+    "amount_eur": "131.81"
+  },
+  {
+    "expense_id": "EXP-000605",
+    "trip_id": "TRP-00121",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "182.86"
+  },
+  {
+    "expense_id": "EXP-000606",
+    "trip_id": "TRP-00122",
+    "category": "Tedavi",
+    "amount_eur": "3520.09"
+  },
+  {
+    "expense_id": "EXP-000607",
+    "trip_id": "TRP-00122",
+    "category": "Otel",
+    "amount_eur": "1640.16"
+  },
+  {
+    "expense_id": "EXP-000608",
+    "trip_id": "TRP-00122",
+    "category": "Uçak",
+    "amount_eur": "1768.24"
+  },
+  {
+    "expense_id": "EXP-000609",
+    "trip_id": "TRP-00122",
+    "category": "Transfer",
+    "amount_eur": "201.76"
+  },
+  {
+    "expense_id": "EXP-000610",
+    "trip_id": "TRP-00122",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1103.94"
+  },
+  {
+    "expense_id": "EXP-000611",
+    "trip_id": "TRP-00123",
+    "category": "Tedavi",
+    "amount_eur": "2698.52"
+  },
+  {
+    "expense_id": "EXP-000612",
+    "trip_id": "TRP-00123",
+    "category": "Otel",
+    "amount_eur": "822.8"
+  },
+  {
+    "expense_id": "EXP-000613",
+    "trip_id": "TRP-00123",
+    "category": "Uçak",
+    "amount_eur": "1297.47"
+  },
+  {
+    "expense_id": "EXP-000614",
+    "trip_id": "TRP-00123",
+    "category": "Transfer",
+    "amount_eur": "148.29"
+  },
+  {
+    "expense_id": "EXP-000615",
+    "trip_id": "TRP-00123",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "769.62"
+  },
+  {
+    "expense_id": "EXP-000616",
+    "trip_id": "TRP-00124",
+    "category": "Tedavi",
+    "amount_eur": "2265.77"
+  },
+  {
+    "expense_id": "EXP-000617",
+    "trip_id": "TRP-00124",
+    "category": "Otel",
+    "amount_eur": "455"
+  },
+  {
+    "expense_id": "EXP-000618",
+    "trip_id": "TRP-00124",
+    "category": "Uçak",
+    "amount_eur": "383.58"
+  },
+  {
+    "expense_id": "EXP-000619",
+    "trip_id": "TRP-00124",
+    "category": "Transfer",
+    "amount_eur": "92.64"
+  },
+  {
+    "expense_id": "EXP-000620",
+    "trip_id": "TRP-00124",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "393.21"
+  },
+  {
+    "expense_id": "EXP-000621",
+    "trip_id": "TRP-00125",
+    "category": "Tedavi",
+    "amount_eur": "1377.82"
+  },
+  {
+    "expense_id": "EXP-000622",
+    "trip_id": "TRP-00125",
+    "category": "Otel",
+    "amount_eur": "492.32"
+  },
+  {
+    "expense_id": "EXP-000623",
+    "trip_id": "TRP-00125",
+    "category": "Uçak",
+    "amount_eur": "1138.39"
+  },
+  {
+    "expense_id": "EXP-000624",
+    "trip_id": "TRP-00125",
+    "category": "Transfer",
+    "amount_eur": "176.6"
+  },
+  {
+    "expense_id": "EXP-000625",
+    "trip_id": "TRP-00125",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "460.89"
+  },
+  {
+    "expense_id": "EXP-000626",
+    "trip_id": "TRP-00126",
+    "category": "Tedavi",
+    "amount_eur": "8103.43"
+  },
+  {
+    "expense_id": "EXP-000627",
+    "trip_id": "TRP-00126",
+    "category": "Otel",
+    "amount_eur": "1515.12"
+  },
+  {
+    "expense_id": "EXP-000628",
+    "trip_id": "TRP-00126",
+    "category": "Uçak",
+    "amount_eur": "894.69"
+  },
+  {
+    "expense_id": "EXP-000629",
+    "trip_id": "TRP-00126",
+    "category": "Transfer",
+    "amount_eur": "208.59"
+  },
+  {
+    "expense_id": "EXP-000630",
+    "trip_id": "TRP-00126",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1778.3"
+  },
+  {
+    "expense_id": "EXP-000631",
+    "trip_id": "TRP-00127",
+    "category": "Tedavi",
+    "amount_eur": "1719.89"
+  },
+  {
+    "expense_id": "EXP-000632",
+    "trip_id": "TRP-00127",
+    "category": "Otel",
+    "amount_eur": "1789.76"
+  },
+  {
+    "expense_id": "EXP-000633",
+    "trip_id": "TRP-00127",
+    "category": "Uçak",
+    "amount_eur": "1316.56"
+  },
+  {
+    "expense_id": "EXP-000634",
+    "trip_id": "TRP-00127",
+    "category": "Transfer",
+    "amount_eur": "188"
+  },
+  {
+    "expense_id": "EXP-000635",
+    "trip_id": "TRP-00127",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "572.59"
+  },
+  {
+    "expense_id": "EXP-000636",
+    "trip_id": "TRP-00128",
+    "category": "Tedavi",
+    "amount_eur": "6750.27"
+  },
+  {
+    "expense_id": "EXP-000637",
+    "trip_id": "TRP-00128",
+    "category": "Otel",
+    "amount_eur": "566.4"
+  },
+  {
+    "expense_id": "EXP-000638",
+    "trip_id": "TRP-00128",
+    "category": "Uçak",
+    "amount_eur": "715.38"
+  },
+  {
+    "expense_id": "EXP-000639",
+    "trip_id": "TRP-00128",
+    "category": "Transfer",
+    "amount_eur": "171.92"
+  },
+  {
+    "expense_id": "EXP-000640",
+    "trip_id": "TRP-00128",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "321.18"
+  },
+  {
+    "expense_id": "EXP-000641",
+    "trip_id": "TRP-00129",
+    "category": "Tedavi",
+    "amount_eur": "2735.17"
+  },
+  {
+    "expense_id": "EXP-000642",
+    "trip_id": "TRP-00129",
+    "category": "Otel",
+    "amount_eur": "2284.8"
+  },
+  {
+    "expense_id": "EXP-000643",
+    "trip_id": "TRP-00129",
+    "category": "Uçak",
+    "amount_eur": "933.66"
+  },
+  {
+    "expense_id": "EXP-000644",
+    "trip_id": "TRP-00129",
+    "category": "Transfer",
+    "amount_eur": "157.48"
+  },
+  {
+    "expense_id": "EXP-000645",
+    "trip_id": "TRP-00129",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "666.09"
+  },
+  {
+    "expense_id": "EXP-000646",
+    "trip_id": "TRP-00130",
+    "category": "Tedavi",
+    "amount_eur": "1872.98"
+  },
+  {
+    "expense_id": "EXP-000647",
+    "trip_id": "TRP-00130",
+    "category": "Otel",
+    "amount_eur": "1067.9"
+  },
+  {
+    "expense_id": "EXP-000648",
+    "trip_id": "TRP-00130",
+    "category": "Uçak",
+    "amount_eur": "781.51"
+  },
+  {
+    "expense_id": "EXP-000649",
+    "trip_id": "TRP-00130",
+    "category": "Transfer",
+    "amount_eur": "127.69"
+  },
+  {
+    "expense_id": "EXP-000650",
+    "trip_id": "TRP-00130",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "742.12"
+  },
+  {
+    "expense_id": "EXP-000651",
+    "trip_id": "TRP-00131",
+    "category": "Tedavi",
+    "amount_eur": "1990.59"
+  },
+  {
+    "expense_id": "EXP-000652",
+    "trip_id": "TRP-00131",
+    "category": "Otel",
+    "amount_eur": "961.7"
+  },
+  {
+    "expense_id": "EXP-000653",
+    "trip_id": "TRP-00131",
+    "category": "Uçak",
+    "amount_eur": "743.39"
+  },
+  {
+    "expense_id": "EXP-000654",
+    "trip_id": "TRP-00131",
+    "category": "Transfer",
+    "amount_eur": "130.71"
+  },
+  {
+    "expense_id": "EXP-000655",
+    "trip_id": "TRP-00131",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "515.3"
+  },
+  {
+    "expense_id": "EXP-000656",
+    "trip_id": "TRP-00132",
+    "category": "Tedavi",
+    "amount_eur": "2402.5"
+  },
+  {
+    "expense_id": "EXP-000657",
+    "trip_id": "TRP-00132",
+    "category": "Otel",
+    "amount_eur": "455"
+  },
+  {
+    "expense_id": "EXP-000658",
+    "trip_id": "TRP-00132",
+    "category": "Uçak",
+    "amount_eur": "299.42"
+  },
+  {
+    "expense_id": "EXP-000659",
+    "trip_id": "TRP-00132",
+    "category": "Transfer",
+    "amount_eur": "90.82"
+  },
+  {
+    "expense_id": "EXP-000660",
+    "trip_id": "TRP-00132",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "501.43"
+  },
+  {
+    "expense_id": "EXP-000661",
+    "trip_id": "TRP-00133",
+    "category": "Tedavi",
+    "amount_eur": "3587.12"
+  },
+  {
+    "expense_id": "EXP-000662",
+    "trip_id": "TRP-00133",
+    "category": "Otel",
+    "amount_eur": "1100"
+  },
+  {
+    "expense_id": "EXP-000663",
+    "trip_id": "TRP-00133",
+    "category": "Uçak",
+    "amount_eur": "367.84"
+  },
+  {
+    "expense_id": "EXP-000664",
+    "trip_id": "TRP-00133",
+    "category": "Transfer",
+    "amount_eur": "171.4"
+  },
+  {
+    "expense_id": "EXP-000665",
+    "trip_id": "TRP-00133",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "333.89"
+  },
+  {
+    "expense_id": "EXP-000666",
+    "trip_id": "TRP-00134",
+    "category": "Tedavi",
+    "amount_eur": "2046.5"
+  },
+  {
+    "expense_id": "EXP-000667",
+    "trip_id": "TRP-00134",
+    "category": "Otel",
+    "amount_eur": "1941.1"
+  },
+  {
+    "expense_id": "EXP-000668",
+    "trip_id": "TRP-00134",
+    "category": "Uçak",
+    "amount_eur": "870.09"
+  },
+  {
+    "expense_id": "EXP-000669",
+    "trip_id": "TRP-00134",
+    "category": "Transfer",
+    "amount_eur": "108.94"
+  },
+  {
+    "expense_id": "EXP-000670",
+    "trip_id": "TRP-00134",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "623.29"
+  },
+  {
+    "expense_id": "EXP-000671",
+    "trip_id": "TRP-00135",
+    "category": "Tedavi",
+    "amount_eur": "2137.81"
+  },
+  {
+    "expense_id": "EXP-000672",
+    "trip_id": "TRP-00135",
+    "category": "Otel",
+    "amount_eur": "1552.88"
+  },
+  {
+    "expense_id": "EXP-000673",
+    "trip_id": "TRP-00135",
+    "category": "Uçak",
+    "amount_eur": "884.49"
+  },
+  {
+    "expense_id": "EXP-000674",
+    "trip_id": "TRP-00135",
+    "category": "Transfer",
+    "amount_eur": "170.58"
+  },
+  {
+    "expense_id": "EXP-000675",
+    "trip_id": "TRP-00135",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "509.69"
+  },
+  {
+    "expense_id": "EXP-000676",
+    "trip_id": "TRP-00136",
+    "category": "Tedavi",
+    "amount_eur": "1134.1"
+  },
+  {
+    "expense_id": "EXP-000677",
+    "trip_id": "TRP-00136",
+    "category": "Otel",
+    "amount_eur": "693.84"
+  },
+  {
+    "expense_id": "EXP-000678",
+    "trip_id": "TRP-00136",
+    "category": "Uçak",
+    "amount_eur": "835.3"
+  },
+  {
+    "expense_id": "EXP-000679",
+    "trip_id": "TRP-00136",
+    "category": "Transfer",
+    "amount_eur": "119.75"
+  },
+  {
+    "expense_id": "EXP-000680",
+    "trip_id": "TRP-00136",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "184.14"
+  },
+  {
+    "expense_id": "EXP-000681",
+    "trip_id": "TRP-00137",
+    "category": "Tedavi",
+    "amount_eur": "5669.86"
+  },
+  {
+    "expense_id": "EXP-000682",
+    "trip_id": "TRP-00137",
+    "category": "Otel",
+    "amount_eur": "3198.72"
+  },
+  {
+    "expense_id": "EXP-000683",
+    "trip_id": "TRP-00137",
+    "category": "Uçak",
+    "amount_eur": "1014.81"
+  },
+  {
+    "expense_id": "EXP-000684",
+    "trip_id": "TRP-00137",
+    "category": "Transfer",
+    "amount_eur": "199.12"
+  },
+  {
+    "expense_id": "EXP-000685",
+    "trip_id": "TRP-00137",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1543.64"
+  },
+  {
+    "expense_id": "EXP-000686",
+    "trip_id": "TRP-00138",
+    "category": "Tedavi",
+    "amount_eur": "1195.14"
+  },
+  {
+    "expense_id": "EXP-000687",
+    "trip_id": "TRP-00138",
+    "category": "Otel",
+    "amount_eur": "428.34"
+  },
+  {
+    "expense_id": "EXP-000688",
+    "trip_id": "TRP-00138",
+    "category": "Uçak",
+    "amount_eur": "707.31"
+  },
+  {
+    "expense_id": "EXP-000689",
+    "trip_id": "TRP-00138",
+    "category": "Transfer",
+    "amount_eur": "208.73"
+  },
+  {
+    "expense_id": "EXP-000690",
+    "trip_id": "TRP-00138",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "407.35"
+  },
+  {
+    "expense_id": "EXP-000691",
+    "trip_id": "TRP-00139",
+    "category": "Tedavi",
+    "amount_eur": "1130.85"
+  },
+  {
+    "expense_id": "EXP-000692",
+    "trip_id": "TRP-00139",
+    "category": "Otel",
+    "amount_eur": "577.02"
+  },
+  {
+    "expense_id": "EXP-000693",
+    "trip_id": "TRP-00139",
+    "category": "Uçak",
+    "amount_eur": "843.78"
+  },
+  {
+    "expense_id": "EXP-000694",
+    "trip_id": "TRP-00139",
+    "category": "Transfer",
+    "amount_eur": "187.41"
+  },
+  {
+    "expense_id": "EXP-000695",
+    "trip_id": "TRP-00139",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "397.74"
+  },
+  {
+    "expense_id": "EXP-000696",
+    "trip_id": "TRP-00140",
+    "category": "Tedavi",
+    "amount_eur": "3317.27"
+  },
+  {
+    "expense_id": "EXP-000697",
+    "trip_id": "TRP-00140",
+    "category": "Otel",
+    "amount_eur": "1817.2"
+  },
+  {
+    "expense_id": "EXP-000698",
+    "trip_id": "TRP-00140",
+    "category": "Uçak",
+    "amount_eur": "750.87"
+  },
+  {
+    "expense_id": "EXP-000699",
+    "trip_id": "TRP-00140",
+    "category": "Transfer",
+    "amount_eur": "107.33"
+  },
+  {
+    "expense_id": "EXP-000700",
+    "trip_id": "TRP-00140",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1064.11"
+  },
+  {
+    "expense_id": "EXP-000701",
+    "trip_id": "TRP-00141",
+    "category": "Tedavi",
+    "amount_eur": "3143.15"
+  },
+  {
+    "expense_id": "EXP-000702",
+    "trip_id": "TRP-00141",
+    "category": "Otel",
+    "amount_eur": "538.08"
+  },
+  {
+    "expense_id": "EXP-000703",
+    "trip_id": "TRP-00141",
+    "category": "Uçak",
+    "amount_eur": "980.06"
+  },
+  {
+    "expense_id": "EXP-000704",
+    "trip_id": "TRP-00141",
+    "category": "Transfer",
+    "amount_eur": "172.17"
+  },
+  {
+    "expense_id": "EXP-000705",
+    "trip_id": "TRP-00141",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "503.48"
+  },
+  {
+    "expense_id": "EXP-000706",
+    "trip_id": "TRP-00142",
+    "category": "Tedavi",
+    "amount_eur": "3984.35"
+  },
+  {
+    "expense_id": "EXP-000707",
+    "trip_id": "TRP-00142",
+    "category": "Otel",
+    "amount_eur": "1913.52"
+  },
+  {
+    "expense_id": "EXP-000708",
+    "trip_id": "TRP-00142",
+    "category": "Uçak",
+    "amount_eur": "1028.59"
+  },
+  {
+    "expense_id": "EXP-000709",
+    "trip_id": "TRP-00142",
+    "category": "Transfer",
+    "amount_eur": "141.97"
+  },
+  {
+    "expense_id": "EXP-000710",
+    "trip_id": "TRP-00142",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1283.43"
+  },
+  {
+    "expense_id": "EXP-000711",
+    "trip_id": "TRP-00143",
+    "category": "Tedavi",
+    "amount_eur": "9326.2"
+  },
+  {
+    "expense_id": "EXP-000712",
+    "trip_id": "TRP-00143",
+    "category": "Otel",
+    "amount_eur": "991.2"
+  },
+  {
+    "expense_id": "EXP-000713",
+    "trip_id": "TRP-00143",
+    "category": "Uçak",
+    "amount_eur": "709.47"
+  },
+  {
+    "expense_id": "EXP-000714",
+    "trip_id": "TRP-00143",
+    "category": "Transfer",
+    "amount_eur": "109.84"
+  },
+  {
+    "expense_id": "EXP-000715",
+    "trip_id": "TRP-00143",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "386.01"
+  },
+  {
+    "expense_id": "EXP-000716",
+    "trip_id": "TRP-00144",
+    "category": "Tedavi",
+    "amount_eur": "1301.65"
+  },
+  {
+    "expense_id": "EXP-000717",
+    "trip_id": "TRP-00144",
+    "category": "Otel",
+    "amount_eur": "273"
+  },
+  {
+    "expense_id": "EXP-000718",
+    "trip_id": "TRP-00144",
+    "category": "Uçak",
+    "amount_eur": "317.61"
+  },
+  {
+    "expense_id": "EXP-000719",
+    "trip_id": "TRP-00144",
+    "category": "Transfer",
+    "amount_eur": "120.57"
+  },
+  {
+    "expense_id": "EXP-000720",
+    "trip_id": "TRP-00144",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "246.3"
+  },
+  {
+    "expense_id": "EXP-000721",
+    "trip_id": "TRP-00145",
+    "category": "Tedavi",
+    "amount_eur": "4101.26"
+  },
+  {
+    "expense_id": "EXP-000722",
+    "trip_id": "TRP-00145",
+    "category": "Otel",
+    "amount_eur": "1705"
+  },
+  {
+    "expense_id": "EXP-000723",
+    "trip_id": "TRP-00145",
+    "category": "Uçak",
+    "amount_eur": "404.01"
+  },
+  {
+    "expense_id": "EXP-000724",
+    "trip_id": "TRP-00145",
+    "category": "Transfer",
+    "amount_eur": "104.19"
+  },
+  {
+    "expense_id": "EXP-000725",
+    "trip_id": "TRP-00145",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "660.24"
+  },
+  {
+    "expense_id": "EXP-000726",
+    "trip_id": "TRP-00146",
+    "category": "Tedavi",
+    "amount_eur": "3755.38"
+  },
+  {
+    "expense_id": "EXP-000727",
+    "trip_id": "TRP-00146",
+    "category": "Otel",
+    "amount_eur": "1622.5"
+  },
+  {
+    "expense_id": "EXP-000728",
+    "trip_id": "TRP-00146",
+    "category": "Uçak",
+    "amount_eur": "727.64"
+  },
+  {
+    "expense_id": "EXP-000729",
+    "trip_id": "TRP-00146",
+    "category": "Transfer",
+    "amount_eur": "114.05"
+  },
+  {
+    "expense_id": "EXP-000730",
+    "trip_id": "TRP-00146",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "807.31"
+  },
+  {
+    "expense_id": "EXP-000731",
+    "trip_id": "TRP-00147",
+    "category": "Tedavi",
+    "amount_eur": "5778.52"
+  },
+  {
+    "expense_id": "EXP-000732",
+    "trip_id": "TRP-00147",
+    "category": "Otel",
+    "amount_eur": "675"
+  },
+  {
+    "expense_id": "EXP-000733",
+    "trip_id": "TRP-00147",
+    "category": "Uçak",
+    "amount_eur": "423.84"
+  },
+  {
+    "expense_id": "EXP-000734",
+    "trip_id": "TRP-00147",
+    "category": "Transfer",
+    "amount_eur": "95.45"
+  },
+  {
+    "expense_id": "EXP-000735",
+    "trip_id": "TRP-00147",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "312.45"
+  },
+  {
+    "expense_id": "EXP-000736",
+    "trip_id": "TRP-00148",
+    "category": "Tedavi",
+    "amount_eur": "2154.13"
+  },
+  {
+    "expense_id": "EXP-000737",
+    "trip_id": "TRP-00148",
+    "category": "Otel",
+    "amount_eur": "605"
+  },
+  {
+    "expense_id": "EXP-000738",
+    "trip_id": "TRP-00148",
+    "category": "Uçak",
+    "amount_eur": "257"
+  },
+  {
+    "expense_id": "EXP-000739",
+    "trip_id": "TRP-00148",
+    "category": "Transfer",
+    "amount_eur": "93.5"
+  },
+  {
+    "expense_id": "EXP-000740",
+    "trip_id": "TRP-00148",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "477.45"
+  },
+  {
+    "expense_id": "EXP-000741",
+    "trip_id": "TRP-00149",
+    "category": "Tedavi",
+    "amount_eur": "3192.24"
+  },
+  {
+    "expense_id": "EXP-000742",
+    "trip_id": "TRP-00149",
+    "category": "Otel",
+    "amount_eur": "590"
+  },
+  {
+    "expense_id": "EXP-000743",
+    "trip_id": "TRP-00149",
+    "category": "Uçak",
+    "amount_eur": "995.14"
+  },
+  {
+    "expense_id": "EXP-000744",
+    "trip_id": "TRP-00149",
+    "category": "Transfer",
+    "amount_eur": "151.2"
+  },
+  {
+    "expense_id": "EXP-000745",
+    "trip_id": "TRP-00149",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "566.62"
+  },
+  {
+    "expense_id": "EXP-000746",
+    "trip_id": "TRP-00150",
+    "category": "Tedavi",
+    "amount_eur": "2775.68"
+  },
+  {
+    "expense_id": "EXP-000747",
+    "trip_id": "TRP-00150",
+    "category": "Otel",
+    "amount_eur": "1522.2"
+  },
+  {
+    "expense_id": "EXP-000748",
+    "trip_id": "TRP-00150",
+    "category": "Uçak",
+    "amount_eur": "903.43"
+  },
+  {
+    "expense_id": "EXP-000749",
+    "trip_id": "TRP-00150",
+    "category": "Transfer",
+    "amount_eur": "121.34"
+  },
+  {
+    "expense_id": "EXP-000750",
+    "trip_id": "TRP-00150",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "630.03"
+  },
+  {
+    "expense_id": "EXP-000751",
+    "trip_id": "TRP-00151",
+    "category": "Tedavi",
+    "amount_eur": "3129.64"
+  },
+  {
+    "expense_id": "EXP-000752",
+    "trip_id": "TRP-00151",
+    "category": "Otel",
+    "amount_eur": "1982.4"
+  },
+  {
+    "expense_id": "EXP-000753",
+    "trip_id": "TRP-00151",
+    "category": "Uçak",
+    "amount_eur": "988.02"
+  },
+  {
+    "expense_id": "EXP-000754",
+    "trip_id": "TRP-00151",
+    "category": "Transfer",
+    "amount_eur": "140.25"
+  },
+  {
+    "expense_id": "EXP-000755",
+    "trip_id": "TRP-00151",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "704.5"
+  },
+  {
+    "expense_id": "EXP-000756",
+    "trip_id": "TRP-00152",
+    "category": "Tedavi",
+    "amount_eur": "3893.3"
+  },
+  {
+    "expense_id": "EXP-000757",
+    "trip_id": "TRP-00152",
+    "category": "Otel",
+    "amount_eur": "1040.76"
+  },
+  {
+    "expense_id": "EXP-000758",
+    "trip_id": "TRP-00152",
+    "category": "Uçak",
+    "amount_eur": "874.4"
+  },
+  {
+    "expense_id": "EXP-000759",
+    "trip_id": "TRP-00152",
+    "category": "Transfer",
+    "amount_eur": "103.23"
+  },
+  {
+    "expense_id": "EXP-000760",
+    "trip_id": "TRP-00152",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "517.18"
+  },
+  {
+    "expense_id": "EXP-000761",
+    "trip_id": "TRP-00153",
+    "category": "Tedavi",
+    "amount_eur": "1186.18"
+  },
+  {
+    "expense_id": "EXP-000762",
+    "trip_id": "TRP-00153",
+    "category": "Otel",
+    "amount_eur": "1228.08"
+  },
+  {
+    "expense_id": "EXP-000763",
+    "trip_id": "TRP-00153",
+    "category": "Uçak",
+    "amount_eur": "1415.22"
+  },
+  {
+    "expense_id": "EXP-000764",
+    "trip_id": "TRP-00153",
+    "category": "Transfer",
+    "amount_eur": "212.78"
+  },
+  {
+    "expense_id": "EXP-000765",
+    "trip_id": "TRP-00153",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "539.3"
+  },
+  {
+    "expense_id": "EXP-000766",
+    "trip_id": "TRP-00154",
+    "category": "Tedavi",
+    "amount_eur": "4340.01"
+  },
+  {
+    "expense_id": "EXP-000767",
+    "trip_id": "TRP-00154",
+    "category": "Otel",
+    "amount_eur": "1141"
+  },
+  {
+    "expense_id": "EXP-000768",
+    "trip_id": "TRP-00154",
+    "category": "Uçak",
+    "amount_eur": "435.34"
+  },
+  {
+    "expense_id": "EXP-000769",
+    "trip_id": "TRP-00154",
+    "category": "Transfer",
+    "amount_eur": "171.76"
+  },
+  {
+    "expense_id": "EXP-000770",
+    "trip_id": "TRP-00154",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "747.2"
+  },
+  {
+    "expense_id": "EXP-000771",
+    "trip_id": "TRP-00155",
+    "category": "Tedavi",
+    "amount_eur": "1203.35"
+  },
+  {
+    "expense_id": "EXP-000772",
+    "trip_id": "TRP-00155",
+    "category": "Otel",
+    "amount_eur": "732"
+  },
+  {
+    "expense_id": "EXP-000773",
+    "trip_id": "TRP-00155",
+    "category": "Uçak",
+    "amount_eur": "364.39"
+  },
+  {
+    "expense_id": "EXP-000774",
+    "trip_id": "TRP-00155",
+    "category": "Transfer",
+    "amount_eur": "152.77"
+  },
+  {
+    "expense_id": "EXP-000775",
+    "trip_id": "TRP-00155",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "284.14"
+  },
+  {
+    "expense_id": "EXP-000776",
+    "trip_id": "TRP-00156",
+    "category": "Tedavi",
+    "amount_eur": "4412.53"
+  },
+  {
+    "expense_id": "EXP-000777",
+    "trip_id": "TRP-00156",
+    "category": "Otel",
+    "amount_eur": "652"
+  },
+  {
+    "expense_id": "EXP-000778",
+    "trip_id": "TRP-00156",
+    "category": "Uçak",
+    "amount_eur": "559.02"
+  },
+  {
+    "expense_id": "EXP-000779",
+    "trip_id": "TRP-00156",
+    "category": "Transfer",
+    "amount_eur": "169.88"
+  },
+  {
+    "expense_id": "EXP-000780",
+    "trip_id": "TRP-00156",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "250.13"
+  },
+  {
+    "expense_id": "EXP-000781",
+    "trip_id": "TRP-00157",
+    "category": "Tedavi",
+    "amount_eur": "4117.91"
+  },
+  {
+    "expense_id": "EXP-000782",
+    "trip_id": "TRP-00157",
+    "category": "Otel",
+    "amount_eur": "1010.08"
+  },
+  {
+    "expense_id": "EXP-000783",
+    "trip_id": "TRP-00157",
+    "category": "Uçak",
+    "amount_eur": "921.12"
+  },
+  {
+    "expense_id": "EXP-000784",
+    "trip_id": "TRP-00157",
+    "category": "Transfer",
+    "amount_eur": "100.54"
+  },
+  {
+    "expense_id": "EXP-000785",
+    "trip_id": "TRP-00157",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "872.24"
+  },
+  {
+    "expense_id": "EXP-000786",
+    "trip_id": "TRP-00158",
+    "category": "Tedavi",
+    "amount_eur": "2298.9"
+  },
+  {
+    "expense_id": "EXP-000787",
+    "trip_id": "TRP-00158",
+    "category": "Otel",
+    "amount_eur": "930"
+  },
+  {
+    "expense_id": "EXP-000788",
+    "trip_id": "TRP-00158",
+    "category": "Uçak",
+    "amount_eur": "359.17"
+  },
+  {
+    "expense_id": "EXP-000789",
+    "trip_id": "TRP-00158",
+    "category": "Transfer",
+    "amount_eur": "139.74"
+  },
+  {
+    "expense_id": "EXP-000790",
+    "trip_id": "TRP-00158",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "524.75"
+  },
+  {
+    "expense_id": "EXP-000791",
+    "trip_id": "TRP-00159",
+    "category": "Tedavi",
+    "amount_eur": "7445.37"
+  },
+  {
+    "expense_id": "EXP-000792",
+    "trip_id": "TRP-00159",
+    "category": "Otel",
+    "amount_eur": "762"
+  },
+  {
+    "expense_id": "EXP-000793",
+    "trip_id": "TRP-00159",
+    "category": "Uçak",
+    "amount_eur": "456.08"
+  },
+  {
+    "expense_id": "EXP-000794",
+    "trip_id": "TRP-00159",
+    "category": "Transfer",
+    "amount_eur": "143.28"
+  },
+  {
+    "expense_id": "EXP-000795",
+    "trip_id": "TRP-00159",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "552.87"
+  },
+  {
+    "expense_id": "EXP-000796",
+    "trip_id": "TRP-00160",
+    "category": "Tedavi",
+    "amount_eur": "7123.16"
+  },
+  {
+    "expense_id": "EXP-000797",
+    "trip_id": "TRP-00160",
+    "category": "Otel",
+    "amount_eur": "1116"
+  },
+  {
+    "expense_id": "EXP-000798",
+    "trip_id": "TRP-00160",
+    "category": "Uçak",
+    "amount_eur": "342.87"
+  },
+  {
+    "expense_id": "EXP-000799",
+    "trip_id": "TRP-00160",
+    "category": "Transfer",
+    "amount_eur": "88.64"
+  },
+  {
+    "expense_id": "EXP-000800",
+    "trip_id": "TRP-00160",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1176.7"
+  },
+  {
+    "expense_id": "EXP-000801",
+    "trip_id": "TRP-00161",
+    "category": "Tedavi",
+    "amount_eur": "8012.17"
+  },
+  {
+    "expense_id": "EXP-000802",
+    "trip_id": "TRP-00161",
+    "category": "Otel",
+    "amount_eur": "635"
+  },
+  {
+    "expense_id": "EXP-000803",
+    "trip_id": "TRP-00161",
+    "category": "Uçak",
+    "amount_eur": "364.47"
+  },
+  {
+    "expense_id": "EXP-000804",
+    "trip_id": "TRP-00161",
+    "category": "Transfer",
+    "amount_eur": "125.73"
+  },
+  {
+    "expense_id": "EXP-000805",
+    "trip_id": "TRP-00161",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "408.08"
+  },
+  {
+    "expense_id": "EXP-000806",
+    "trip_id": "TRP-00162",
+    "category": "Tedavi",
+    "amount_eur": "2652.91"
+  },
+  {
+    "expense_id": "EXP-000807",
+    "trip_id": "TRP-00162",
+    "category": "Otel",
+    "amount_eur": "1982.4"
+  },
+  {
+    "expense_id": "EXP-000808",
+    "trip_id": "TRP-00162",
+    "category": "Uçak",
+    "amount_eur": "705.89"
+  },
+  {
+    "expense_id": "EXP-000809",
+    "trip_id": "TRP-00162",
+    "category": "Transfer",
+    "amount_eur": "191.32"
+  },
+  {
+    "expense_id": "EXP-000810",
+    "trip_id": "TRP-00162",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "452.17"
+  },
+  {
+    "expense_id": "EXP-000811",
+    "trip_id": "TRP-00163",
+    "category": "Tedavi",
+    "amount_eur": "3962.27"
+  },
+  {
+    "expense_id": "EXP-000812",
+    "trip_id": "TRP-00163",
+    "category": "Otel",
+    "amount_eur": "1320"
+  },
+  {
+    "expense_id": "EXP-000813",
+    "trip_id": "TRP-00163",
+    "category": "Uçak",
+    "amount_eur": "366.15"
+  },
+  {
+    "expense_id": "EXP-000814",
+    "trip_id": "TRP-00163",
+    "category": "Transfer",
+    "amount_eur": "175.62"
+  },
+  {
+    "expense_id": "EXP-000815",
+    "trip_id": "TRP-00163",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "622.24"
+  },
+  {
+    "expense_id": "EXP-000816",
+    "trip_id": "TRP-00164",
+    "category": "Tedavi",
+    "amount_eur": "3893.5"
+  },
+  {
+    "expense_id": "EXP-000817",
+    "trip_id": "TRP-00164",
+    "category": "Otel",
+    "amount_eur": "1536.36"
+  },
+  {
+    "expense_id": "EXP-000818",
+    "trip_id": "TRP-00164",
+    "category": "Uçak",
+    "amount_eur": "1055.33"
+  },
+  {
+    "expense_id": "EXP-000819",
+    "trip_id": "TRP-00164",
+    "category": "Transfer",
+    "amount_eur": "177.63"
+  },
+  {
+    "expense_id": "EXP-000820",
+    "trip_id": "TRP-00164",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "848.82"
+  },
+  {
+    "expense_id": "EXP-000821",
+    "trip_id": "TRP-00165",
+    "category": "Tedavi",
+    "amount_eur": "6265.87"
+  },
+  {
+    "expense_id": "EXP-000822",
+    "trip_id": "TRP-00165",
+    "category": "Otel",
+    "amount_eur": "966.42"
+  },
+  {
+    "expense_id": "EXP-000823",
+    "trip_id": "TRP-00165",
+    "category": "Uçak",
+    "amount_eur": "1232.26"
+  },
+  {
+    "expense_id": "EXP-000824",
+    "trip_id": "TRP-00165",
+    "category": "Transfer",
+    "amount_eur": "160.37"
+  },
+  {
+    "expense_id": "EXP-000825",
+    "trip_id": "TRP-00165",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1312.26"
+  },
+  {
+    "expense_id": "EXP-000826",
+    "trip_id": "TRP-00166",
+    "category": "Tedavi",
+    "amount_eur": "2082.86"
+  },
+  {
+    "expense_id": "EXP-000827",
+    "trip_id": "TRP-00166",
+    "category": "Otel",
+    "amount_eur": "685.58"
+  },
+  {
+    "expense_id": "EXP-000828",
+    "trip_id": "TRP-00166",
+    "category": "Uçak",
+    "amount_eur": "595.52"
+  },
+  {
+    "expense_id": "EXP-000829",
+    "trip_id": "TRP-00166",
+    "category": "Transfer",
+    "amount_eur": "194"
+  },
+  {
+    "expense_id": "EXP-000830",
+    "trip_id": "TRP-00166",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "732.51"
+  },
+  {
+    "expense_id": "EXP-000831",
+    "trip_id": "TRP-00167",
+    "category": "Tedavi",
+    "amount_eur": "2660.06"
+  },
+  {
+    "expense_id": "EXP-000832",
+    "trip_id": "TRP-00167",
+    "category": "Otel",
+    "amount_eur": "1321.6"
+  },
+  {
+    "expense_id": "EXP-000833",
+    "trip_id": "TRP-00167",
+    "category": "Uçak",
+    "amount_eur": "652"
+  },
+  {
+    "expense_id": "EXP-000834",
+    "trip_id": "TRP-00167",
+    "category": "Transfer",
+    "amount_eur": "178.98"
+  },
+  {
+    "expense_id": "EXP-000835",
+    "trip_id": "TRP-00167",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "993.25"
+  },
+  {
+    "expense_id": "EXP-000836",
+    "trip_id": "TRP-00168",
+    "category": "Tedavi",
+    "amount_eur": "3693.53"
+  },
+  {
+    "expense_id": "EXP-000837",
+    "trip_id": "TRP-00168",
+    "category": "Otel",
+    "amount_eur": "2303"
+  },
+  {
+    "expense_id": "EXP-000838",
+    "trip_id": "TRP-00168",
+    "category": "Uçak",
+    "amount_eur": "334.08"
+  },
+  {
+    "expense_id": "EXP-000839",
+    "trip_id": "TRP-00168",
+    "category": "Transfer",
+    "amount_eur": "145.73"
+  },
+  {
+    "expense_id": "EXP-000840",
+    "trip_id": "TRP-00168",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "755.27"
+  },
+  {
+    "expense_id": "EXP-000841",
+    "trip_id": "TRP-00169",
+    "category": "Tedavi",
+    "amount_eur": "3542.42"
+  },
+  {
+    "expense_id": "EXP-000842",
+    "trip_id": "TRP-00169",
+    "category": "Otel",
+    "amount_eur": "1239"
+  },
+  {
+    "expense_id": "EXP-000843",
+    "trip_id": "TRP-00169",
+    "category": "Uçak",
+    "amount_eur": "349.86"
+  },
+  {
+    "expense_id": "EXP-000844",
+    "trip_id": "TRP-00169",
+    "category": "Transfer",
+    "amount_eur": "115.58"
+  },
+  {
+    "expense_id": "EXP-000845",
+    "trip_id": "TRP-00169",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "674.22"
+  },
+  {
+    "expense_id": "EXP-000846",
+    "trip_id": "TRP-00170",
+    "category": "Tedavi",
+    "amount_eur": "6368.79"
+  },
+  {
+    "expense_id": "EXP-000847",
+    "trip_id": "TRP-00170",
+    "category": "Otel",
+    "amount_eur": "1005"
+  },
+  {
+    "expense_id": "EXP-000848",
+    "trip_id": "TRP-00170",
+    "category": "Uçak",
+    "amount_eur": "300.56"
+  },
+  {
+    "expense_id": "EXP-000849",
+    "trip_id": "TRP-00170",
+    "category": "Transfer",
+    "amount_eur": "155.04"
+  },
+  {
+    "expense_id": "EXP-000850",
+    "trip_id": "TRP-00170",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "379.67"
+  },
+  {
+    "expense_id": "EXP-000851",
+    "trip_id": "TRP-00171",
+    "category": "Tedavi",
+    "amount_eur": "5850.33"
+  },
+  {
+    "expense_id": "EXP-000852",
+    "trip_id": "TRP-00171",
+    "category": "Otel",
+    "amount_eur": "1699.2"
+  },
+  {
+    "expense_id": "EXP-000853",
+    "trip_id": "TRP-00171",
+    "category": "Uçak",
+    "amount_eur": "607.9"
+  },
+  {
+    "expense_id": "EXP-000854",
+    "trip_id": "TRP-00171",
+    "category": "Transfer",
+    "amount_eur": "204.23"
+  },
+  {
+    "expense_id": "EXP-000855",
+    "trip_id": "TRP-00171",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "879.06"
+  },
+  {
+    "expense_id": "EXP-000856",
+    "trip_id": "TRP-00172",
+    "category": "Tedavi",
+    "amount_eur": "1203.44"
+  },
+  {
+    "expense_id": "EXP-000857",
+    "trip_id": "TRP-00172",
+    "category": "Otel",
+    "amount_eur": "366"
+  },
+  {
+    "expense_id": "EXP-000858",
+    "trip_id": "TRP-00172",
+    "category": "Uçak",
+    "amount_eur": "342.51"
+  },
+  {
+    "expense_id": "EXP-000859",
+    "trip_id": "TRP-00172",
+    "category": "Transfer",
+    "amount_eur": "121.53"
+  },
+  {
+    "expense_id": "EXP-000860",
+    "trip_id": "TRP-00172",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "183.76"
+  },
+  {
+    "expense_id": "EXP-000861",
+    "trip_id": "TRP-00173",
+    "category": "Tedavi",
+    "amount_eur": "1220.24"
+  },
+  {
+    "expense_id": "EXP-000862",
+    "trip_id": "TRP-00173",
+    "category": "Otel",
+    "amount_eur": "492.32"
+  },
+  {
+    "expense_id": "EXP-000863",
+    "trip_id": "TRP-00173",
+    "category": "Uçak",
+    "amount_eur": "1362.48"
+  },
+  {
+    "expense_id": "EXP-000864",
+    "trip_id": "TRP-00173",
+    "category": "Transfer",
+    "amount_eur": "143.08"
+  },
+  {
+    "expense_id": "EXP-000865",
+    "trip_id": "TRP-00173",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "324.15"
+  },
+  {
+    "expense_id": "EXP-000866",
+    "trip_id": "TRP-00174",
+    "category": "Tedavi",
+    "amount_eur": "2475.4"
+  },
+  {
+    "expense_id": "EXP-000867",
+    "trip_id": "TRP-00174",
+    "category": "Otel",
+    "amount_eur": "2176"
+  },
+  {
+    "expense_id": "EXP-000868",
+    "trip_id": "TRP-00174",
+    "category": "Uçak",
+    "amount_eur": "1105.25"
+  },
+  {
+    "expense_id": "EXP-000869",
+    "trip_id": "TRP-00174",
+    "category": "Transfer",
+    "amount_eur": "198.76"
+  },
+  {
+    "expense_id": "EXP-000870",
+    "trip_id": "TRP-00174",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "2068.34"
+  },
+  {
+    "expense_id": "EXP-000871",
+    "trip_id": "TRP-00175",
+    "category": "Tedavi",
+    "amount_eur": "2003.75"
+  },
+  {
+    "expense_id": "EXP-000872",
+    "trip_id": "TRP-00175",
+    "category": "Otel",
+    "amount_eur": "1806"
+  },
+  {
+    "expense_id": "EXP-000873",
+    "trip_id": "TRP-00175",
+    "category": "Uçak",
+    "amount_eur": "477.96"
+  },
+  {
+    "expense_id": "EXP-000874",
+    "trip_id": "TRP-00175",
+    "category": "Transfer",
+    "amount_eur": "95.53"
+  },
+  {
+    "expense_id": "EXP-000875",
+    "trip_id": "TRP-00175",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "781.61"
+  },
+  {
+    "expense_id": "EXP-000876",
+    "trip_id": "TRP-00176",
+    "category": "Tedavi",
+    "amount_eur": "4716.6"
+  },
+  {
+    "expense_id": "EXP-000877",
+    "trip_id": "TRP-00176",
+    "category": "Otel",
+    "amount_eur": "581"
+  },
+  {
+    "expense_id": "EXP-000878",
+    "trip_id": "TRP-00176",
+    "category": "Uçak",
+    "amount_eur": "548.43"
+  },
+  {
+    "expense_id": "EXP-000879",
+    "trip_id": "TRP-00176",
+    "category": "Transfer",
+    "amount_eur": "156.92"
+  },
+  {
+    "expense_id": "EXP-000880",
+    "trip_id": "TRP-00176",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "696.14"
+  },
+  {
+    "expense_id": "EXP-000881",
+    "trip_id": "TRP-00177",
+    "category": "Tedavi",
+    "amount_eur": "2163.48"
+  },
+  {
+    "expense_id": "EXP-000882",
+    "trip_id": "TRP-00177",
+    "category": "Otel",
+    "amount_eur": "1210"
+  },
+  {
+    "expense_id": "EXP-000883",
+    "trip_id": "TRP-00177",
+    "category": "Uçak",
+    "amount_eur": "308.11"
+  },
+  {
+    "expense_id": "EXP-000884",
+    "trip_id": "TRP-00177",
+    "category": "Transfer",
+    "amount_eur": "171.26"
+  },
+  {
+    "expense_id": "EXP-000885",
+    "trip_id": "TRP-00177",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1002.39"
+  },
+  {
+    "expense_id": "EXP-000886",
+    "trip_id": "TRP-00178",
+    "category": "Tedavi",
+    "amount_eur": "4514.76"
+  },
+  {
+    "expense_id": "EXP-000887",
+    "trip_id": "TRP-00178",
+    "category": "Otel",
+    "amount_eur": "1043"
+  },
+  {
+    "expense_id": "EXP-000888",
+    "trip_id": "TRP-00178",
+    "category": "Uçak",
+    "amount_eur": "642.22"
+  },
+  {
+    "expense_id": "EXP-000889",
+    "trip_id": "TRP-00178",
+    "category": "Transfer",
+    "amount_eur": "135.16"
+  },
+  {
+    "expense_id": "EXP-000890",
+    "trip_id": "TRP-00178",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "413.94"
+  },
+  {
+    "expense_id": "EXP-000891",
+    "trip_id": "TRP-00179",
+    "category": "Tedavi",
+    "amount_eur": "3269.76"
+  },
+  {
+    "expense_id": "EXP-000892",
+    "trip_id": "TRP-00179",
+    "category": "Otel",
+    "amount_eur": "999.46"
+  },
+  {
+    "expense_id": "EXP-000893",
+    "trip_id": "TRP-00179",
+    "category": "Uçak",
+    "amount_eur": "1217.58"
+  },
+  {
+    "expense_id": "EXP-000894",
+    "trip_id": "TRP-00179",
+    "category": "Transfer",
+    "amount_eur": "184.96"
+  },
+  {
+    "expense_id": "EXP-000895",
+    "trip_id": "TRP-00179",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "992.64"
+  },
+  {
+    "expense_id": "EXP-000896",
+    "trip_id": "TRP-00180",
+    "category": "Tedavi",
+    "amount_eur": "3084.12"
+  },
+  {
+    "expense_id": "EXP-000897",
+    "trip_id": "TRP-00180",
+    "category": "Otel",
+    "amount_eur": "913.32"
+  },
+  {
+    "expense_id": "EXP-000898",
+    "trip_id": "TRP-00180",
+    "category": "Uçak",
+    "amount_eur": "638"
+  },
+  {
+    "expense_id": "EXP-000899",
+    "trip_id": "TRP-00180",
+    "category": "Transfer",
+    "amount_eur": "199.38"
+  },
+  {
+    "expense_id": "EXP-000900",
+    "trip_id": "TRP-00180",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "448.95"
+  },
+  {
+    "expense_id": "EXP-000901",
+    "trip_id": "TRP-00181",
+    "category": "Tedavi",
+    "amount_eur": "2987.51"
+  },
+  {
+    "expense_id": "EXP-000902",
+    "trip_id": "TRP-00181",
+    "category": "Otel",
+    "amount_eur": "747"
+  },
+  {
+    "expense_id": "EXP-000903",
+    "trip_id": "TRP-00181",
+    "category": "Uçak",
+    "amount_eur": "475.71"
+  },
+  {
+    "expense_id": "EXP-000904",
+    "trip_id": "TRP-00181",
+    "category": "Transfer",
+    "amount_eur": "89.52"
+  },
+  {
+    "expense_id": "EXP-000905",
+    "trip_id": "TRP-00181",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "269.38"
+  },
+  {
+    "expense_id": "EXP-000906",
+    "trip_id": "TRP-00182",
+    "category": "Tedavi",
+    "amount_eur": "3665.05"
+  },
+  {
+    "expense_id": "EXP-000907",
+    "trip_id": "TRP-00182",
+    "category": "Otel",
+    "amount_eur": "800"
+  },
+  {
+    "expense_id": "EXP-000908",
+    "trip_id": "TRP-00182",
+    "category": "Uçak",
+    "amount_eur": "309.48"
+  },
+  {
+    "expense_id": "EXP-000909",
+    "trip_id": "TRP-00182",
+    "category": "Transfer",
+    "amount_eur": "97.77"
+  },
+  {
+    "expense_id": "EXP-000910",
+    "trip_id": "TRP-00182",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "486.66"
+  },
+  {
+    "expense_id": "EXP-000911",
+    "trip_id": "TRP-00183",
+    "category": "Tedavi",
+    "amount_eur": "1388.19"
+  },
+  {
+    "expense_id": "EXP-000912",
+    "trip_id": "TRP-00183",
+    "category": "Otel",
+    "amount_eur": "429.52"
+  },
+  {
+    "expense_id": "EXP-000913",
+    "trip_id": "TRP-00183",
+    "category": "Uçak",
+    "amount_eur": "846.21"
+  },
+  {
+    "expense_id": "EXP-000914",
+    "trip_id": "TRP-00183",
+    "category": "Transfer",
+    "amount_eur": "125.8"
+  },
+  {
+    "expense_id": "EXP-000915",
+    "trip_id": "TRP-00183",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "374.4"
+  },
+  {
+    "expense_id": "EXP-000916",
+    "trip_id": "TRP-00184",
+    "category": "Tedavi",
+    "amount_eur": "3705.23"
+  },
+  {
+    "expense_id": "EXP-000917",
+    "trip_id": "TRP-00184",
+    "category": "Otel",
+    "amount_eur": "1005"
+  },
+  {
+    "expense_id": "EXP-000918",
+    "trip_id": "TRP-00184",
+    "category": "Uçak",
+    "amount_eur": "475.33"
+  },
+  {
+    "expense_id": "EXP-000919",
+    "trip_id": "TRP-00184",
+    "category": "Transfer",
+    "amount_eur": "147.39"
+  },
+  {
+    "expense_id": "EXP-000920",
+    "trip_id": "TRP-00184",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "441.48"
+  },
+  {
+    "expense_id": "EXP-000921",
+    "trip_id": "TRP-00185",
+    "category": "Tedavi",
+    "amount_eur": "3486.94"
+  },
+  {
+    "expense_id": "EXP-000922",
+    "trip_id": "TRP-00185",
+    "category": "Otel",
+    "amount_eur": "571.12"
+  },
+  {
+    "expense_id": "EXP-000923",
+    "trip_id": "TRP-00185",
+    "category": "Uçak",
+    "amount_eur": "948.12"
+  },
+  {
+    "expense_id": "EXP-000924",
+    "trip_id": "TRP-00185",
+    "category": "Transfer",
+    "amount_eur": "142.79"
+  },
+  {
+    "expense_id": "EXP-000925",
+    "trip_id": "TRP-00185",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "483.57"
+  },
+  {
+    "expense_id": "EXP-000926",
+    "trip_id": "TRP-00186",
+    "category": "Tedavi",
+    "amount_eur": "1958.29"
+  },
+  {
+    "expense_id": "EXP-000927",
+    "trip_id": "TRP-00186",
+    "category": "Otel",
+    "amount_eur": "1008"
+  },
+  {
+    "expense_id": "EXP-000928",
+    "trip_id": "TRP-00186",
+    "category": "Uçak",
+    "amount_eur": "312.55"
+  },
+  {
+    "expense_id": "EXP-000929",
+    "trip_id": "TRP-00186",
+    "category": "Transfer",
+    "amount_eur": "128.17"
+  },
+  {
+    "expense_id": "EXP-000930",
+    "trip_id": "TRP-00186",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "238.11"
+  },
+  {
+    "expense_id": "EXP-000931",
+    "trip_id": "TRP-00187",
+    "category": "Tedavi",
+    "amount_eur": "2111.54"
+  },
+  {
+    "expense_id": "EXP-000932",
+    "trip_id": "TRP-00187",
+    "category": "Otel",
+    "amount_eur": "755.2"
+  },
+  {
+    "expense_id": "EXP-000933",
+    "trip_id": "TRP-00187",
+    "category": "Uçak",
+    "amount_eur": "975.53"
+  },
+  {
+    "expense_id": "EXP-000934",
+    "trip_id": "TRP-00187",
+    "category": "Transfer",
+    "amount_eur": "198.22"
+  },
+  {
+    "expense_id": "EXP-000935",
+    "trip_id": "TRP-00187",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "519.4"
+  },
+  {
+    "expense_id": "EXP-000936",
+    "trip_id": "TRP-00188",
+    "category": "Tedavi",
+    "amount_eur": "7983.23"
+  },
+  {
+    "expense_id": "EXP-000937",
+    "trip_id": "TRP-00188",
+    "category": "Otel",
+    "amount_eur": "1375"
+  },
+  {
+    "expense_id": "EXP-000938",
+    "trip_id": "TRP-00188",
+    "category": "Uçak",
+    "amount_eur": "373"
+  },
+  {
+    "expense_id": "EXP-000939",
+    "trip_id": "TRP-00188",
+    "category": "Transfer",
+    "amount_eur": "161.52"
+  },
+  {
+    "expense_id": "EXP-000940",
+    "trip_id": "TRP-00188",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "481.44"
+  },
+  {
+    "expense_id": "EXP-000941",
+    "trip_id": "TRP-00189",
+    "category": "Tedavi",
+    "amount_eur": "1952.43"
+  },
+  {
+    "expense_id": "EXP-000942",
+    "trip_id": "TRP-00189",
+    "category": "Otel",
+    "amount_eur": "408"
+  },
+  {
+    "expense_id": "EXP-000943",
+    "trip_id": "TRP-00189",
+    "category": "Uçak",
+    "amount_eur": "366.48"
+  },
+  {
+    "expense_id": "EXP-000944",
+    "trip_id": "TRP-00189",
+    "category": "Transfer",
+    "amount_eur": "86.39"
+  },
+  {
+    "expense_id": "EXP-000945",
+    "trip_id": "TRP-00189",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "368.83"
+  },
+  {
+    "expense_id": "EXP-000946",
+    "trip_id": "TRP-00190",
+    "category": "Tedavi",
+    "amount_eur": "2317.21"
+  },
+  {
+    "expense_id": "EXP-000947",
+    "trip_id": "TRP-00190",
+    "category": "Otel",
+    "amount_eur": "903"
+  },
+  {
+    "expense_id": "EXP-000948",
+    "trip_id": "TRP-00190",
+    "category": "Uçak",
+    "amount_eur": "299"
+  },
+  {
+    "expense_id": "EXP-000949",
+    "trip_id": "TRP-00190",
+    "category": "Transfer",
+    "amount_eur": "147.72"
+  },
+  {
+    "expense_id": "EXP-000950",
+    "trip_id": "TRP-00190",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "245.94"
+  },
+  {
+    "expense_id": "EXP-000951",
+    "trip_id": "TRP-00191",
+    "category": "Tedavi",
+    "amount_eur": "4735.36"
+  },
+  {
+    "expense_id": "EXP-000952",
+    "trip_id": "TRP-00191",
+    "category": "Otel",
+    "amount_eur": "1346.38"
+  },
+  {
+    "expense_id": "EXP-000953",
+    "trip_id": "TRP-00191",
+    "category": "Uçak",
+    "amount_eur": "609.19"
+  },
+  {
+    "expense_id": "EXP-000954",
+    "trip_id": "TRP-00191",
+    "category": "Transfer",
+    "amount_eur": "151.78"
+  },
+  {
+    "expense_id": "EXP-000955",
+    "trip_id": "TRP-00191",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1144"
+  },
+  {
+    "expense_id": "EXP-000956",
+    "trip_id": "TRP-00192",
+    "category": "Tedavi",
+    "amount_eur": "3486.98"
+  },
+  {
+    "expense_id": "EXP-000957",
+    "trip_id": "TRP-00192",
+    "category": "Otel",
+    "amount_eur": "760"
+  },
+  {
+    "expense_id": "EXP-000958",
+    "trip_id": "TRP-00192",
+    "category": "Uçak",
+    "amount_eur": "403.87"
+  },
+  {
+    "expense_id": "EXP-000959",
+    "trip_id": "TRP-00192",
+    "category": "Transfer",
+    "amount_eur": "126.77"
+  },
+  {
+    "expense_id": "EXP-000960",
+    "trip_id": "TRP-00192",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "291.48"
+  },
+  {
+    "expense_id": "EXP-000961",
+    "trip_id": "TRP-00193",
+    "category": "Tedavi",
+    "amount_eur": "2636.95"
+  },
+  {
+    "expense_id": "EXP-000962",
+    "trip_id": "TRP-00193",
+    "category": "Otel",
+    "amount_eur": "978"
+  },
+  {
+    "expense_id": "EXP-000963",
+    "trip_id": "TRP-00193",
+    "category": "Uçak",
+    "amount_eur": "449.91"
+  },
+  {
+    "expense_id": "EXP-000964",
+    "trip_id": "TRP-00193",
+    "category": "Transfer",
+    "amount_eur": "87.18"
+  },
+  {
+    "expense_id": "EXP-000965",
+    "trip_id": "TRP-00193",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "531.26"
+  },
+  {
+    "expense_id": "EXP-000966",
+    "trip_id": "TRP-00194",
+    "category": "Tedavi",
+    "amount_eur": "3104.39"
+  },
+  {
+    "expense_id": "EXP-000967",
+    "trip_id": "TRP-00194",
+    "category": "Otel",
+    "amount_eur": "608.88"
+  },
+  {
+    "expense_id": "EXP-000968",
+    "trip_id": "TRP-00194",
+    "category": "Uçak",
+    "amount_eur": "746.42"
+  },
+  {
+    "expense_id": "EXP-000969",
+    "trip_id": "TRP-00194",
+    "category": "Transfer",
+    "amount_eur": "125.98"
+  },
+  {
+    "expense_id": "EXP-000970",
+    "trip_id": "TRP-00194",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "262.71"
+  },
+  {
+    "expense_id": "EXP-000971",
+    "trip_id": "TRP-00195",
+    "category": "Tedavi",
+    "amount_eur": "2015.44"
+  },
+  {
+    "expense_id": "EXP-000972",
+    "trip_id": "TRP-00195",
+    "category": "Otel",
+    "amount_eur": "1806"
+  },
+  {
+    "expense_id": "EXP-000973",
+    "trip_id": "TRP-00195",
+    "category": "Uçak",
+    "amount_eur": "338.27"
+  },
+  {
+    "expense_id": "EXP-000974",
+    "trip_id": "TRP-00195",
+    "category": "Transfer",
+    "amount_eur": "103.31"
+  },
+  {
+    "expense_id": "EXP-000975",
+    "trip_id": "TRP-00195",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "673.49"
+  },
+  {
+    "expense_id": "EXP-000976",
+    "trip_id": "TRP-00196",
+    "category": "Tedavi",
+    "amount_eur": "2877.38"
+  },
+  {
+    "expense_id": "EXP-000977",
+    "trip_id": "TRP-00196",
+    "category": "Otel",
+    "amount_eur": "1142.4"
+  },
+  {
+    "expense_id": "EXP-000978",
+    "trip_id": "TRP-00196",
+    "category": "Uçak",
+    "amount_eur": "1025.75"
+  },
+  {
+    "expense_id": "EXP-000979",
+    "trip_id": "TRP-00196",
+    "category": "Transfer",
+    "amount_eur": "138.67"
+  },
+  {
+    "expense_id": "EXP-000980",
+    "trip_id": "TRP-00196",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "496.37"
+  },
+  {
+    "expense_id": "EXP-000981",
+    "trip_id": "TRP-00197",
+    "category": "Tedavi",
+    "amount_eur": "4167.75"
+  },
+  {
+    "expense_id": "EXP-000982",
+    "trip_id": "TRP-00197",
+    "category": "Otel",
+    "amount_eur": "2329.32"
+  },
+  {
+    "expense_id": "EXP-000983",
+    "trip_id": "TRP-00197",
+    "category": "Uçak",
+    "amount_eur": "1097.33"
+  },
+  {
+    "expense_id": "EXP-000984",
+    "trip_id": "TRP-00197",
+    "category": "Transfer",
+    "amount_eur": "147.59"
+  },
+  {
+    "expense_id": "EXP-000985",
+    "trip_id": "TRP-00197",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "993.88"
+  },
+  {
+    "expense_id": "EXP-000986",
+    "trip_id": "TRP-00198",
+    "category": "Tedavi",
+    "amount_eur": "3798.43"
+  },
+  {
+    "expense_id": "EXP-000987",
+    "trip_id": "TRP-00198",
+    "category": "Otel",
+    "amount_eur": "1204"
+  },
+  {
+    "expense_id": "EXP-000988",
+    "trip_id": "TRP-00198",
+    "category": "Uçak",
+    "amount_eur": "546.8"
+  },
+  {
+    "expense_id": "EXP-000989",
+    "trip_id": "TRP-00198",
+    "category": "Transfer",
+    "amount_eur": "87.95"
+  },
+  {
+    "expense_id": "EXP-000990",
+    "trip_id": "TRP-00198",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "275.56"
+  },
+  {
+    "expense_id": "EXP-000991",
+    "trip_id": "TRP-00199",
+    "category": "Tedavi",
+    "amount_eur": "4596.92"
+  },
+  {
+    "expense_id": "EXP-000992",
+    "trip_id": "TRP-00199",
+    "category": "Otel",
+    "amount_eur": "879.1"
+  },
+  {
+    "expense_id": "EXP-000993",
+    "trip_id": "TRP-00199",
+    "category": "Uçak",
+    "amount_eur": "994.39"
+  },
+  {
+    "expense_id": "EXP-000994",
+    "trip_id": "TRP-00199",
+    "category": "Transfer",
+    "amount_eur": "169.75"
+  },
+  {
+    "expense_id": "EXP-000995",
+    "trip_id": "TRP-00199",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "466.03"
+  },
+  {
+    "expense_id": "EXP-000996",
+    "trip_id": "TRP-00200",
+    "category": "Tedavi",
+    "amount_eur": "2242.9"
+  },
+  {
+    "expense_id": "EXP-000997",
+    "trip_id": "TRP-00200",
+    "category": "Otel",
+    "amount_eur": "1204"
+  },
+  {
+    "expense_id": "EXP-000998",
+    "trip_id": "TRP-00200",
+    "category": "Uçak",
+    "amount_eur": "479.36"
+  },
+  {
+    "expense_id": "EXP-000999",
+    "trip_id": "TRP-00200",
+    "category": "Transfer",
+    "amount_eur": "136.4"
+  },
+  {
+    "expense_id": "EXP-001000",
+    "trip_id": "TRP-00200",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "258.29"
+  },
+  {
+    "expense_id": "EXP-001001",
+    "trip_id": "TRP-00201",
+    "category": "Tedavi",
+    "amount_eur": "4900.3"
+  },
+  {
+    "expense_id": "EXP-001002",
+    "trip_id": "TRP-00201",
+    "category": "Otel",
+    "amount_eur": "1050"
+  },
+  {
+    "expense_id": "EXP-001003",
+    "trip_id": "TRP-00201",
+    "category": "Uçak",
+    "amount_eur": "348.67"
+  },
+  {
+    "expense_id": "EXP-001004",
+    "trip_id": "TRP-00201",
+    "category": "Transfer",
+    "amount_eur": "116.72"
+  },
+  {
+    "expense_id": "EXP-001005",
+    "trip_id": "TRP-00201",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "321.65"
+  },
+  {
+    "expense_id": "EXP-001006",
+    "trip_id": "TRP-00202",
+    "category": "Tedavi",
+    "amount_eur": "1683.75"
+  },
+  {
+    "expense_id": "EXP-001007",
+    "trip_id": "TRP-00202",
+    "category": "Otel",
+    "amount_eur": "731.6"
+  },
+  {
+    "expense_id": "EXP-001008",
+    "trip_id": "TRP-00202",
+    "category": "Uçak",
+    "amount_eur": "1027.34"
+  },
+  {
+    "expense_id": "EXP-001009",
+    "trip_id": "TRP-00202",
+    "category": "Transfer",
+    "amount_eur": "169.26"
+  },
+  {
+    "expense_id": "EXP-001010",
+    "trip_id": "TRP-00202",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "398.24"
+  },
+  {
+    "expense_id": "EXP-001011",
+    "trip_id": "TRP-00203",
+    "category": "Tedavi",
+    "amount_eur": "4672.66"
+  },
+  {
+    "expense_id": "EXP-001012",
+    "trip_id": "TRP-00203",
+    "category": "Otel",
+    "amount_eur": "930"
+  },
+  {
+    "expense_id": "EXP-001013",
+    "trip_id": "TRP-00203",
+    "category": "Uçak",
+    "amount_eur": "364.43"
+  },
+  {
+    "expense_id": "EXP-001014",
+    "trip_id": "TRP-00203",
+    "category": "Transfer",
+    "amount_eur": "91.43"
+  },
+  {
+    "expense_id": "EXP-001015",
+    "trip_id": "TRP-00203",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "565.73"
+  },
+  {
+    "expense_id": "EXP-001016",
+    "trip_id": "TRP-00204",
+    "category": "Tedavi",
+    "amount_eur": "2381.31"
+  },
+  {
+    "expense_id": "EXP-001017",
+    "trip_id": "TRP-00204",
+    "category": "Otel",
+    "amount_eur": "1164.66"
+  },
+  {
+    "expense_id": "EXP-001018",
+    "trip_id": "TRP-00204",
+    "category": "Uçak",
+    "amount_eur": "970.96"
+  },
+  {
+    "expense_id": "EXP-001019",
+    "trip_id": "TRP-00204",
+    "category": "Transfer",
+    "amount_eur": "199.02"
+  },
+  {
+    "expense_id": "EXP-001020",
+    "trip_id": "TRP-00204",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "484.55"
+  },
+  {
+    "expense_id": "EXP-001021",
+    "trip_id": "TRP-00205",
+    "category": "Tedavi",
+    "amount_eur": "3742.06"
+  },
+  {
+    "expense_id": "EXP-001022",
+    "trip_id": "TRP-00205",
+    "category": "Otel",
+    "amount_eur": "1420.72"
+  },
+  {
+    "expense_id": "EXP-001023",
+    "trip_id": "TRP-00205",
+    "category": "Uçak",
+    "amount_eur": "938.51"
+  },
+  {
+    "expense_id": "EXP-001024",
+    "trip_id": "TRP-00205",
+    "category": "Transfer",
+    "amount_eur": "143.01"
+  },
+  {
+    "expense_id": "EXP-001025",
+    "trip_id": "TRP-00205",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "573.67"
+  },
+  {
+    "expense_id": "EXP-001026",
+    "trip_id": "TRP-00206",
+    "category": "Tedavi",
+    "amount_eur": "3720.79"
+  },
+  {
+    "expense_id": "EXP-001027",
+    "trip_id": "TRP-00206",
+    "category": "Otel",
+    "amount_eur": "999.46"
+  },
+  {
+    "expense_id": "EXP-001028",
+    "trip_id": "TRP-00206",
+    "category": "Uçak",
+    "amount_eur": "631.01"
+  },
+  {
+    "expense_id": "EXP-001029",
+    "trip_id": "TRP-00206",
+    "category": "Transfer",
+    "amount_eur": "135.24"
+  },
+  {
+    "expense_id": "EXP-001030",
+    "trip_id": "TRP-00206",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "638.07"
+  },
+  {
+    "expense_id": "EXP-001031",
+    "trip_id": "TRP-00207",
+    "category": "Tedavi",
+    "amount_eur": "3965.73"
+  },
+  {
+    "expense_id": "EXP-001032",
+    "trip_id": "TRP-00207",
+    "category": "Otel",
+    "amount_eur": "2378.88"
+  },
+  {
+    "expense_id": "EXP-001033",
+    "trip_id": "TRP-00207",
+    "category": "Uçak",
+    "amount_eur": "775.51"
+  },
+  {
+    "expense_id": "EXP-001034",
+    "trip_id": "TRP-00207",
+    "category": "Transfer",
+    "amount_eur": "150.42"
+  },
+  {
+    "expense_id": "EXP-001035",
+    "trip_id": "TRP-00207",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "834.1"
+  },
+  {
+    "expense_id": "EXP-001036",
+    "trip_id": "TRP-00208",
+    "category": "Tedavi",
+    "amount_eur": "3983.75"
+  },
+  {
+    "expense_id": "EXP-001037",
+    "trip_id": "TRP-00208",
+    "category": "Otel",
+    "amount_eur": "755.2"
+  },
+  {
+    "expense_id": "EXP-001038",
+    "trip_id": "TRP-00208",
+    "category": "Uçak",
+    "amount_eur": "610.34"
+  },
+  {
+    "expense_id": "EXP-001039",
+    "trip_id": "TRP-00208",
+    "category": "Transfer",
+    "amount_eur": "186.65"
+  },
+  {
+    "expense_id": "EXP-001040",
+    "trip_id": "TRP-00208",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "626.96"
+  },
+  {
+    "expense_id": "EXP-001041",
+    "trip_id": "TRP-00209",
+    "category": "Tedavi",
+    "amount_eur": "2858.01"
+  },
+  {
+    "expense_id": "EXP-001042",
+    "trip_id": "TRP-00209",
+    "category": "Otel",
+    "amount_eur": "1680"
+  },
+  {
+    "expense_id": "EXP-001043",
+    "trip_id": "TRP-00209",
+    "category": "Uçak",
+    "amount_eur": "403.32"
+  },
+  {
+    "expense_id": "EXP-001044",
+    "trip_id": "TRP-00209",
+    "category": "Transfer",
+    "amount_eur": "80.4"
+  },
+  {
+    "expense_id": "EXP-001045",
+    "trip_id": "TRP-00209",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "438.77"
+  },
+  {
+    "expense_id": "EXP-001046",
+    "trip_id": "TRP-00210",
+    "category": "Tedavi",
+    "amount_eur": "1745.72"
+  },
+  {
+    "expense_id": "EXP-001047",
+    "trip_id": "TRP-00210",
+    "category": "Otel",
+    "amount_eur": "816"
+  },
+  {
+    "expense_id": "EXP-001048",
+    "trip_id": "TRP-00210",
+    "category": "Uçak",
+    "amount_eur": "410.02"
+  },
+  {
+    "expense_id": "EXP-001049",
+    "trip_id": "TRP-00210",
+    "category": "Transfer",
+    "amount_eur": "100.54"
+  },
+  {
+    "expense_id": "EXP-001050",
+    "trip_id": "TRP-00210",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "572.24"
+  },
+  {
+    "expense_id": "EXP-001051",
+    "trip_id": "TRP-00211",
+    "category": "Tedavi",
+    "amount_eur": "4758.04"
+  },
+  {
+    "expense_id": "EXP-001052",
+    "trip_id": "TRP-00211",
+    "category": "Otel",
+    "amount_eur": "896.8"
+  },
+  {
+    "expense_id": "EXP-001053",
+    "trip_id": "TRP-00211",
+    "category": "Uçak",
+    "amount_eur": "616.17"
+  },
+  {
+    "expense_id": "EXP-001054",
+    "trip_id": "TRP-00211",
+    "category": "Transfer",
+    "amount_eur": "124.7"
+  },
+  {
+    "expense_id": "EXP-001055",
+    "trip_id": "TRP-00211",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "667.16"
+  },
+  {
+    "expense_id": "EXP-001056",
+    "trip_id": "TRP-00212",
+    "category": "Tedavi",
+    "amount_eur": "3997.83"
+  },
+  {
+    "expense_id": "EXP-001057",
+    "trip_id": "TRP-00212",
+    "category": "Otel",
+    "amount_eur": "599.44"
+  },
+  {
+    "expense_id": "EXP-001058",
+    "trip_id": "TRP-00212",
+    "category": "Uçak",
+    "amount_eur": "800.09"
+  },
+  {
+    "expense_id": "EXP-001059",
+    "trip_id": "TRP-00212",
+    "category": "Transfer",
+    "amount_eur": "177.11"
+  },
+  {
+    "expense_id": "EXP-001060",
+    "trip_id": "TRP-00212",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "378.83"
+  },
+  {
+    "expense_id": "EXP-001061",
+    "trip_id": "TRP-00213",
+    "category": "Tedavi",
+    "amount_eur": "4570.63"
+  },
+  {
+    "expense_id": "EXP-001062",
+    "trip_id": "TRP-00213",
+    "category": "Otel",
+    "amount_eur": "1198.88"
+  },
+  {
+    "expense_id": "EXP-001063",
+    "trip_id": "TRP-00213",
+    "category": "Uçak",
+    "amount_eur": "839.97"
+  },
+  {
+    "expense_id": "EXP-001064",
+    "trip_id": "TRP-00213",
+    "category": "Transfer",
+    "amount_eur": "115.12"
+  },
+  {
+    "expense_id": "EXP-001065",
+    "trip_id": "TRP-00213",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1366.87"
+  },
+  {
+    "expense_id": "EXP-001066",
+    "trip_id": "TRP-00214",
+    "category": "Tedavi",
+    "amount_eur": "2966.04"
+  },
+  {
+    "expense_id": "EXP-001067",
+    "trip_id": "TRP-00214",
+    "category": "Otel",
+    "amount_eur": "428"
+  },
+  {
+    "expense_id": "EXP-001068",
+    "trip_id": "TRP-00214",
+    "category": "Uçak",
+    "amount_eur": "342.69"
+  },
+  {
+    "expense_id": "EXP-001069",
+    "trip_id": "TRP-00214",
+    "category": "Transfer",
+    "amount_eur": "87.42"
+  },
+  {
+    "expense_id": "EXP-001070",
+    "trip_id": "TRP-00214",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "281.76"
+  },
+  {
+    "expense_id": "EXP-001071",
+    "trip_id": "TRP-00215",
+    "category": "Tedavi",
+    "amount_eur": "2502.05"
+  },
+  {
+    "expense_id": "EXP-001072",
+    "trip_id": "TRP-00215",
+    "category": "Otel",
+    "amount_eur": "1206"
+  },
+  {
+    "expense_id": "EXP-001073",
+    "trip_id": "TRP-00215",
+    "category": "Uçak",
+    "amount_eur": "384.2"
+  },
+  {
+    "expense_id": "EXP-001074",
+    "trip_id": "TRP-00215",
+    "category": "Transfer",
+    "amount_eur": "104.83"
+  },
+  {
+    "expense_id": "EXP-001075",
+    "trip_id": "TRP-00215",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "394.47"
+  },
+  {
+    "expense_id": "EXP-001076",
+    "trip_id": "TRP-00216",
+    "category": "Tedavi",
+    "amount_eur": "2692.96"
+  },
+  {
+    "expense_id": "EXP-001077",
+    "trip_id": "TRP-00216",
+    "category": "Otel",
+    "amount_eur": "1062"
+  },
+  {
+    "expense_id": "EXP-001078",
+    "trip_id": "TRP-00216",
+    "category": "Uçak",
+    "amount_eur": "516.18"
+  },
+  {
+    "expense_id": "EXP-001079",
+    "trip_id": "TRP-00216",
+    "category": "Transfer",
+    "amount_eur": "150.45"
+  },
+  {
+    "expense_id": "EXP-001080",
+    "trip_id": "TRP-00216",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "657.88"
+  },
+  {
+    "expense_id": "EXP-001081",
+    "trip_id": "TRP-00217",
+    "category": "Tedavi",
+    "amount_eur": "2524.01"
+  },
+  {
+    "expense_id": "EXP-001082",
+    "trip_id": "TRP-00217",
+    "category": "Otel",
+    "amount_eur": "2428.44"
+  },
+  {
+    "expense_id": "EXP-001083",
+    "trip_id": "TRP-00217",
+    "category": "Uçak",
+    "amount_eur": "819.89"
+  },
+  {
+    "expense_id": "EXP-001084",
+    "trip_id": "TRP-00217",
+    "category": "Transfer",
+    "amount_eur": "131.5"
+  },
+  {
+    "expense_id": "EXP-001085",
+    "trip_id": "TRP-00217",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1071.34"
+  },
+  {
+    "expense_id": "EXP-001086",
+    "trip_id": "TRP-00218",
+    "category": "Tedavi",
+    "amount_eur": "3208.72"
+  },
+  {
+    "expense_id": "EXP-001087",
+    "trip_id": "TRP-00218",
+    "category": "Otel",
+    "amount_eur": "804"
+  },
+  {
+    "expense_id": "EXP-001088",
+    "trip_id": "TRP-00218",
+    "category": "Uçak",
+    "amount_eur": "377.78"
+  },
+  {
+    "expense_id": "EXP-001089",
+    "trip_id": "TRP-00218",
+    "category": "Transfer",
+    "amount_eur": "153.91"
+  },
+  {
+    "expense_id": "EXP-001090",
+    "trip_id": "TRP-00218",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "345.92"
+  },
+  {
+    "expense_id": "EXP-001091",
+    "trip_id": "TRP-00219",
+    "category": "Tedavi",
+    "amount_eur": "6140.97"
+  },
+  {
+    "expense_id": "EXP-001092",
+    "trip_id": "TRP-00219",
+    "category": "Otel",
+    "amount_eur": "603"
+  },
+  {
+    "expense_id": "EXP-001093",
+    "trip_id": "TRP-00219",
+    "category": "Uçak",
+    "amount_eur": "402.8"
+  },
+  {
+    "expense_id": "EXP-001094",
+    "trip_id": "TRP-00219",
+    "category": "Transfer",
+    "amount_eur": "96.18"
+  },
+  {
+    "expense_id": "EXP-001095",
+    "trip_id": "TRP-00219",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "284.39"
+  },
+  {
+    "expense_id": "EXP-001096",
+    "trip_id": "TRP-00220",
+    "category": "Tedavi",
+    "amount_eur": "2390.35"
+  },
+  {
+    "expense_id": "EXP-001097",
+    "trip_id": "TRP-00220",
+    "category": "Otel",
+    "amount_eur": "306"
+  },
+  {
+    "expense_id": "EXP-001098",
+    "trip_id": "TRP-00220",
+    "category": "Uçak",
+    "amount_eur": "345.15"
+  },
+  {
+    "expense_id": "EXP-001099",
+    "trip_id": "TRP-00220",
+    "category": "Transfer",
+    "amount_eur": "120.79"
+  },
+  {
+    "expense_id": "EXP-001100",
+    "trip_id": "TRP-00220",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "199.61"
+  },
+  {
+    "expense_id": "EXP-001101",
+    "trip_id": "TRP-00221",
+    "category": "Tedavi",
+    "amount_eur": "1799.94"
+  },
+  {
+    "expense_id": "EXP-001102",
+    "trip_id": "TRP-00221",
+    "category": "Otel",
+    "amount_eur": "2026.4"
+  },
+  {
+    "expense_id": "EXP-001103",
+    "trip_id": "TRP-00221",
+    "category": "Uçak",
+    "amount_eur": "915.55"
+  },
+  {
+    "expense_id": "EXP-001104",
+    "trip_id": "TRP-00221",
+    "category": "Transfer",
+    "amount_eur": "167.62"
+  },
+  {
+    "expense_id": "EXP-001105",
+    "trip_id": "TRP-00221",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "2034.78"
+  },
+  {
+    "expense_id": "EXP-001106",
+    "trip_id": "TRP-00222",
+    "category": "Tedavi",
+    "amount_eur": "6810.3"
+  },
+  {
+    "expense_id": "EXP-001107",
+    "trip_id": "TRP-00222",
+    "category": "Otel",
+    "amount_eur": "2336.4"
+  },
+  {
+    "expense_id": "EXP-001108",
+    "trip_id": "TRP-00222",
+    "category": "Uçak",
+    "amount_eur": "730.74"
+  },
+  {
+    "expense_id": "EXP-001109",
+    "trip_id": "TRP-00222",
+    "category": "Transfer",
+    "amount_eur": "126.65"
+  },
+  {
+    "expense_id": "EXP-001110",
+    "trip_id": "TRP-00222",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1195.56"
+  },
+  {
+    "expense_id": "EXP-001111",
+    "trip_id": "TRP-00223",
+    "category": "Tedavi",
+    "amount_eur": "3225.61"
+  },
+  {
+    "expense_id": "EXP-001112",
+    "trip_id": "TRP-00223",
+    "category": "Otel",
+    "amount_eur": "1049.02"
+  },
+  {
+    "expense_id": "EXP-001113",
+    "trip_id": "TRP-00223",
+    "category": "Uçak",
+    "amount_eur": "823.86"
+  },
+  {
+    "expense_id": "EXP-001114",
+    "trip_id": "TRP-00223",
+    "category": "Transfer",
+    "amount_eur": "177.26"
+  },
+  {
+    "expense_id": "EXP-001115",
+    "trip_id": "TRP-00223",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1090.2"
+  },
+  {
+    "expense_id": "EXP-001116",
+    "trip_id": "TRP-00224",
+    "category": "Tedavi",
+    "amount_eur": "4721.16"
+  },
+  {
+    "expense_id": "EXP-001117",
+    "trip_id": "TRP-00224",
+    "category": "Otel",
+    "amount_eur": "1469.1"
+  },
+  {
+    "expense_id": "EXP-001118",
+    "trip_id": "TRP-00224",
+    "category": "Uçak",
+    "amount_eur": "827.11"
+  },
+  {
+    "expense_id": "EXP-001119",
+    "trip_id": "TRP-00224",
+    "category": "Transfer",
+    "amount_eur": "103.88"
+  },
+  {
+    "expense_id": "EXP-001120",
+    "trip_id": "TRP-00224",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "747.19"
+  },
+  {
+    "expense_id": "EXP-001121",
+    "trip_id": "TRP-00225",
+    "category": "Tedavi",
+    "amount_eur": "4734.34"
+  },
+  {
+    "expense_id": "EXP-001122",
+    "trip_id": "TRP-00225",
+    "category": "Otel",
+    "amount_eur": "631.3"
+  },
+  {
+    "expense_id": "EXP-001123",
+    "trip_id": "TRP-00225",
+    "category": "Uçak",
+    "amount_eur": "668.46"
+  },
+  {
+    "expense_id": "EXP-001124",
+    "trip_id": "TRP-00225",
+    "category": "Transfer",
+    "amount_eur": "137.32"
+  },
+  {
+    "expense_id": "EXP-001125",
+    "trip_id": "TRP-00225",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "689.65"
+  },
+  {
+    "expense_id": "EXP-001126",
+    "trip_id": "TRP-00226",
+    "category": "Tedavi",
+    "amount_eur": "2924.76"
+  },
+  {
+    "expense_id": "EXP-001127",
+    "trip_id": "TRP-00226",
+    "category": "Otel",
+    "amount_eur": "1344"
+  },
+  {
+    "expense_id": "EXP-001128",
+    "trip_id": "TRP-00226",
+    "category": "Uçak",
+    "amount_eur": "352.38"
+  },
+  {
+    "expense_id": "EXP-001129",
+    "trip_id": "TRP-00226",
+    "category": "Transfer",
+    "amount_eur": "111.32"
+  },
+  {
+    "expense_id": "EXP-001130",
+    "trip_id": "TRP-00226",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "281.78"
+  },
+  {
+    "expense_id": "EXP-001131",
+    "trip_id": "TRP-00227",
+    "category": "Tedavi",
+    "amount_eur": "2272.22"
+  },
+  {
+    "expense_id": "EXP-001132",
+    "trip_id": "TRP-00227",
+    "category": "Otel",
+    "amount_eur": "713.9"
+  },
+  {
+    "expense_id": "EXP-001133",
+    "trip_id": "TRP-00227",
+    "category": "Uçak",
+    "amount_eur": "673.86"
+  },
+  {
+    "expense_id": "EXP-001134",
+    "trip_id": "TRP-00227",
+    "category": "Transfer",
+    "amount_eur": "160.04"
+  },
+  {
+    "expense_id": "EXP-001135",
+    "trip_id": "TRP-00227",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "844.9"
+  },
+  {
+    "expense_id": "EXP-001136",
+    "trip_id": "TRP-00228",
+    "category": "Tedavi",
+    "amount_eur": "2861.86"
+  },
+  {
+    "expense_id": "EXP-001137",
+    "trip_id": "TRP-00228",
+    "category": "Otel",
+    "amount_eur": "760"
+  },
+  {
+    "expense_id": "EXP-001138",
+    "trip_id": "TRP-00228",
+    "category": "Uçak",
+    "amount_eur": "465.61"
+  },
+  {
+    "expense_id": "EXP-001139",
+    "trip_id": "TRP-00228",
+    "category": "Transfer",
+    "amount_eur": "174.08"
+  },
+  {
+    "expense_id": "EXP-001140",
+    "trip_id": "TRP-00228",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "328.87"
+  },
+  {
+    "expense_id": "EXP-001141",
+    "trip_id": "TRP-00229",
+    "category": "Tedavi",
+    "amount_eur": "6450.49"
+  },
+  {
+    "expense_id": "EXP-001142",
+    "trip_id": "TRP-00229",
+    "category": "Otel",
+    "amount_eur": "1775.9"
+  },
+  {
+    "expense_id": "EXP-001143",
+    "trip_id": "TRP-00229",
+    "category": "Uçak",
+    "amount_eur": "690.69"
+  },
+  {
+    "expense_id": "EXP-001144",
+    "trip_id": "TRP-00229",
+    "category": "Transfer",
+    "amount_eur": "160.3"
+  },
+  {
+    "expense_id": "EXP-001145",
+    "trip_id": "TRP-00229",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "738.27"
+  },
+  {
+    "expense_id": "EXP-001146",
+    "trip_id": "TRP-00230",
+    "category": "Tedavi",
+    "amount_eur": "3081.9"
+  },
+  {
+    "expense_id": "EXP-001147",
+    "trip_id": "TRP-00230",
+    "category": "Otel",
+    "amount_eur": "1622.5"
+  },
+  {
+    "expense_id": "EXP-001148",
+    "trip_id": "TRP-00230",
+    "category": "Uçak",
+    "amount_eur": "555.85"
+  },
+  {
+    "expense_id": "EXP-001149",
+    "trip_id": "TRP-00230",
+    "category": "Transfer",
+    "amount_eur": "185.17"
+  },
+  {
+    "expense_id": "EXP-001150",
+    "trip_id": "TRP-00230",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "858.52"
+  },
+  {
+    "expense_id": "EXP-001151",
+    "trip_id": "TRP-00231",
+    "category": "Tedavi",
+    "amount_eur": "3538.84"
+  },
+  {
+    "expense_id": "EXP-001152",
+    "trip_id": "TRP-00231",
+    "category": "Otel",
+    "amount_eur": "658.24"
+  },
+  {
+    "expense_id": "EXP-001153",
+    "trip_id": "TRP-00231",
+    "category": "Uçak",
+    "amount_eur": "1710.85"
+  },
+  {
+    "expense_id": "EXP-001154",
+    "trip_id": "TRP-00231",
+    "category": "Transfer",
+    "amount_eur": "162.2"
+  },
+  {
+    "expense_id": "EXP-001155",
+    "trip_id": "TRP-00231",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "527.41"
+  },
+  {
+    "expense_id": "EXP-001156",
+    "trip_id": "TRP-00232",
+    "category": "Tedavi",
+    "amount_eur": "4092.33"
+  },
+  {
+    "expense_id": "EXP-001157",
+    "trip_id": "TRP-00232",
+    "category": "Otel",
+    "amount_eur": "877.92"
+  },
+  {
+    "expense_id": "EXP-001158",
+    "trip_id": "TRP-00232",
+    "category": "Uçak",
+    "amount_eur": "736.15"
+  },
+  {
+    "expense_id": "EXP-001159",
+    "trip_id": "TRP-00232",
+    "category": "Transfer",
+    "amount_eur": "129.3"
+  },
+  {
+    "expense_id": "EXP-001160",
+    "trip_id": "TRP-00232",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "842.54"
+  },
+  {
+    "expense_id": "EXP-001161",
+    "trip_id": "TRP-00233",
+    "category": "Tedavi",
+    "amount_eur": "3561.15"
+  },
+  {
+    "expense_id": "EXP-001162",
+    "trip_id": "TRP-00233",
+    "category": "Otel",
+    "amount_eur": "1298"
+  },
+  {
+    "expense_id": "EXP-001163",
+    "trip_id": "TRP-00233",
+    "category": "Uçak",
+    "amount_eur": "765.58"
+  },
+  {
+    "expense_id": "EXP-001164",
+    "trip_id": "TRP-00233",
+    "category": "Transfer",
+    "amount_eur": "193.81"
+  },
+  {
+    "expense_id": "EXP-001165",
+    "trip_id": "TRP-00233",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "503.92"
+  },
+  {
+    "expense_id": "EXP-001166",
+    "trip_id": "TRP-00234",
+    "category": "Tedavi",
+    "amount_eur": "2199.92"
+  },
+  {
+    "expense_id": "EXP-001167",
+    "trip_id": "TRP-00234",
+    "category": "Otel",
+    "amount_eur": "1199.52"
+  },
+  {
+    "expense_id": "EXP-001168",
+    "trip_id": "TRP-00234",
+    "category": "Uçak",
+    "amount_eur": "1274.16"
+  },
+  {
+    "expense_id": "EXP-001169",
+    "trip_id": "TRP-00234",
+    "category": "Transfer",
+    "amount_eur": "190.69"
+  },
+  {
+    "expense_id": "EXP-001170",
+    "trip_id": "TRP-00234",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "489.24"
+  },
+  {
+    "expense_id": "EXP-001171",
+    "trip_id": "TRP-00235",
+    "category": "Tedavi",
+    "amount_eur": "4006.42"
+  },
+  {
+    "expense_id": "EXP-001172",
+    "trip_id": "TRP-00235",
+    "category": "Otel",
+    "amount_eur": "1176"
+  },
+  {
+    "expense_id": "EXP-001173",
+    "trip_id": "TRP-00235",
+    "category": "Uçak",
+    "amount_eur": "345.37"
+  },
+  {
+    "expense_id": "EXP-001174",
+    "trip_id": "TRP-00235",
+    "category": "Transfer",
+    "amount_eur": "82.92"
+  },
+  {
+    "expense_id": "EXP-001175",
+    "trip_id": "TRP-00235",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "391"
+  },
+  {
+    "expense_id": "EXP-001176",
+    "trip_id": "TRP-00236",
+    "category": "Tedavi",
+    "amount_eur": "3088.78"
+  },
+  {
+    "expense_id": "EXP-001177",
+    "trip_id": "TRP-00236",
+    "category": "Otel",
+    "amount_eur": "548.7"
+  },
+  {
+    "expense_id": "EXP-001178",
+    "trip_id": "TRP-00236",
+    "category": "Uçak",
+    "amount_eur": "922.01"
+  },
+  {
+    "expense_id": "EXP-001179",
+    "trip_id": "TRP-00236",
+    "category": "Transfer",
+    "amount_eur": "112.65"
+  },
+  {
+    "expense_id": "EXP-001180",
+    "trip_id": "TRP-00236",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "414.38"
+  },
+  {
+    "expense_id": "EXP-001181",
+    "trip_id": "TRP-00237",
+    "category": "Tedavi",
+    "amount_eur": "4720.94"
+  },
+  {
+    "expense_id": "EXP-001182",
+    "trip_id": "TRP-00237",
+    "category": "Otel",
+    "amount_eur": "1043"
+  },
+  {
+    "expense_id": "EXP-001183",
+    "trip_id": "TRP-00237",
+    "category": "Uçak",
+    "amount_eur": "453.22"
+  },
+  {
+    "expense_id": "EXP-001184",
+    "trip_id": "TRP-00237",
+    "category": "Transfer",
+    "amount_eur": "97.95"
+  },
+  {
+    "expense_id": "EXP-001185",
+    "trip_id": "TRP-00237",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "712.76"
+  },
+  {
+    "expense_id": "EXP-001186",
+    "trip_id": "TRP-00238",
+    "category": "Tedavi",
+    "amount_eur": "4362.94"
+  },
+  {
+    "expense_id": "EXP-001187",
+    "trip_id": "TRP-00238",
+    "category": "Otel",
+    "amount_eur": "832.32"
+  },
+  {
+    "expense_id": "EXP-001188",
+    "trip_id": "TRP-00238",
+    "category": "Uçak",
+    "amount_eur": "1443.84"
+  },
+  {
+    "expense_id": "EXP-001189",
+    "trip_id": "TRP-00238",
+    "category": "Transfer",
+    "amount_eur": "162.26"
+  },
+  {
+    "expense_id": "EXP-001190",
+    "trip_id": "TRP-00238",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "743.28"
+  },
+  {
+    "expense_id": "EXP-001191",
+    "trip_id": "TRP-00239",
+    "category": "Tedavi",
+    "amount_eur": "3320.26"
+  },
+  {
+    "expense_id": "EXP-001192",
+    "trip_id": "TRP-00239",
+    "category": "Otel",
+    "amount_eur": "484"
+  },
+  {
+    "expense_id": "EXP-001193",
+    "trip_id": "TRP-00239",
+    "category": "Uçak",
+    "amount_eur": "585.8"
+  },
+  {
+    "expense_id": "EXP-001194",
+    "trip_id": "TRP-00239",
+    "category": "Transfer",
+    "amount_eur": "87.54"
+  },
+  {
+    "expense_id": "EXP-001195",
+    "trip_id": "TRP-00239",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "341.93"
+  },
+  {
+    "expense_id": "EXP-001196",
+    "trip_id": "TRP-00240",
+    "category": "Tedavi",
+    "amount_eur": "2350.43"
+  },
+  {
+    "expense_id": "EXP-001197",
+    "trip_id": "TRP-00240",
+    "category": "Otel",
+    "amount_eur": "1203.6"
+  },
+  {
+    "expense_id": "EXP-001198",
+    "trip_id": "TRP-00240",
+    "category": "Uçak",
+    "amount_eur": "1159.63"
+  },
+  {
+    "expense_id": "EXP-001199",
+    "trip_id": "TRP-00240",
+    "category": "Transfer",
+    "amount_eur": "176.87"
+  },
+  {
+    "expense_id": "EXP-001200",
+    "trip_id": "TRP-00240",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1271.2"
+  },
+  {
+    "expense_id": "EXP-001201",
+    "trip_id": "TRP-00241",
+    "category": "Tedavi",
+    "amount_eur": "6017.98"
+  },
+  {
+    "expense_id": "EXP-001202",
+    "trip_id": "TRP-00241",
+    "category": "Otel",
+    "amount_eur": "3906.98"
+  },
+  {
+    "expense_id": "EXP-001203",
+    "trip_id": "TRP-00241",
+    "category": "Uçak",
+    "amount_eur": "861.19"
+  },
+  {
+    "expense_id": "EXP-001204",
+    "trip_id": "TRP-00241",
+    "category": "Transfer",
+    "amount_eur": "114.49"
+  },
+  {
+    "expense_id": "EXP-001205",
+    "trip_id": "TRP-00241",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1799.15"
+  },
+  {
+    "expense_id": "EXP-001206",
+    "trip_id": "TRP-00242",
+    "category": "Tedavi",
+    "amount_eur": "4108.41"
+  },
+  {
+    "expense_id": "EXP-001207",
+    "trip_id": "TRP-00242",
+    "category": "Otel",
+    "amount_eur": "1582.38"
+  },
+  {
+    "expense_id": "EXP-001208",
+    "trip_id": "TRP-00242",
+    "category": "Uçak",
+    "amount_eur": "899.91"
+  },
+  {
+    "expense_id": "EXP-001209",
+    "trip_id": "TRP-00242",
+    "category": "Transfer",
+    "amount_eur": "192.04"
+  },
+  {
+    "expense_id": "EXP-001210",
+    "trip_id": "TRP-00242",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1243.55"
+  },
+  {
+    "expense_id": "EXP-001211",
+    "trip_id": "TRP-00243",
+    "category": "Tedavi",
+    "amount_eur": "1219.61"
+  },
+  {
+    "expense_id": "EXP-001212",
+    "trip_id": "TRP-00243",
+    "category": "Otel",
+    "amount_eur": "1164.66"
+  },
+  {
+    "expense_id": "EXP-001213",
+    "trip_id": "TRP-00243",
+    "category": "Uçak",
+    "amount_eur": "827.09"
+  },
+  {
+    "expense_id": "EXP-001214",
+    "trip_id": "TRP-00243",
+    "category": "Transfer",
+    "amount_eur": "193.96"
+  },
+  {
+    "expense_id": "EXP-001215",
+    "trip_id": "TRP-00243",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "359.09"
+  },
+  {
+    "expense_id": "EXP-001216",
+    "trip_id": "TRP-00244",
+    "category": "Tedavi",
+    "amount_eur": "2257.71"
+  },
+  {
+    "expense_id": "EXP-001217",
+    "trip_id": "TRP-00244",
+    "category": "Otel",
+    "amount_eur": "727.6"
+  },
+  {
+    "expense_id": "EXP-001218",
+    "trip_id": "TRP-00244",
+    "category": "Uçak",
+    "amount_eur": "993.11"
+  },
+  {
+    "expense_id": "EXP-001219",
+    "trip_id": "TRP-00244",
+    "category": "Transfer",
+    "amount_eur": "234.07"
+  },
+  {
+    "expense_id": "EXP-001220",
+    "trip_id": "TRP-00244",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "720.17"
+  },
+  {
+    "expense_id": "EXP-001221",
+    "trip_id": "TRP-00245",
+    "category": "Tedavi",
+    "amount_eur": "6504.73"
+  },
+  {
+    "expense_id": "EXP-001222",
+    "trip_id": "TRP-00245",
+    "category": "Otel",
+    "amount_eur": "2846.16"
+  },
+  {
+    "expense_id": "EXP-001223",
+    "trip_id": "TRP-00245",
+    "category": "Uçak",
+    "amount_eur": "827.57"
+  },
+  {
+    "expense_id": "EXP-001224",
+    "trip_id": "TRP-00245",
+    "category": "Transfer",
+    "amount_eur": "150.83"
+  },
+  {
+    "expense_id": "EXP-001225",
+    "trip_id": "TRP-00245",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1715.17"
+  },
+  {
+    "expense_id": "EXP-001226",
+    "trip_id": "TRP-00246",
+    "category": "Tedavi",
+    "amount_eur": "2801.47"
+  },
+  {
+    "expense_id": "EXP-001227",
+    "trip_id": "TRP-00246",
+    "category": "Otel",
+    "amount_eur": "605.34"
+  },
+  {
+    "expense_id": "EXP-001228",
+    "trip_id": "TRP-00246",
+    "category": "Uçak",
+    "amount_eur": "591.14"
+  },
+  {
+    "expense_id": "EXP-001229",
+    "trip_id": "TRP-00246",
+    "category": "Transfer",
+    "amount_eur": "107.52"
+  },
+  {
+    "expense_id": "EXP-001230",
+    "trip_id": "TRP-00246",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "427.6"
+  },
+  {
+    "expense_id": "EXP-001231",
+    "trip_id": "TRP-00247",
+    "category": "Tedavi",
+    "amount_eur": "1668.63"
+  },
+  {
+    "expense_id": "EXP-001232",
+    "trip_id": "TRP-00247",
+    "category": "Otel",
+    "amount_eur": "564.4"
+  },
+  {
+    "expense_id": "EXP-001233",
+    "trip_id": "TRP-00247",
+    "category": "Uçak",
+    "amount_eur": "1242.79"
+  },
+  {
+    "expense_id": "EXP-001234",
+    "trip_id": "TRP-00247",
+    "category": "Transfer",
+    "amount_eur": "170.07"
+  },
+  {
+    "expense_id": "EXP-001235",
+    "trip_id": "TRP-00247",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "723.42"
+  },
+  {
+    "expense_id": "EXP-001236",
+    "trip_id": "TRP-00248",
+    "category": "Tedavi",
+    "amount_eur": "3751.25"
+  },
+  {
+    "expense_id": "EXP-001237",
+    "trip_id": "TRP-00248",
+    "category": "Otel",
+    "amount_eur": "2717.54"
+  },
+  {
+    "expense_id": "EXP-001238",
+    "trip_id": "TRP-00248",
+    "category": "Uçak",
+    "amount_eur": "751.06"
+  },
+  {
+    "expense_id": "EXP-001239",
+    "trip_id": "TRP-00248",
+    "category": "Transfer",
+    "amount_eur": "117.51"
+  },
+  {
+    "expense_id": "EXP-001240",
+    "trip_id": "TRP-00248",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "830.68"
+  },
+  {
+    "expense_id": "EXP-001241",
+    "trip_id": "TRP-00249",
+    "category": "Tedavi",
+    "amount_eur": "4385.59"
+  },
+  {
+    "expense_id": "EXP-001242",
+    "trip_id": "TRP-00249",
+    "category": "Otel",
+    "amount_eur": "1982.4"
+  },
+  {
+    "expense_id": "EXP-001243",
+    "trip_id": "TRP-00249",
+    "category": "Uçak",
+    "amount_eur": "714.03"
+  },
+  {
+    "expense_id": "EXP-001244",
+    "trip_id": "TRP-00249",
+    "category": "Transfer",
+    "amount_eur": "120.1"
+  },
+  {
+    "expense_id": "EXP-001245",
+    "trip_id": "TRP-00249",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "493.23"
+  },
+  {
+    "expense_id": "EXP-001246",
+    "trip_id": "TRP-00250",
+    "category": "Tedavi",
+    "amount_eur": "3069.42"
+  },
+  {
+    "expense_id": "EXP-001247",
+    "trip_id": "TRP-00250",
+    "category": "Otel",
+    "amount_eur": "531"
+  },
+  {
+    "expense_id": "EXP-001248",
+    "trip_id": "TRP-00250",
+    "category": "Uçak",
+    "amount_eur": "384.21"
+  },
+  {
+    "expense_id": "EXP-001249",
+    "trip_id": "TRP-00250",
+    "category": "Transfer",
+    "amount_eur": "128.91"
+  },
+  {
+    "expense_id": "EXP-001250",
+    "trip_id": "TRP-00250",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "326.82"
+  },
+  {
+    "expense_id": "EXP-001251",
+    "trip_id": "TRP-00251",
+    "category": "Tedavi",
+    "amount_eur": "4960.6"
+  },
+  {
+    "expense_id": "EXP-001252",
+    "trip_id": "TRP-00251",
+    "category": "Otel",
+    "amount_eur": "465"
+  },
+  {
+    "expense_id": "EXP-001253",
+    "trip_id": "TRP-00251",
+    "category": "Uçak",
+    "amount_eur": "429"
+  },
+  {
+    "expense_id": "EXP-001254",
+    "trip_id": "TRP-00251",
+    "category": "Transfer",
+    "amount_eur": "88.37"
+  },
+  {
+    "expense_id": "EXP-001255",
+    "trip_id": "TRP-00251",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "550.97"
+  },
+  {
+    "expense_id": "EXP-001256",
+    "trip_id": "TRP-00252",
+    "category": "Tedavi",
+    "amount_eur": "4416.93"
+  },
+  {
+    "expense_id": "EXP-001257",
+    "trip_id": "TRP-00252",
+    "category": "Otel",
+    "amount_eur": "581"
+  },
+  {
+    "expense_id": "EXP-001258",
+    "trip_id": "TRP-00252",
+    "category": "Uçak",
+    "amount_eur": "346.54"
+  },
+  {
+    "expense_id": "EXP-001259",
+    "trip_id": "TRP-00252",
+    "category": "Transfer",
+    "amount_eur": "82.29"
+  },
+  {
+    "expense_id": "EXP-001260",
+    "trip_id": "TRP-00252",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "434.05"
+  },
+  {
+    "expense_id": "EXP-001261",
+    "trip_id": "TRP-00253",
+    "category": "Tedavi",
+    "amount_eur": "3627.08"
+  },
+  {
+    "expense_id": "EXP-001262",
+    "trip_id": "TRP-00253",
+    "category": "Otel",
+    "amount_eur": "1775.9"
+  },
+  {
+    "expense_id": "EXP-001263",
+    "trip_id": "TRP-00253",
+    "category": "Uçak",
+    "amount_eur": "858.46"
+  },
+  {
+    "expense_id": "EXP-001264",
+    "trip_id": "TRP-00253",
+    "category": "Transfer",
+    "amount_eur": "128.35"
+  },
+  {
+    "expense_id": "EXP-001265",
+    "trip_id": "TRP-00253",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "711.19"
+  },
+  {
+    "expense_id": "EXP-001266",
+    "trip_id": "TRP-00254",
+    "category": "Tedavi",
+    "amount_eur": "5752.35"
+  },
+  {
+    "expense_id": "EXP-001267",
+    "trip_id": "TRP-00254",
+    "category": "Otel",
+    "amount_eur": "3612"
+  },
+  {
+    "expense_id": "EXP-001268",
+    "trip_id": "TRP-00254",
+    "category": "Uçak",
+    "amount_eur": "482.56"
+  },
+  {
+    "expense_id": "EXP-001269",
+    "trip_id": "TRP-00254",
+    "category": "Transfer",
+    "amount_eur": "179.95"
+  },
+  {
+    "expense_id": "EXP-001270",
+    "trip_id": "TRP-00254",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "920.76"
+  },
+  {
+    "expense_id": "EXP-001271",
+    "trip_id": "TRP-00255",
+    "category": "Tedavi",
+    "amount_eur": "2350.98"
+  },
+  {
+    "expense_id": "EXP-001272",
+    "trip_id": "TRP-00255",
+    "category": "Otel",
+    "amount_eur": "1304"
+  },
+  {
+    "expense_id": "EXP-001273",
+    "trip_id": "TRP-00255",
+    "category": "Uçak",
+    "amount_eur": "377.86"
+  },
+  {
+    "expense_id": "EXP-001274",
+    "trip_id": "TRP-00255",
+    "category": "Transfer",
+    "amount_eur": "120.09"
+  },
+  {
+    "expense_id": "EXP-001275",
+    "trip_id": "TRP-00255",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "490.99"
+  },
+  {
+    "expense_id": "EXP-001276",
+    "trip_id": "TRP-00256",
+    "category": "Tedavi",
+    "amount_eur": "2293.34"
+  },
+  {
+    "expense_id": "EXP-001277",
+    "trip_id": "TRP-00256",
+    "category": "Otel",
+    "amount_eur": "745"
+  },
+  {
+    "expense_id": "EXP-001278",
+    "trip_id": "TRP-00256",
+    "category": "Uçak",
+    "amount_eur": "310.5"
+  },
+  {
+    "expense_id": "EXP-001279",
+    "trip_id": "TRP-00256",
+    "category": "Transfer",
+    "amount_eur": "109.36"
+  },
+  {
+    "expense_id": "EXP-001280",
+    "trip_id": "TRP-00256",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "335.29"
+  },
+  {
+    "expense_id": "EXP-001281",
+    "trip_id": "TRP-00257",
+    "category": "Tedavi",
+    "amount_eur": "5553.03"
+  },
+  {
+    "expense_id": "EXP-001282",
+    "trip_id": "TRP-00257",
+    "category": "Otel",
+    "amount_eur": "2940"
+  },
+  {
+    "expense_id": "EXP-001283",
+    "trip_id": "TRP-00257",
+    "category": "Uçak",
+    "amount_eur": "441.76"
+  },
+  {
+    "expense_id": "EXP-001284",
+    "trip_id": "TRP-00257",
+    "category": "Transfer",
+    "amount_eur": "134.79"
+  },
+  {
+    "expense_id": "EXP-001285",
+    "trip_id": "TRP-00257",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1071.05"
+  },
+  {
+    "expense_id": "EXP-001286",
+    "trip_id": "TRP-00258",
+    "category": "Tedavi",
+    "amount_eur": "3959.59"
+  },
+  {
+    "expense_id": "EXP-001287",
+    "trip_id": "TRP-00258",
+    "category": "Otel",
+    "amount_eur": "1947"
+  },
+  {
+    "expense_id": "EXP-001288",
+    "trip_id": "TRP-00258",
+    "category": "Uçak",
+    "amount_eur": "718.09"
+  },
+  {
+    "expense_id": "EXP-001289",
+    "trip_id": "TRP-00258",
+    "category": "Transfer",
+    "amount_eur": "141.99"
+  },
+  {
+    "expense_id": "EXP-001290",
+    "trip_id": "TRP-00258",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "983.64"
+  },
+  {
+    "expense_id": "EXP-001291",
+    "trip_id": "TRP-00259",
+    "category": "Tedavi",
+    "amount_eur": "4099.98"
+  },
+  {
+    "expense_id": "EXP-001292",
+    "trip_id": "TRP-00259",
+    "category": "Otel",
+    "amount_eur": "1806"
+  },
+  {
+    "expense_id": "EXP-001293",
+    "trip_id": "TRP-00259",
+    "category": "Uçak",
+    "amount_eur": "334.25"
+  },
+  {
+    "expense_id": "EXP-001294",
+    "trip_id": "TRP-00259",
+    "category": "Transfer",
+    "amount_eur": "85.3"
+  },
+  {
+    "expense_id": "EXP-001295",
+    "trip_id": "TRP-00259",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "425.99"
+  },
+  {
+    "expense_id": "EXP-001296",
+    "trip_id": "TRP-00260",
+    "category": "Tedavi",
+    "amount_eur": "1274.83"
+  },
+  {
+    "expense_id": "EXP-001297",
+    "trip_id": "TRP-00260",
+    "category": "Otel",
+    "amount_eur": "710.36"
+  },
+  {
+    "expense_id": "EXP-001298",
+    "trip_id": "TRP-00260",
+    "category": "Uçak",
+    "amount_eur": "674.08"
+  },
+  {
+    "expense_id": "EXP-001299",
+    "trip_id": "TRP-00260",
+    "category": "Transfer",
+    "amount_eur": "179.1"
+  },
+  {
+    "expense_id": "EXP-001300",
+    "trip_id": "TRP-00260",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "306.9"
+  },
+  {
+    "expense_id": "EXP-001301",
+    "trip_id": "TRP-00261",
+    "category": "Tedavi",
+    "amount_eur": "3291.21"
+  },
+  {
+    "expense_id": "EXP-001302",
+    "trip_id": "TRP-00261",
+    "category": "Otel",
+    "amount_eur": "881.46"
+  },
+  {
+    "expense_id": "EXP-001303",
+    "trip_id": "TRP-00261",
+    "category": "Uçak",
+    "amount_eur": "1059.05"
+  },
+  {
+    "expense_id": "EXP-001304",
+    "trip_id": "TRP-00261",
+    "category": "Transfer",
+    "amount_eur": "109.67"
+  },
+  {
+    "expense_id": "EXP-001305",
+    "trip_id": "TRP-00261",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "425.19"
+  },
+  {
+    "expense_id": "EXP-001306",
+    "trip_id": "TRP-00262",
+    "category": "Tedavi",
+    "amount_eur": "1228.57"
+  },
+  {
+    "expense_id": "EXP-001307",
+    "trip_id": "TRP-00262",
+    "category": "Otel",
+    "amount_eur": "900"
+  },
+  {
+    "expense_id": "EXP-001308",
+    "trip_id": "TRP-00262",
+    "category": "Uçak",
+    "amount_eur": "489.42"
+  },
+  {
+    "expense_id": "EXP-001309",
+    "trip_id": "TRP-00262",
+    "category": "Transfer",
+    "amount_eur": "169.33"
+  },
+  {
+    "expense_id": "EXP-001310",
+    "trip_id": "TRP-00262",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "355.41"
+  },
+  {
+    "expense_id": "EXP-001311",
+    "trip_id": "TRP-00263",
+    "category": "Tedavi",
+    "amount_eur": "1148.45"
+  },
+  {
+    "expense_id": "EXP-001312",
+    "trip_id": "TRP-00263",
+    "category": "Otel",
+    "amount_eur": "1204"
+  },
+  {
+    "expense_id": "EXP-001313",
+    "trip_id": "TRP-00263",
+    "category": "Uçak",
+    "amount_eur": "470.5"
+  },
+  {
+    "expense_id": "EXP-001314",
+    "trip_id": "TRP-00263",
+    "category": "Transfer",
+    "amount_eur": "155.12"
+  },
+  {
+    "expense_id": "EXP-001315",
+    "trip_id": "TRP-00263",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "318.36"
+  },
+  {
+    "expense_id": "EXP-001316",
+    "trip_id": "TRP-00264",
+    "category": "Tedavi",
+    "amount_eur": "6321.07"
+  },
+  {
+    "expense_id": "EXP-001317",
+    "trip_id": "TRP-00264",
+    "category": "Otel",
+    "amount_eur": "1142.24"
+  },
+  {
+    "expense_id": "EXP-001318",
+    "trip_id": "TRP-00264",
+    "category": "Uçak",
+    "amount_eur": "850.32"
+  },
+  {
+    "expense_id": "EXP-001319",
+    "trip_id": "TRP-00264",
+    "category": "Transfer",
+    "amount_eur": "158.23"
+  },
+  {
+    "expense_id": "EXP-001320",
+    "trip_id": "TRP-00264",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1146.14"
+  },
+  {
+    "expense_id": "EXP-001321",
+    "trip_id": "TRP-00265",
+    "category": "Tedavi",
+    "amount_eur": "9349"
+  },
+  {
+    "expense_id": "EXP-001322",
+    "trip_id": "TRP-00265",
+    "category": "Otel",
+    "amount_eur": "321"
+  },
+  {
+    "expense_id": "EXP-001323",
+    "trip_id": "TRP-00265",
+    "category": "Uçak",
+    "amount_eur": "329.05"
+  },
+  {
+    "expense_id": "EXP-001324",
+    "trip_id": "TRP-00265",
+    "category": "Transfer",
+    "amount_eur": "100.07"
+  },
+  {
+    "expense_id": "EXP-001325",
+    "trip_id": "TRP-00265",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "264.6"
+  },
+  {
+    "expense_id": "EXP-001326",
+    "trip_id": "TRP-00266",
+    "category": "Tedavi",
+    "amount_eur": "2023.67"
+  },
+  {
+    "expense_id": "EXP-001327",
+    "trip_id": "TRP-00266",
+    "category": "Otel",
+    "amount_eur": "415"
+  },
+  {
+    "expense_id": "EXP-001328",
+    "trip_id": "TRP-00266",
+    "category": "Uçak",
+    "amount_eur": "390.99"
+  },
+  {
+    "expense_id": "EXP-001329",
+    "trip_id": "TRP-00266",
+    "category": "Transfer",
+    "amount_eur": "85.5"
+  },
+  {
+    "expense_id": "EXP-001330",
+    "trip_id": "TRP-00266",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "335.42"
+  },
+  {
+    "expense_id": "EXP-001331",
+    "trip_id": "TRP-00267",
+    "category": "Tedavi",
+    "amount_eur": "2341.51"
+  },
+  {
+    "expense_id": "EXP-001332",
+    "trip_id": "TRP-00267",
+    "category": "Otel",
+    "amount_eur": "854.32"
+  },
+  {
+    "expense_id": "EXP-001333",
+    "trip_id": "TRP-00267",
+    "category": "Uçak",
+    "amount_eur": "720.71"
+  },
+  {
+    "expense_id": "EXP-001334",
+    "trip_id": "TRP-00267",
+    "category": "Transfer",
+    "amount_eur": "101.64"
+  },
+  {
+    "expense_id": "EXP-001335",
+    "trip_id": "TRP-00267",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "393.88"
+  },
+  {
+    "expense_id": "EXP-001336",
+    "trip_id": "TRP-00268",
+    "category": "Tedavi",
+    "amount_eur": "1266.7"
+  },
+  {
+    "expense_id": "EXP-001337",
+    "trip_id": "TRP-00268",
+    "category": "Otel",
+    "amount_eur": "484"
+  },
+  {
+    "expense_id": "EXP-001338",
+    "trip_id": "TRP-00268",
+    "category": "Uçak",
+    "amount_eur": "425.14"
+  },
+  {
+    "expense_id": "EXP-001339",
+    "trip_id": "TRP-00268",
+    "category": "Transfer",
+    "amount_eur": "118.38"
+  },
+  {
+    "expense_id": "EXP-001340",
+    "trip_id": "TRP-00268",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "298.73"
+  },
+  {
+    "expense_id": "EXP-001341",
+    "trip_id": "TRP-00269",
+    "category": "Tedavi",
+    "amount_eur": "1815.4"
+  },
+  {
+    "expense_id": "EXP-001342",
+    "trip_id": "TRP-00269",
+    "category": "Otel",
+    "amount_eur": "1614.24"
+  },
+  {
+    "expense_id": "EXP-001343",
+    "trip_id": "TRP-00269",
+    "category": "Uçak",
+    "amount_eur": "1283.29"
+  },
+  {
+    "expense_id": "EXP-001344",
+    "trip_id": "TRP-00269",
+    "category": "Transfer",
+    "amount_eur": "123.52"
+  },
+  {
+    "expense_id": "EXP-001345",
+    "trip_id": "TRP-00269",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "774.99"
+  },
+  {
+    "expense_id": "EXP-001346",
+    "trip_id": "TRP-00270",
+    "category": "Tedavi",
+    "amount_eur": "6276.16"
+  },
+  {
+    "expense_id": "EXP-001347",
+    "trip_id": "TRP-00270",
+    "category": "Otel",
+    "amount_eur": "605"
+  },
+  {
+    "expense_id": "EXP-001348",
+    "trip_id": "TRP-00270",
+    "category": "Uçak",
+    "amount_eur": "458.27"
+  },
+  {
+    "expense_id": "EXP-001349",
+    "trip_id": "TRP-00270",
+    "category": "Transfer",
+    "amount_eur": "97.47"
+  },
+  {
+    "expense_id": "EXP-001350",
+    "trip_id": "TRP-00270",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "318.23"
+  },
+  {
+    "expense_id": "EXP-001351",
+    "trip_id": "TRP-00271",
+    "category": "Tedavi",
+    "amount_eur": "6605.33"
+  },
+  {
+    "expense_id": "EXP-001352",
+    "trip_id": "TRP-00271",
+    "category": "Otel",
+    "amount_eur": "1608"
+  },
+  {
+    "expense_id": "EXP-001353",
+    "trip_id": "TRP-00271",
+    "category": "Uçak",
+    "amount_eur": "350.85"
+  },
+  {
+    "expense_id": "EXP-001354",
+    "trip_id": "TRP-00271",
+    "category": "Transfer",
+    "amount_eur": "90.75"
+  },
+  {
+    "expense_id": "EXP-001355",
+    "trip_id": "TRP-00271",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "470.94"
+  },
+  {
+    "expense_id": "EXP-001356",
+    "trip_id": "TRP-00272",
+    "category": "Tedavi",
+    "amount_eur": "2935.49"
+  },
+  {
+    "expense_id": "EXP-001357",
+    "trip_id": "TRP-00272",
+    "category": "Otel",
+    "amount_eur": "558"
+  },
+  {
+    "expense_id": "EXP-001358",
+    "trip_id": "TRP-00272",
+    "category": "Uçak",
+    "amount_eur": "456.22"
+  },
+  {
+    "expense_id": "EXP-001359",
+    "trip_id": "TRP-00272",
+    "category": "Transfer",
+    "amount_eur": "87.02"
+  },
+  {
+    "expense_id": "EXP-001360",
+    "trip_id": "TRP-00272",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "185.16"
+  },
+  {
+    "expense_id": "EXP-001361",
+    "trip_id": "TRP-00273",
+    "category": "Tedavi",
+    "amount_eur": "2308.76"
+  },
+  {
+    "expense_id": "EXP-001362",
+    "trip_id": "TRP-00273",
+    "category": "Otel",
+    "amount_eur": "882"
+  },
+  {
+    "expense_id": "EXP-001363",
+    "trip_id": "TRP-00273",
+    "category": "Uçak",
+    "amount_eur": "484.1"
+  },
+  {
+    "expense_id": "EXP-001364",
+    "trip_id": "TRP-00273",
+    "category": "Transfer",
+    "amount_eur": "136.7"
+  },
+  {
+    "expense_id": "EXP-001365",
+    "trip_id": "TRP-00273",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "319.57"
+  },
+  {
+    "expense_id": "EXP-001366",
+    "trip_id": "TRP-00274",
+    "category": "Tedavi",
+    "amount_eur": "2357.18"
+  },
+  {
+    "expense_id": "EXP-001367",
+    "trip_id": "TRP-00274",
+    "category": "Otel",
+    "amount_eur": "1128.8"
+  },
+  {
+    "expense_id": "EXP-001368",
+    "trip_id": "TRP-00274",
+    "category": "Uçak",
+    "amount_eur": "1348.92"
+  },
+  {
+    "expense_id": "EXP-001369",
+    "trip_id": "TRP-00274",
+    "category": "Transfer",
+    "amount_eur": "174.13"
+  },
+  {
+    "expense_id": "EXP-001370",
+    "trip_id": "TRP-00274",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "2083.67"
+  },
+  {
+    "expense_id": "EXP-001371",
+    "trip_id": "TRP-00275",
+    "category": "Tedavi",
+    "amount_eur": "3354.8"
+  },
+  {
+    "expense_id": "EXP-001372",
+    "trip_id": "TRP-00275",
+    "category": "Otel",
+    "amount_eur": "930"
+  },
+  {
+    "expense_id": "EXP-001373",
+    "trip_id": "TRP-00275",
+    "category": "Uçak",
+    "amount_eur": "498.49"
+  },
+  {
+    "expense_id": "EXP-001374",
+    "trip_id": "TRP-00275",
+    "category": "Transfer",
+    "amount_eur": "84.56"
+  },
+  {
+    "expense_id": "EXP-001375",
+    "trip_id": "TRP-00275",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "311.58"
+  },
+  {
+    "expense_id": "EXP-001376",
+    "trip_id": "TRP-00276",
+    "category": "Tedavi",
+    "amount_eur": "2458.35"
+  },
+  {
+    "expense_id": "EXP-001377",
+    "trip_id": "TRP-00276",
+    "category": "Otel",
+    "amount_eur": "1217.76"
+  },
+  {
+    "expense_id": "EXP-001378",
+    "trip_id": "TRP-00276",
+    "category": "Uçak",
+    "amount_eur": "820.6"
+  },
+  {
+    "expense_id": "EXP-001379",
+    "trip_id": "TRP-00276",
+    "category": "Transfer",
+    "amount_eur": "202.85"
+  },
+  {
+    "expense_id": "EXP-001380",
+    "trip_id": "TRP-00276",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "620.48"
+  },
+  {
+    "expense_id": "EXP-001381",
+    "trip_id": "TRP-00277",
+    "category": "Tedavi",
+    "amount_eur": "3985.35"
+  },
+  {
+    "expense_id": "EXP-001382",
+    "trip_id": "TRP-00277",
+    "category": "Otel",
+    "amount_eur": "1764"
+  },
+  {
+    "expense_id": "EXP-001383",
+    "trip_id": "TRP-00277",
+    "category": "Uçak",
+    "amount_eur": "467.8"
+  },
+  {
+    "expense_id": "EXP-001384",
+    "trip_id": "TRP-00277",
+    "category": "Transfer",
+    "amount_eur": "132.8"
+  },
+  {
+    "expense_id": "EXP-001385",
+    "trip_id": "TRP-00277",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "657.17"
+  },
+  {
+    "expense_id": "EXP-001386",
+    "trip_id": "TRP-00278",
+    "category": "Tedavi",
+    "amount_eur": "3765.26"
+  },
+  {
+    "expense_id": "EXP-001387",
+    "trip_id": "TRP-00278",
+    "category": "Otel",
+    "amount_eur": "1122"
+  },
+  {
+    "expense_id": "EXP-001388",
+    "trip_id": "TRP-00278",
+    "category": "Uçak",
+    "amount_eur": "1318.56"
+  },
+  {
+    "expense_id": "EXP-001389",
+    "trip_id": "TRP-00278",
+    "category": "Transfer",
+    "amount_eur": "166.08"
+  },
+  {
+    "expense_id": "EXP-001390",
+    "trip_id": "TRP-00278",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "471.69"
+  },
+  {
+    "expense_id": "EXP-001391",
+    "trip_id": "TRP-00279",
+    "category": "Tedavi",
+    "amount_eur": "6594.73"
+  },
+  {
+    "expense_id": "EXP-001392",
+    "trip_id": "TRP-00279",
+    "category": "Otel",
+    "amount_eur": "455"
+  },
+  {
+    "expense_id": "EXP-001393",
+    "trip_id": "TRP-00279",
+    "category": "Uçak",
+    "amount_eur": "456.94"
+  },
+  {
+    "expense_id": "EXP-001394",
+    "trip_id": "TRP-00279",
+    "category": "Transfer",
+    "amount_eur": "121.72"
+  },
+  {
+    "expense_id": "EXP-001395",
+    "trip_id": "TRP-00279",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "469.35"
+  },
+  {
+    "expense_id": "EXP-001396",
+    "trip_id": "TRP-00280",
+    "category": "Tedavi",
+    "amount_eur": "2509.18"
+  },
+  {
+    "expense_id": "EXP-001397",
+    "trip_id": "TRP-00280",
+    "category": "Otel",
+    "amount_eur": "566.4"
+  },
+  {
+    "expense_id": "EXP-001398",
+    "trip_id": "TRP-00280",
+    "category": "Uçak",
+    "amount_eur": "669.79"
+  },
+  {
+    "expense_id": "EXP-001399",
+    "trip_id": "TRP-00280",
+    "category": "Transfer",
+    "amount_eur": "198.15"
+  },
+  {
+    "expense_id": "EXP-001400",
+    "trip_id": "TRP-00280",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "420.53"
+  },
+  {
+    "expense_id": "EXP-001401",
+    "trip_id": "TRP-00281",
+    "category": "Tedavi",
+    "amount_eur": "4650.01"
+  },
+  {
+    "expense_id": "EXP-001402",
+    "trip_id": "TRP-00281",
+    "category": "Otel",
+    "amount_eur": "1240"
+  },
+  {
+    "expense_id": "EXP-001403",
+    "trip_id": "TRP-00281",
+    "category": "Uçak",
+    "amount_eur": "366.69"
+  },
+  {
+    "expense_id": "EXP-001404",
+    "trip_id": "TRP-00281",
+    "category": "Transfer",
+    "amount_eur": "143.24"
+  },
+  {
+    "expense_id": "EXP-001405",
+    "trip_id": "TRP-00281",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "516.96"
+  },
+  {
+    "expense_id": "EXP-001406",
+    "trip_id": "TRP-00282",
+    "category": "Tedavi",
+    "amount_eur": "2563.5"
+  },
+  {
+    "expense_id": "EXP-001407",
+    "trip_id": "TRP-00282",
+    "category": "Otel",
+    "amount_eur": "859.04"
+  },
+  {
+    "expense_id": "EXP-001408",
+    "trip_id": "TRP-00282",
+    "category": "Uçak",
+    "amount_eur": "790.78"
+  },
+  {
+    "expense_id": "EXP-001409",
+    "trip_id": "TRP-00282",
+    "category": "Transfer",
+    "amount_eur": "176.97"
+  },
+  {
+    "expense_id": "EXP-001410",
+    "trip_id": "TRP-00282",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "775.63"
+  },
+  {
+    "expense_id": "EXP-001411",
+    "trip_id": "TRP-00283",
+    "category": "Tedavi",
+    "amount_eur": "2394"
+  },
+  {
+    "expense_id": "EXP-001412",
+    "trip_id": "TRP-00283",
+    "category": "Otel",
+    "amount_eur": "1423.08"
+  },
+  {
+    "expense_id": "EXP-001413",
+    "trip_id": "TRP-00283",
+    "category": "Uçak",
+    "amount_eur": "756.73"
+  },
+  {
+    "expense_id": "EXP-001414",
+    "trip_id": "TRP-00283",
+    "category": "Transfer",
+    "amount_eur": "187.34"
+  },
+  {
+    "expense_id": "EXP-001415",
+    "trip_id": "TRP-00283",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "870.92"
+  },
+  {
+    "expense_id": "EXP-001416",
+    "trip_id": "TRP-00284",
+    "category": "Tedavi",
+    "amount_eur": "3916.78"
+  },
+  {
+    "expense_id": "EXP-001417",
+    "trip_id": "TRP-00284",
+    "category": "Otel",
+    "amount_eur": "1650"
+  },
+  {
+    "expense_id": "EXP-001418",
+    "trip_id": "TRP-00284",
+    "category": "Uçak",
+    "amount_eur": "419.26"
+  },
+  {
+    "expense_id": "EXP-001419",
+    "trip_id": "TRP-00284",
+    "category": "Transfer",
+    "amount_eur": "109.14"
+  },
+  {
+    "expense_id": "EXP-001420",
+    "trip_id": "TRP-00284",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "624.75"
+  },
+  {
+    "expense_id": "EXP-001421",
+    "trip_id": "TRP-00285",
+    "category": "Tedavi",
+    "amount_eur": "6559.56"
+  },
+  {
+    "expense_id": "EXP-001422",
+    "trip_id": "TRP-00285",
+    "category": "Otel",
+    "amount_eur": "364"
+  },
+  {
+    "expense_id": "EXP-001423",
+    "trip_id": "TRP-00285",
+    "category": "Uçak",
+    "amount_eur": "415.16"
+  },
+  {
+    "expense_id": "EXP-001424",
+    "trip_id": "TRP-00285",
+    "category": "Transfer",
+    "amount_eur": "152.39"
+  },
+  {
+    "expense_id": "EXP-001425",
+    "trip_id": "TRP-00285",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "259.9"
+  },
+  {
+    "expense_id": "EXP-001426",
+    "trip_id": "TRP-00286",
+    "category": "Tedavi",
+    "amount_eur": "1127.64"
+  },
+  {
+    "expense_id": "EXP-001427",
+    "trip_id": "TRP-00286",
+    "category": "Otel",
+    "amount_eur": "566.4"
+  },
+  {
+    "expense_id": "EXP-001428",
+    "trip_id": "TRP-00286",
+    "category": "Uçak",
+    "amount_eur": "712.24"
+  },
+  {
+    "expense_id": "EXP-001429",
+    "trip_id": "TRP-00286",
+    "category": "Transfer",
+    "amount_eur": "142.42"
+  },
+  {
+    "expense_id": "EXP-001430",
+    "trip_id": "TRP-00286",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "518.4"
+  },
+  {
+    "expense_id": "EXP-001431",
+    "trip_id": "TRP-00287",
+    "category": "Tedavi",
+    "amount_eur": "5559.34"
+  },
+  {
+    "expense_id": "EXP-001432",
+    "trip_id": "TRP-00287",
+    "category": "Otel",
+    "amount_eur": "644.28"
+  },
+  {
+    "expense_id": "EXP-001433",
+    "trip_id": "TRP-00287",
+    "category": "Uçak",
+    "amount_eur": "1168.88"
+  },
+  {
+    "expense_id": "EXP-001434",
+    "trip_id": "TRP-00287",
+    "category": "Transfer",
+    "amount_eur": "140.25"
+  },
+  {
+    "expense_id": "EXP-001435",
+    "trip_id": "TRP-00287",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "876.02"
+  },
+  {
+    "expense_id": "EXP-001436",
+    "trip_id": "TRP-00288",
+    "category": "Tedavi",
+    "amount_eur": "1161.78"
+  },
+  {
+    "expense_id": "EXP-001437",
+    "trip_id": "TRP-00288",
+    "category": "Otel",
+    "amount_eur": "854.32"
+  },
+  {
+    "expense_id": "EXP-001438",
+    "trip_id": "TRP-00288",
+    "category": "Uçak",
+    "amount_eur": "614.02"
+  },
+  {
+    "expense_id": "EXP-001439",
+    "trip_id": "TRP-00288",
+    "category": "Transfer",
+    "amount_eur": "116.75"
+  },
+  {
+    "expense_id": "EXP-001440",
+    "trip_id": "TRP-00288",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "617.23"
+  },
+  {
+    "expense_id": "EXP-001441",
+    "trip_id": "TRP-00289",
+    "category": "Tedavi",
+    "amount_eur": "5793.78"
+  },
+  {
+    "expense_id": "EXP-001442",
+    "trip_id": "TRP-00289",
+    "category": "Otel",
+    "amount_eur": "960"
+  },
+  {
+    "expense_id": "EXP-001443",
+    "trip_id": "TRP-00289",
+    "category": "Uçak",
+    "amount_eur": "296.06"
+  },
+  {
+    "expense_id": "EXP-001444",
+    "trip_id": "TRP-00289",
+    "category": "Transfer",
+    "amount_eur": "164.19"
+  },
+  {
+    "expense_id": "EXP-001445",
+    "trip_id": "TRP-00289",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "603.21"
+  },
+  {
+    "expense_id": "EXP-001446",
+    "trip_id": "TRP-00290",
+    "category": "Tedavi",
+    "amount_eur": "4237.73"
+  },
+  {
+    "expense_id": "EXP-001447",
+    "trip_id": "TRP-00290",
+    "category": "Otel",
+    "amount_eur": "1154.04"
+  },
+  {
+    "expense_id": "EXP-001448",
+    "trip_id": "TRP-00290",
+    "category": "Uçak",
+    "amount_eur": "585.81"
+  },
+  {
+    "expense_id": "EXP-001449",
+    "trip_id": "TRP-00290",
+    "category": "Transfer",
+    "amount_eur": "182.42"
+  },
+  {
+    "expense_id": "EXP-001450",
+    "trip_id": "TRP-00290",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "684.67"
+  },
+  {
+    "expense_id": "EXP-001451",
+    "trip_id": "TRP-00291",
+    "category": "Tedavi",
+    "amount_eur": "2171.95"
+  },
+  {
+    "expense_id": "EXP-001452",
+    "trip_id": "TRP-00291",
+    "category": "Otel",
+    "amount_eur": "364"
+  },
+  {
+    "expense_id": "EXP-001453",
+    "trip_id": "TRP-00291",
+    "category": "Uçak",
+    "amount_eur": "315.12"
+  },
+  {
+    "expense_id": "EXP-001454",
+    "trip_id": "TRP-00291",
+    "category": "Transfer",
+    "amount_eur": "80.6"
+  },
+  {
+    "expense_id": "EXP-001455",
+    "trip_id": "TRP-00291",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "234.43"
+  },
+  {
+    "expense_id": "EXP-001456",
+    "trip_id": "TRP-00292",
+    "category": "Tedavi",
+    "amount_eur": "2374.34"
+  },
+  {
+    "expense_id": "EXP-001457",
+    "trip_id": "TRP-00292",
+    "category": "Otel",
+    "amount_eur": "744"
+  },
+  {
+    "expense_id": "EXP-001458",
+    "trip_id": "TRP-00292",
+    "category": "Uçak",
+    "amount_eur": "477.22"
+  },
+  {
+    "expense_id": "EXP-001459",
+    "trip_id": "TRP-00292",
+    "category": "Transfer",
+    "amount_eur": "126.76"
+  },
+  {
+    "expense_id": "EXP-001460",
+    "trip_id": "TRP-00292",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "243.18"
+  },
+  {
+    "expense_id": "EXP-001461",
+    "trip_id": "TRP-00293",
+    "category": "Tedavi",
+    "amount_eur": "6567.18"
+  },
+  {
+    "expense_id": "EXP-001462",
+    "trip_id": "TRP-00293",
+    "category": "Otel",
+    "amount_eur": "1897.44"
+  },
+  {
+    "expense_id": "EXP-001463",
+    "trip_id": "TRP-00293",
+    "category": "Uçak",
+    "amount_eur": "667.19"
+  },
+  {
+    "expense_id": "EXP-001464",
+    "trip_id": "TRP-00293",
+    "category": "Transfer",
+    "amount_eur": "175.17"
+  },
+  {
+    "expense_id": "EXP-001465",
+    "trip_id": "TRP-00293",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1050.87"
+  },
+  {
+    "expense_id": "EXP-001466",
+    "trip_id": "TRP-00294",
+    "category": "Tedavi",
+    "amount_eur": "5615.82"
+  },
+  {
+    "expense_id": "EXP-001467",
+    "trip_id": "TRP-00294",
+    "category": "Otel",
+    "amount_eur": "1113.84"
+  },
+  {
+    "expense_id": "EXP-001468",
+    "trip_id": "TRP-00294",
+    "category": "Uçak",
+    "amount_eur": "1662.79"
+  },
+  {
+    "expense_id": "EXP-001469",
+    "trip_id": "TRP-00294",
+    "category": "Transfer",
+    "amount_eur": "216.83"
+  },
+  {
+    "expense_id": "EXP-001470",
+    "trip_id": "TRP-00294",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1619.4"
+  },
+  {
+    "expense_id": "EXP-001471",
+    "trip_id": "TRP-00295",
+    "category": "Tedavi",
+    "amount_eur": "5410.48"
+  },
+  {
+    "expense_id": "EXP-001472",
+    "trip_id": "TRP-00295",
+    "category": "Otel",
+    "amount_eur": "1637.44"
+  },
+  {
+    "expense_id": "EXP-001473",
+    "trip_id": "TRP-00295",
+    "category": "Uçak",
+    "amount_eur": "1075.44"
+  },
+  {
+    "expense_id": "EXP-001474",
+    "trip_id": "TRP-00295",
+    "category": "Transfer",
+    "amount_eur": "185.7"
+  },
+  {
+    "expense_id": "EXP-001475",
+    "trip_id": "TRP-00295",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "701.25"
+  },
+  {
+    "expense_id": "EXP-001476",
+    "trip_id": "TRP-00296",
+    "category": "Tedavi",
+    "amount_eur": "5531.98"
+  },
+  {
+    "expense_id": "EXP-001477",
+    "trip_id": "TRP-00296",
+    "category": "Otel",
+    "amount_eur": "1699.2"
+  },
+  {
+    "expense_id": "EXP-001478",
+    "trip_id": "TRP-00296",
+    "category": "Uçak",
+    "amount_eur": "800.33"
+  },
+  {
+    "expense_id": "EXP-001479",
+    "trip_id": "TRP-00296",
+    "category": "Transfer",
+    "amount_eur": "111.83"
+  },
+  {
+    "expense_id": "EXP-001480",
+    "trip_id": "TRP-00296",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "1437.69"
+  },
+  {
+    "expense_id": "EXP-001481",
+    "trip_id": "TRP-00297",
+    "category": "Tedavi",
+    "amount_eur": "3495.64"
+  },
+  {
+    "expense_id": "EXP-001482",
+    "trip_id": "TRP-00297",
+    "category": "Otel",
+    "amount_eur": "755.2"
+  },
+  {
+    "expense_id": "EXP-001483",
+    "trip_id": "TRP-00297",
+    "category": "Uçak",
+    "amount_eur": "1162.22"
+  },
+  {
+    "expense_id": "EXP-001484",
+    "trip_id": "TRP-00297",
+    "category": "Transfer",
+    "amount_eur": "194.61"
+  },
+  {
+    "expense_id": "EXP-001485",
+    "trip_id": "TRP-00297",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "443.67"
+  },
+  {
+    "expense_id": "EXP-001486",
+    "trip_id": "TRP-00298",
+    "category": "Tedavi",
+    "amount_eur": "4313.11"
+  },
+  {
+    "expense_id": "EXP-001487",
+    "trip_id": "TRP-00298",
+    "category": "Otel",
+    "amount_eur": "587.64"
+  },
+  {
+    "expense_id": "EXP-001488",
+    "trip_id": "TRP-00298",
+    "category": "Uçak",
+    "amount_eur": "686.02"
+  },
+  {
+    "expense_id": "EXP-001489",
+    "trip_id": "TRP-00298",
+    "category": "Transfer",
+    "amount_eur": "158.68"
+  },
+  {
+    "expense_id": "EXP-001490",
+    "trip_id": "TRP-00298",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "912"
+  },
+  {
+    "expense_id": "EXP-001491",
+    "trip_id": "TRP-00299",
+    "category": "Tedavi",
+    "amount_eur": "3039.95"
+  },
+  {
+    "expense_id": "EXP-001492",
+    "trip_id": "TRP-00299",
+    "category": "Otel",
+    "amount_eur": "438.96"
+  },
+  {
+    "expense_id": "EXP-001493",
+    "trip_id": "TRP-00299",
+    "category": "Uçak",
+    "amount_eur": "909.88"
+  },
+  {
+    "expense_id": "EXP-001494",
+    "trip_id": "TRP-00299",
+    "category": "Transfer",
+    "amount_eur": "149.35"
+  },
+  {
+    "expense_id": "EXP-001495",
+    "trip_id": "TRP-00299",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "374.26"
+  },
+  {
+    "expense_id": "EXP-001496",
+    "trip_id": "TRP-00300",
+    "category": "Tedavi",
+    "amount_eur": "1147.71"
+  },
+  {
+    "expense_id": "EXP-001497",
+    "trip_id": "TRP-00300",
+    "category": "Otel",
+    "amount_eur": "799.68"
+  },
+  {
+    "expense_id": "EXP-001498",
+    "trip_id": "TRP-00300",
+    "category": "Uçak",
+    "amount_eur": "1110.41"
+  },
+  {
+    "expense_id": "EXP-001499",
+    "trip_id": "TRP-00300",
+    "category": "Transfer",
+    "amount_eur": "188.28"
+  },
+  {
+    "expense_id": "EXP-001500",
+    "trip_id": "TRP-00300",
+    "category": "Yemek ve Diğer",
+    "amount_eur": "282.55"
+  }
+]

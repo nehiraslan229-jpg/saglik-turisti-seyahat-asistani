@@ -1,0 +1,308 @@
+patient_id,country,age,gender,preferred_language,companion_count
+PAT-00001,Rusya,43,Belirtilmemiş,Rusça,0
+PAT-00002,Hollanda,39,Erkek,İngilizce,1
+PAT-00003,İspanya,49,Erkek,İngilizce,0
+PAT-00004,Suudi Arabistan,43,Kadın,Arapça,1
+PAT-00005,BAE,32,Erkek,Arapça,0
+PAT-00006,Rusya,49,Belirtilmemiş,Rusça,2
+PAT-00007,Suudi Arabistan,43,Belirtilmemiş,Arapça,1
+PAT-00008,İtalya,28,Belirtilmemiş,İngilizce,0
+PAT-00009,Suudi Arabistan,28,Kadın,Arapça,0
+PAT-00010,Almanya,58,Belirtilmemiş,Almanca,1
+PAT-00011,İngiltere,25,Erkek,İngilizce,0
+PAT-00012,Hollanda,44,Belirtilmemiş,İngilizce,0
+PAT-00013,İtalya,48,Belirtilmemiş,İngilizce,0
+PAT-00014,Suudi Arabistan,46,Erkek,Arapça,1
+PAT-00015,Rusya,68,Belirtilmemiş,Rusça,2
+PAT-00016,BAE,35,Kadın,Arapça,0
+PAT-00017,BAE,28,Belirtilmemiş,Arapça,0
+PAT-00018,İngiltere,33,Belirtilmemiş,İngilizce,0
+PAT-00019,İtalya,50,Belirtilmemiş,İngilizce,0
+PAT-00020,BAE,28,Kadın,Arapça,1
+PAT-00021,BAE,37,Erkek,Arapça,0
+PAT-00022,İngiltere,29,Kadın,İngilizce,0
+PAT-00023,Polonya,51,Belirtilmemiş,İngilizce,0
+PAT-00024,Almanya,71,Belirtilmemiş,Almanca,0
+PAT-00025,İngiltere,47,Erkek,İngilizce,0
+PAT-00026,BAE,54,Erkek,Arapça,1
+PAT-00027,Almanya,28,Kadın,Almanca,1
+PAT-00028,İspanya,47,Erkek,İngilizce,1
+PAT-00029,İspanya,54,Kadın,İngilizce,0
+PAT-00030,Almanya,26,Kadın,Almanca,0
+PAT-00031,Hollanda,28,Kadın,İngilizce,1
+PAT-00032,Suudi Arabistan,31,Erkek,Arapça,0
+PAT-00033,Suudi Arabistan,46,Erkek,Arapça,1
+PAT-00034,Almanya,50,Kadın,Almanca,0
+PAT-00035,Hollanda,51,Erkek,İngilizce,1
+PAT-00036,BAE,62,Kadın,Arapça,2
+PAT-00037,İtalya,30,Belirtilmemiş,İngilizce,1
+PAT-00038,Suudi Arabistan,23,Kadın,Arapça,1
+PAT-00039,Almanya,43,Kadın,Almanca,2
+PAT-00040,İtalya,51,Kadın,İngilizce,1
+PAT-00041,Rusya,27,Belirtilmemiş,Rusça,0
+PAT-00042,İngiltere,51,Belirtilmemiş,İngilizce,0
+PAT-00043,İtalya,65,Belirtilmemiş,İngilizce,1
+PAT-00044,Suudi Arabistan,38,Kadın,Arapça,1
+PAT-00045,BAE,71,Erkek,Arapça,1
+PAT-00046,Suudi Arabistan,70,Erkek,Arapça,1
+PAT-00047,Almanya,60,Kadın,Almanca,0
+PAT-00048,Almanya,67,Kadın,Almanca,2
+PAT-00049,Suudi Arabistan,57,Belirtilmemiş,Arapça,1
+PAT-00050,İspanya,32,Erkek,İngilizce,1
+PAT-00051,Almanya,60,Erkek,Almanca,0
+PAT-00052,Almanya,61,Kadın,Almanca,0
+PAT-00053,Almanya,47,Kadın,Almanca,2
+PAT-00054,Almanya,29,Kadın,Almanca,2
+PAT-00055,Almanya,27,Erkek,Almanca,1
+PAT-00056,Fransa,22,Kadın,Fransızca,1
+PAT-00057,Suudi Arabistan,40,Belirtilmemiş,Arapça,2
+PAT-00058,Suudi Arabistan,22,Kadın,Arapça,2
+PAT-00059,İtalya,55,Erkek,İngilizce,1
+PAT-00060,Hollanda,73,Kadın,İngilizce,0
+PAT-00061,Almanya,34,Kadın,Almanca,0
+PAT-00062,Rusya,64,Belirtilmemiş,Rusça,1
+PAT-00063,Almanya,29,Kadın,Almanca,0
+PAT-00064,Rusya,45,Erkek,Rusça,1
+PAT-00065,İtalya,58,Erkek,İngilizce,1
+PAT-00066,İngiltere,23,Belirtilmemiş,İngilizce,1
+PAT-00067,Almanya,60,Erkek,Almanca,1
+PAT-00068,İtalya,26,Kadın,İngilizce,1
+PAT-00069,Polonya,53,Kadın,İngilizce,0
+PAT-00070,Almanya,39,Erkek,Almanca,0
+PAT-00071,Almanya,29,Kadın,Almanca,1
+PAT-00072,İtalya,34,Belirtilmemiş,İngilizce,0
+PAT-00073,Fransa,66,Belirtilmemiş,Fransızca,1
+PAT-00074,Almanya,40,Erkek,Almanca,1
+PAT-00075,İngiltere,25,Belirtilmemiş,İngilizce,0
+PAT-00076,Almanya,53,Kadın,Almanca,1
+PAT-00077,Fransa,41,Belirtilmemiş,Fransızca,1
+PAT-00078,Hollanda,57,Erkek,İngilizce,0
+PAT-00079,Fransa,43,Erkek,Fransızca,2
+PAT-00080,Fransa,25,Kadın,Fransızca,1
+PAT-00081,BAE,25,Erkek,Arapça,0
+PAT-00082,BAE,30,Erkek,Arapça,0
+PAT-00083,İngiltere,63,Belirtilmemiş,İngilizce,1
+PAT-00084,Almanya,24,Belirtilmemiş,Almanca,0
+PAT-00085,BAE,27,Kadın,Arapça,2
+PAT-00086,Suudi Arabistan,41,Belirtilmemiş,Arapça,1
+PAT-00087,Suudi Arabistan,50,Kadın,Arapça,1
+PAT-00088,Rusya,32,Erkek,Rusça,1
+PAT-00089,Rusya,65,Kadın,Rusça,1
+PAT-00090,Fransa,41,Belirtilmemiş,Fransızca,1
+PAT-00091,İngiltere,61,Erkek,İngilizce,1
+PAT-00092,Almanya,49,Erkek,Almanca,2
+PAT-00093,İngiltere,64,Kadın,İngilizce,1
+PAT-00094,Rusya,46,Erkek,Rusça,0
+PAT-00095,Polonya,24,Kadın,İngilizce,1
+PAT-00096,Rusya,52,Erkek,Rusça,1
+PAT-00097,Polonya,62,Erkek,İngilizce,0
+PAT-00098,Hollanda,37,Belirtilmemiş,İngilizce,0
+PAT-00099,Fransa,56,Belirtilmemiş,Fransızca,0
+PAT-00100,Rusya,50,Belirtilmemiş,Rusça,1
+PAT-00101,Almanya,28,Kadın,Almanca,0
+PAT-00102,İtalya,64,Erkek,İngilizce,0
+PAT-00103,İspanya,47,Kadın,İngilizce,1
+PAT-00104,İtalya,39,Kadın,İngilizce,1
+PAT-00105,İngiltere,53,Kadın,İngilizce,0
+PAT-00106,Suudi Arabistan,46,Erkek,Arapça,0
+PAT-00107,Suudi Arabistan,41,Belirtilmemiş,Arapça,0
+PAT-00108,Hollanda,55,Erkek,İngilizce,0
+PAT-00109,Suudi Arabistan,59,Kadın,Arapça,1
+PAT-00110,Almanya,35,Belirtilmemiş,Almanca,0
+PAT-00111,Polonya,64,Erkek,İngilizce,0
+PAT-00112,Almanya,38,Belirtilmemiş,Almanca,2
+PAT-00113,BAE,51,Belirtilmemiş,Arapça,1
+PAT-00114,İspanya,51,Kadın,İngilizce,2
+PAT-00115,İspanya,29,Belirtilmemiş,İngilizce,1
+PAT-00116,İspanya,68,Erkek,İngilizce,2
+PAT-00117,Almanya,55,Erkek,Almanca,0
+PAT-00118,Polonya,69,Belirtilmemiş,İngilizce,1
+PAT-00119,Rusya,53,Belirtilmemiş,Rusça,1
+PAT-00120,BAE,37,Kadın,Arapça,0
+PAT-00121,İtalya,33,Erkek,İngilizce,1
+PAT-00122,Suudi Arabistan,72,Belirtilmemiş,Arapça,2
+PAT-00123,Rusya,71,Belirtilmemiş,Rusça,2
+PAT-00124,İngiltere,29,Belirtilmemiş,İngilizce,0
+PAT-00125,Rusya,70,Erkek,Rusça,2
+PAT-00126,Fransa,59,Erkek,Fransızca,1
+PAT-00127,Hollanda,38,Kadın,İngilizce,2
+PAT-00128,Fransa,46,Kadın,Fransızca,1
+PAT-00129,Almanya,74,Belirtilmemiş,Almanca,2
+PAT-00130,Almanya,44,Belirtilmemiş,Almanca,1
+PAT-00131,Almanya,55,Kadın,Almanca,1
+PAT-00132,Almanya,38,Erkek,Almanca,0
+PAT-00133,Fransa,44,Kadın,Fransızca,0
+PAT-00134,Suudi Arabistan,73,Erkek,Arapça,1
+PAT-00135,İngiltere,73,Kadın,İngilizce,1
+PAT-00136,Almanya,65,Belirtilmemiş,Almanca,1
+PAT-00137,İtalya,58,Erkek,İngilizce,2
+PAT-00138,İngiltere,70,Erkek,İngilizce,1
+PAT-00139,Almanya,35,Belirtilmemiş,Almanca,1
+PAT-00140,Almanya,31,Erkek,Almanca,1
+PAT-00141,Suudi Arabistan,23,Belirtilmemiş,Arapça,1
+PAT-00142,Almanya,33,Belirtilmemiş,Almanca,2
+PAT-00143,İspanya,50,Kadın,İngilizce,1
+PAT-00144,İspanya,22,Erkek,İngilizce,0
+PAT-00145,Fransa,69,Kadın,Fransızca,0
+PAT-00146,Almanya,72,Kadın,Almanca,1
+PAT-00147,İspanya,28,Belirtilmemiş,İngilizce,0
+PAT-00148,Polonya,31,Belirtilmemiş,İngilizce,0
+PAT-00149,Rusya,64,Erkek,Rusça,1
+PAT-00150,İngiltere,30,Erkek,İngilizce,1
+PAT-00151,Rusya,36,Erkek,Rusça,1
+PAT-00152,Hollanda,71,Belirtilmemiş,İngilizce,1
+PAT-00153,İngiltere,46,Belirtilmemiş,İngilizce,2
+PAT-00154,İngiltere,44,Kadın,İngilizce,0
+PAT-00155,İngiltere,54,Kadın,İngilizce,0
+PAT-00156,Suudi Arabistan,61,Erkek,Arapça,0
+PAT-00157,İngiltere,31,Kadın,İngilizce,1
+PAT-00158,İtalya,57,Belirtilmemiş,İngilizce,0
+PAT-00159,İngiltere,63,Kadın,İngilizce,0
+PAT-00160,Polonya,60,Belirtilmemiş,İngilizce,0
+PAT-00161,İngiltere,66,Belirtilmemiş,İngilizce,0
+PAT-00162,İngiltere,42,Belirtilmemiş,İngilizce,1
+PAT-00163,Almanya,63,Belirtilmemiş,Almanca,0
+PAT-00164,BAE,48,Kadın,Arapça,1
+PAT-00165,Suudi Arabistan,73,Belirtilmemiş,Arapça,1
+PAT-00166,Hollanda,29,Erkek,İngilizce,1
+PAT-00167,İngiltere,40,Kadın,İngilizce,1
+PAT-00168,İngiltere,51,Erkek,İngilizce,0
+PAT-00169,İtalya,58,Kadın,İngilizce,0
+PAT-00170,Almanya,34,Kadın,Almanca,0
+PAT-00171,Hollanda,68,Kadın,İngilizce,1
+PAT-00172,Almanya,55,Erkek,Almanca,0
+PAT-00173,Fransa,49,Belirtilmemiş,Fransızca,2
+PAT-00174,İtalya,50,Kadın,İngilizce,2
+PAT-00175,İngiltere,30,Erkek,İngilizce,0
+PAT-00176,Suudi Arabistan,38,Kadın,Arapça,0
+PAT-00177,İtalya,23,Belirtilmemiş,İngilizce,0
+PAT-00178,Suudi Arabistan,37,Belirtilmemiş,Arapça,0
+PAT-00179,Suudi Arabistan,33,Erkek,Arapça,1
+PAT-00180,İtalya,26,Belirtilmemiş,İngilizce,1
+PAT-00181,İngiltere,61,Belirtilmemiş,İngilizce,0
+PAT-00182,İtalya,28,Belirtilmemiş,İngilizce,0
+PAT-00183,İspanya,55,Kadın,İngilizce,1
+PAT-00184,Fransa,31,Belirtilmemiş,Fransızca,0
+PAT-00185,İngiltere,25,Belirtilmemiş,İngilizce,1
+PAT-00186,Almanya,69,Belirtilmemiş,Almanca,0
+PAT-00187,Fransa,24,Belirtilmemiş,Fransızca,1
+PAT-00188,Polonya,70,Belirtilmemiş,İngilizce,0
+PAT-00189,Hollanda,36,Erkek,İngilizce,0
+PAT-00190,İtalya,74,Kadın,İngilizce,0
+PAT-00191,Almanya,29,Erkek,Almanca,1
+PAT-00192,Hollanda,31,Kadın,İngilizce,0
+PAT-00193,İngiltere,29,Erkek,İngilizce,0
+PAT-00194,Almanya,54,Erkek,Almanca,1
+PAT-00195,İspanya,51,Kadın,İngilizce,0
+PAT-00196,Almanya,52,Belirtilmemiş,Almanca,2
+PAT-00197,Suudi Arabistan,58,Kadın,Arapça,1
+PAT-00198,BAE,56,Kadın,Arapça,0
+PAT-00199,Suudi Arabistan,42,Erkek,Arapça,1
+PAT-00200,Suudi Arabistan,65,Belirtilmemiş,Arapça,0
+PAT-00201,Fransa,71,Belirtilmemiş,Fransızca,0
+PAT-00202,Rusya,65,Belirtilmemiş,Rusça,1
+PAT-00203,Almanya,63,Kadın,Almanca,0
+PAT-00204,Rusya,52,Belirtilmemiş,Rusça,1
+PAT-00205,İngiltere,44,Erkek,İngilizce,1
+PAT-00206,Hollanda,62,Kadın,İngilizce,1
+PAT-00207,Almanya,38,Belirtilmemiş,Almanca,1
+PAT-00208,İtalya,59,Kadın,İngilizce,1
+PAT-00209,Almanya,61,Erkek,Almanca,0
+PAT-00210,İspanya,68,Kadın,İngilizce,0
+PAT-00211,Almanya,42,Erkek,Almanca,1
+PAT-00212,İngiltere,47,Belirtilmemiş,İngilizce,1
+PAT-00213,İngiltere,26,Erkek,İngilizce,1
+PAT-00214,Fransa,59,Belirtilmemiş,Fransızca,0
+PAT-00215,İspanya,35,Erkek,İngilizce,0
+PAT-00216,Polonya,52,Belirtilmemiş,İngilizce,1
+PAT-00217,Almanya,31,Belirtilmemiş,Almanca,1
+PAT-00218,Almanya,61,Erkek,Almanca,0
+PAT-00219,İspanya,74,Erkek,İngilizce,0
+PAT-00220,Almanya,37,Erkek,Almanca,0
+PAT-00221,Hollanda,42,Erkek,İngilizce,2
+PAT-00222,İspanya,33,Erkek,İngilizce,1
+PAT-00223,İngiltere,24,Erkek,İngilizce,1
+PAT-00224,Rusya,57,Erkek,Rusça,1
+PAT-00225,Hollanda,47,Erkek,İngilizce,1
+PAT-00226,Almanya,38,Erkek,Almanca,0
+PAT-00227,Fransa,44,Kadın,Fransızca,1
+PAT-00228,İngiltere,24,Belirtilmemiş,İngilizce,0
+PAT-00229,Polonya,35,Kadın,İngilizce,1
+PAT-00230,Polonya,44,Kadın,İngilizce,1
+PAT-00231,Suudi Arabistan,43,Belirtilmemiş,Arapça,2
+PAT-00232,İngiltere,32,Erkek,İngilizce,1
+PAT-00233,Hollanda,65,Erkek,İngilizce,1
+PAT-00234,İngiltere,24,Erkek,İngilizce,2
+PAT-00235,Hollanda,52,Erkek,İngilizce,0
+PAT-00236,Rusya,49,Belirtilmemiş,Rusça,1
+PAT-00237,İngiltere,30,Belirtilmemiş,İngilizce,0
+PAT-00238,Fransa,25,Erkek,Fransızca,2
+PAT-00239,Suudi Arabistan,44,Belirtilmemiş,Arapça,0
+PAT-00240,Suudi Arabistan,73,Belirtilmemiş,Arapça,1
+PAT-00241,İngiltere,32,Kadın,İngilizce,1
+PAT-00242,Fransa,44,Belirtilmemiş,Fransızca,1
+PAT-00243,Rusya,50,Kadın,Rusça,1
+PAT-00244,Fransa,34,Erkek,Fransızca,2
+PAT-00245,İngiltere,53,Erkek,İngilizce,1
+PAT-00246,Polonya,35,Belirtilmemiş,İngilizce,1
+PAT-00247,İngiltere,44,Belirtilmemiş,İngilizce,2
+PAT-00248,Fransa,46,Kadın,Fransızca,1
+PAT-00249,Polonya,55,Kadın,İngilizce,1
+PAT-00250,Rusya,62,Kadın,Rusça,0
+PAT-00251,İspanya,58,Erkek,İngilizce,0
+PAT-00252,İtalya,71,Erkek,İngilizce,0
+PAT-00253,Rusya,26,Kadın,Rusça,1
+PAT-00254,Fransa,55,Kadın,Fransızca,0
+PAT-00255,Almanya,22,Erkek,Almanca,0
+PAT-00256,Almanya,33,Erkek,Almanca,0
+PAT-00257,İngiltere,53,Belirtilmemiş,İngilizce,0
+PAT-00258,İngiltere,36,Erkek,İngilizce,1
+PAT-00259,Polonya,60,Kadın,İngilizce,0
+PAT-00260,Almanya,73,Erkek,Almanca,1
+PAT-00261,Suudi Arabistan,57,Belirtilmemiş,Arapça,1
+PAT-00262,Rusya,60,Kadın,Rusça,0
+PAT-00263,Fransa,70,Erkek,Fransızca,0
+PAT-00264,İngiltere,48,Kadın,İngilizce,1
+PAT-00265,İngiltere,68,Kadın,İngilizce,0
+PAT-00266,Rusya,37,Erkek,Rusça,0
+PAT-00267,Almanya,67,Kadın,Almanca,1
+PAT-00268,Almanya,70,Belirtilmemiş,Almanca,0
+PAT-00269,Suudi Arabistan,58,Belirtilmemiş,Arapça,1
+PAT-00270,Suudi Arabistan,36,Kadın,Arapça,0
+PAT-00271,İtalya,56,Erkek,İngilizce,0
+PAT-00272,Fransa,65,Erkek,Fransızca,0
+PAT-00273,Fransa,39,Erkek,Fransızca,0
+PAT-00274,Rusya,26,Erkek,Rusça,2
+PAT-00275,BAE,53,Belirtilmemiş,Arapça,0
+PAT-00276,İngiltere,69,Erkek,İngilizce,1
+PAT-00277,Rusya,71,Belirtilmemiş,Rusça,0
+PAT-00278,İngiltere,67,Kadın,İngilizce,2
+PAT-00279,Fransa,67,Kadın,Fransızca,0
+PAT-00280,İngiltere,54,Belirtilmemiş,İngilizce,1
+PAT-00281,İspanya,22,Erkek,İngilizce,0
+PAT-00282,Almanya,49,Belirtilmemiş,Almanca,1
+PAT-00283,İspanya,70,Belirtilmemiş,İngilizce,1
+PAT-00284,Almanya,51,Belirtilmemiş,Almanca,0
+PAT-00285,Rusya,48,Kadın,Rusça,0
+PAT-00286,Hollanda,23,Belirtilmemiş,İngilizce,1
+PAT-00287,Suudi Arabistan,23,Kadın,Arapça,1
+PAT-00288,Almanya,61,Belirtilmemiş,Almanca,1
+PAT-00289,Hollanda,69,Belirtilmemiş,İngilizce,0
+PAT-00290,Almanya,63,Belirtilmemiş,Almanca,1
+PAT-00291,Almanya,56,Erkek,Almanca,0
+PAT-00292,İngiltere,32,Erkek,İngilizce,0
+PAT-00293,Almanya,27,Erkek,Almanca,1
+PAT-00294,Suudi Arabistan,69,Erkek,Arapça,2
+PAT-00295,Hollanda,59,Belirtilmemiş,İngilizce,2
+PAT-00296,İngiltere,33,Belirtilmemiş,İngilizce,1
+PAT-00297,Suudi Arabistan,64,Belirtilmemiş,Arapça,1
+PAT-00298,İngiltere,27,Belirtilmemiş,İngilizce,1
+PAT-00299,BAE,26,Erkek,Arapça,1
+PAT-00300,İngiltere,43,Kadın,İngilizce,2
+PAT-00001,Rusya,43,Belirtilmemiş,Rusça,0
+PAT-00002,Hollanda,39,Erkek,İngilizce,1
+PAT-00003,İspanya,49,Erkek,İngilizce,0
+PAT-00004,Suudi Arabistan,43,Kadın,Arapça,1
+PAT-BAD-001,Almanya,-7,Erkek,Almanca,0
+PAT-BAD-002,,42,Kadın,İngilizce,1
+PAT-BAD-003,Fransa,145,Belirtilmemiş,Fransızca,0

@@ -1,0 +1,31 @@
+hotel_id,name,city,stars,nightly_price_eur,satisfaction_score,languages,medical_transfer,latitude,longitude
+HTL-001,İstanbul Körfez Palace 1,İstanbul,5,225,4.22,Almanca|Arapça|Rusça|Türkçe,Var,40.96239,28.979
+HTL-002,Antalya Boğaziçi Suites 2,Antalya,4,155,4.89,Almanca|Rusça|Türkçe|İngilizce,Var,36.94509,30.70425
+HTL-003,İzmir Çamlıca Residence 3,İzmir,4,125,3.95,Almanca|Arapça|Türkçe|İngilizce,Yok,38.45621,27.16376
+HTL-004,Ankara Anadolu Suites 4,Ankara,5,275,4.14,Almanca|Arapça|Türkçe|İngilizce,Var,39.95529,32.86763
+HTL-005,İstanbul Hisar Resort 5,İstanbul,5,201,4.89,Almanca|Arapça|Fransızca|Türkçe,Yok,40.97781,28.98079
+HTL-006,Antalya Körfez Spa Hotel 6,Antalya,5,329,4.45,Arapça|Fransızca|Türkçe|İngilizce,Var,36.90396,30.71928
+HTL-007,İzmir Konyaaltı Palace 7,İzmir,5,336,4.82,Almanca|Fransızca|Rusça|Türkçe,Var,38.47308,27.13152
+HTL-008,Ankara Anadolu Resort 8,Ankara,4,155,4.91,Arapça|Fransızca|Rusça|Türkçe,Var,39.90413,32.8767
+HTL-009,İstanbul Hisar Palace 9,İstanbul,5,301,3.93,Fransızca|Rusça|Türkçe|İngilizce,Var,41.05932,29.00118
+HTL-010,Antalya Akdeniz Suites 10,Antalya,4,149,3.98,Arapça|Rusça|Türkçe|İngilizce,Var,36.93956,30.75722
+HTL-011,İzmir Ege Bay 11,İzmir,5,210,4.54,Almanca|Rusça|Türkçe,Yok,38.47416,27.12266
+HTL-012,Ankara Ege Spa Hotel 12,Ankara,3,93,4.42,Almanca|Arapça|Türkçe,Var,39.94535,32.80888
+HTL-013,İstanbul Marmara Resort 13,İstanbul,5,294,4.1,Almanca|Arapça|Türkçe|İngilizce,Yok,41.01876,29.0226
+HTL-014,Antalya Marmara Resort 14,Antalya,4,163,4.71,Fransızca|Rusça|Türkçe,Var,36.84985,30.65902
+HTL-015,İzmir Akdeniz Suites 15,İzmir,5,258,4.46,Almanca|Fransızca|Rusça|Türkçe,Var,38.38555,27.17792
+HTL-016,Ankara Kordon Residence 16,Ankara,4,127,4.67,Arapça|Rusça|Türkçe|İngilizce,Var,39.99288,32.87015
+HTL-017,İstanbul Ege Bay 17,İstanbul,4,121,4.35,Fransızca|Rusça|Türkçe,Var,41.02675,28.97938
+HTL-018,Antalya Akdeniz Palace 18,Antalya,3,102,4.41,Fransızca|Türkçe|İngilizce,Var,36.89489,30.73595
+HTL-019,İzmir Lara Palace 19,İzmir,3,107,4.38,Almanca|Rusça|Türkçe|İngilizce,Var,38.42361,27.08233
+HTL-020,Ankara Nişantaşı Suites 20,Ankara,5,249,4.84,Almanca|Rusça|Türkçe|İngilizce,Yok,39.95393,32.90001
+HTL-021,İstanbul Körfez Residence 21,İstanbul,3,91,3.87,Almanca|Arapça|Rusça|Türkçe,Yok,40.94368,29.00324
+HTL-022,Antalya Konyaaltı Palace 22,Antalya,3,83,3.9,Almanca|Arapça|Fransızca|Türkçe,Var,36.89624,30.70576
+HTL-023,İzmir Kordon Spa Hotel 23,İzmir,4,171,4.38,Arapça|Rusça|Türkçe,Var,38.47706,27.08589
+HTL-024,Ankara Nişantaşı Bay 24,Ankara,4,152,4.93,Arapça|Fransızca|Rusça|Türkçe,Yok,39.97392,32.91917
+HTL-025,İstanbul Körfez Bay 25,İstanbul,5,220,4.6,Fransızca|Türkçe|İngilizce,Yok,40.98579,29.02268
+HTL-026,Antalya Çamlıca Suites 26,Antalya,4,183,4,Almanca|Rusça|Türkçe|İngilizce,Var,36.91261,30.69696
+HTL-027,İzmir Çamlıca Bay 27,İzmir,4,186,4.13,Arapça|Rusça|Türkçe|İngilizce,Var,38.47563,27.1385
+HTL-028,Ankara Kordon Resort 28,Ankara,4,177,4.5,Almanca|Arapça|Rusça|Türkçe,Var,39.95213,32.89811
+HTL-029,İstanbul Kordon Resort 29,İstanbul,4,160,4.6,Almanca|Rusça|Türkçe|İngilizce,Yok,41.01688,28.98446
+HTL-030,Antalya Konyaaltı Suites 30,Antalya,4,181,3.89,Almanca|Arapça|Türkçe|İngilizce,Var,36.83937,30.74516

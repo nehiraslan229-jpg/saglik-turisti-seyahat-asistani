@@ -1,0 +1,2402 @@
+[
+  {
+    "patient_id": "PAT-00001",
+    "country": "Rusya",
+    "age": "43",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00002",
+    "country": "Hollanda",
+    "age": "39",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00003",
+    "country": "İspanya",
+    "age": "49",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00004",
+    "country": "Suudi Arabistan",
+    "age": "43",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00005",
+    "country": "BAE",
+    "age": "32",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00006",
+    "country": "Rusya",
+    "age": "49",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00007",
+    "country": "Suudi Arabistan",
+    "age": "43",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00008",
+    "country": "İtalya",
+    "age": "28",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00009",
+    "country": "Suudi Arabistan",
+    "age": "28",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00010",
+    "country": "Almanya",
+    "age": "58",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00011",
+    "country": "İngiltere",
+    "age": "25",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00012",
+    "country": "Hollanda",
+    "age": "44",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00013",
+    "country": "İtalya",
+    "age": "48",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00014",
+    "country": "Suudi Arabistan",
+    "age": "46",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00015",
+    "country": "Rusya",
+    "age": "68",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00016",
+    "country": "BAE",
+    "age": "35",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00017",
+    "country": "BAE",
+    "age": "28",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00018",
+    "country": "İngiltere",
+    "age": "33",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00019",
+    "country": "İtalya",
+    "age": "50",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00020",
+    "country": "BAE",
+    "age": "28",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00021",
+    "country": "BAE",
+    "age": "37",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00022",
+    "country": "İngiltere",
+    "age": "29",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00023",
+    "country": "Polonya",
+    "age": "51",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00024",
+    "country": "Almanya",
+    "age": "71",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00025",
+    "country": "İngiltere",
+    "age": "47",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00026",
+    "country": "BAE",
+    "age": "54",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00027",
+    "country": "Almanya",
+    "age": "28",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00028",
+    "country": "İspanya",
+    "age": "47",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00029",
+    "country": "İspanya",
+    "age": "54",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00030",
+    "country": "Almanya",
+    "age": "26",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00031",
+    "country": "Hollanda",
+    "age": "28",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00032",
+    "country": "Suudi Arabistan",
+    "age": "31",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00033",
+    "country": "Suudi Arabistan",
+    "age": "46",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00034",
+    "country": "Almanya",
+    "age": "50",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00035",
+    "country": "Hollanda",
+    "age": "51",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00036",
+    "country": "BAE",
+    "age": "62",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00037",
+    "country": "İtalya",
+    "age": "30",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00038",
+    "country": "Suudi Arabistan",
+    "age": "23",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00039",
+    "country": "Almanya",
+    "age": "43",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00040",
+    "country": "İtalya",
+    "age": "51",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00041",
+    "country": "Rusya",
+    "age": "27",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00042",
+    "country": "İngiltere",
+    "age": "51",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00043",
+    "country": "İtalya",
+    "age": "65",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00044",
+    "country": "Suudi Arabistan",
+    "age": "38",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00045",
+    "country": "BAE",
+    "age": "71",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00046",
+    "country": "Suudi Arabistan",
+    "age": "70",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00047",
+    "country": "Almanya",
+    "age": "60",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00048",
+    "country": "Almanya",
+    "age": "67",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00049",
+    "country": "Suudi Arabistan",
+    "age": "57",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00050",
+    "country": "İspanya",
+    "age": "32",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00051",
+    "country": "Almanya",
+    "age": "60",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00052",
+    "country": "Almanya",
+    "age": "61",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00053",
+    "country": "Almanya",
+    "age": "47",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00054",
+    "country": "Almanya",
+    "age": "29",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00055",
+    "country": "Almanya",
+    "age": "27",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00056",
+    "country": "Fransa",
+    "age": "22",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00057",
+    "country": "Suudi Arabistan",
+    "age": "40",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00058",
+    "country": "Suudi Arabistan",
+    "age": "22",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00059",
+    "country": "İtalya",
+    "age": "55",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00060",
+    "country": "Hollanda",
+    "age": "73",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00061",
+    "country": "Almanya",
+    "age": "34",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00062",
+    "country": "Rusya",
+    "age": "64",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00063",
+    "country": "Almanya",
+    "age": "29",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00064",
+    "country": "Rusya",
+    "age": "45",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00065",
+    "country": "İtalya",
+    "age": "58",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00066",
+    "country": "İngiltere",
+    "age": "23",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00067",
+    "country": "Almanya",
+    "age": "60",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00068",
+    "country": "İtalya",
+    "age": "26",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00069",
+    "country": "Polonya",
+    "age": "53",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00070",
+    "country": "Almanya",
+    "age": "39",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00071",
+    "country": "Almanya",
+    "age": "29",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00072",
+    "country": "İtalya",
+    "age": "34",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00073",
+    "country": "Fransa",
+    "age": "66",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00074",
+    "country": "Almanya",
+    "age": "40",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00075",
+    "country": "İngiltere",
+    "age": "25",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00076",
+    "country": "Almanya",
+    "age": "53",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00077",
+    "country": "Fransa",
+    "age": "41",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00078",
+    "country": "Hollanda",
+    "age": "57",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00079",
+    "country": "Fransa",
+    "age": "43",
+    "gender": "Erkek",
+    "preferred_language": "Fransızca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00080",
+    "country": "Fransa",
+    "age": "25",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00081",
+    "country": "BAE",
+    "age": "25",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00082",
+    "country": "BAE",
+    "age": "30",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00083",
+    "country": "İngiltere",
+    "age": "63",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00084",
+    "country": "Almanya",
+    "age": "24",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00085",
+    "country": "BAE",
+    "age": "27",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00086",
+    "country": "Suudi Arabistan",
+    "age": "41",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00087",
+    "country": "Suudi Arabistan",
+    "age": "50",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00088",
+    "country": "Rusya",
+    "age": "32",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00089",
+    "country": "Rusya",
+    "age": "65",
+    "gender": "Kadın",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00090",
+    "country": "Fransa",
+    "age": "41",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00091",
+    "country": "İngiltere",
+    "age": "61",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00092",
+    "country": "Almanya",
+    "age": "49",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00093",
+    "country": "İngiltere",
+    "age": "64",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00094",
+    "country": "Rusya",
+    "age": "46",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00095",
+    "country": "Polonya",
+    "age": "24",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00096",
+    "country": "Rusya",
+    "age": "52",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00097",
+    "country": "Polonya",
+    "age": "62",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00098",
+    "country": "Hollanda",
+    "age": "37",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00099",
+    "country": "Fransa",
+    "age": "56",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00100",
+    "country": "Rusya",
+    "age": "50",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00101",
+    "country": "Almanya",
+    "age": "28",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00102",
+    "country": "İtalya",
+    "age": "64",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00103",
+    "country": "İspanya",
+    "age": "47",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00104",
+    "country": "İtalya",
+    "age": "39",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00105",
+    "country": "İngiltere",
+    "age": "53",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00106",
+    "country": "Suudi Arabistan",
+    "age": "46",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00107",
+    "country": "Suudi Arabistan",
+    "age": "41",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00108",
+    "country": "Hollanda",
+    "age": "55",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00109",
+    "country": "Suudi Arabistan",
+    "age": "59",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00110",
+    "country": "Almanya",
+    "age": "35",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00111",
+    "country": "Polonya",
+    "age": "64",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00112",
+    "country": "Almanya",
+    "age": "38",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00113",
+    "country": "BAE",
+    "age": "51",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00114",
+    "country": "İspanya",
+    "age": "51",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00115",
+    "country": "İspanya",
+    "age": "29",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00116",
+    "country": "İspanya",
+    "age": "68",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00117",
+    "country": "Almanya",
+    "age": "55",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00118",
+    "country": "Polonya",
+    "age": "69",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00119",
+    "country": "Rusya",
+    "age": "53",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00120",
+    "country": "BAE",
+    "age": "37",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00121",
+    "country": "İtalya",
+    "age": "33",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00122",
+    "country": "Suudi Arabistan",
+    "age": "72",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00123",
+    "country": "Rusya",
+    "age": "71",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00124",
+    "country": "İngiltere",
+    "age": "29",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00125",
+    "country": "Rusya",
+    "age": "70",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00126",
+    "country": "Fransa",
+    "age": "59",
+    "gender": "Erkek",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00127",
+    "country": "Hollanda",
+    "age": "38",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00128",
+    "country": "Fransa",
+    "age": "46",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00129",
+    "country": "Almanya",
+    "age": "74",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00130",
+    "country": "Almanya",
+    "age": "44",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00131",
+    "country": "Almanya",
+    "age": "55",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00132",
+    "country": "Almanya",
+    "age": "38",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00133",
+    "country": "Fransa",
+    "age": "44",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00134",
+    "country": "Suudi Arabistan",
+    "age": "73",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00135",
+    "country": "İngiltere",
+    "age": "73",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00136",
+    "country": "Almanya",
+    "age": "65",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00137",
+    "country": "İtalya",
+    "age": "58",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00138",
+    "country": "İngiltere",
+    "age": "70",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00139",
+    "country": "Almanya",
+    "age": "35",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00140",
+    "country": "Almanya",
+    "age": "31",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00141",
+    "country": "Suudi Arabistan",
+    "age": "23",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00142",
+    "country": "Almanya",
+    "age": "33",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00143",
+    "country": "İspanya",
+    "age": "50",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00144",
+    "country": "İspanya",
+    "age": "22",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00145",
+    "country": "Fransa",
+    "age": "69",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00146",
+    "country": "Almanya",
+    "age": "72",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00147",
+    "country": "İspanya",
+    "age": "28",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00148",
+    "country": "Polonya",
+    "age": "31",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00149",
+    "country": "Rusya",
+    "age": "64",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00150",
+    "country": "İngiltere",
+    "age": "30",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00151",
+    "country": "Rusya",
+    "age": "36",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00152",
+    "country": "Hollanda",
+    "age": "71",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00153",
+    "country": "İngiltere",
+    "age": "46",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00154",
+    "country": "İngiltere",
+    "age": "44",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00155",
+    "country": "İngiltere",
+    "age": "54",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00156",
+    "country": "Suudi Arabistan",
+    "age": "61",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00157",
+    "country": "İngiltere",
+    "age": "31",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00158",
+    "country": "İtalya",
+    "age": "57",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00159",
+    "country": "İngiltere",
+    "age": "63",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00160",
+    "country": "Polonya",
+    "age": "60",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00161",
+    "country": "İngiltere",
+    "age": "66",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00162",
+    "country": "İngiltere",
+    "age": "42",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00163",
+    "country": "Almanya",
+    "age": "63",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00164",
+    "country": "BAE",
+    "age": "48",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00165",
+    "country": "Suudi Arabistan",
+    "age": "73",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00166",
+    "country": "Hollanda",
+    "age": "29",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00167",
+    "country": "İngiltere",
+    "age": "40",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00168",
+    "country": "İngiltere",
+    "age": "51",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00169",
+    "country": "İtalya",
+    "age": "58",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00170",
+    "country": "Almanya",
+    "age": "34",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00171",
+    "country": "Hollanda",
+    "age": "68",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00172",
+    "country": "Almanya",
+    "age": "55",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00173",
+    "country": "Fransa",
+    "age": "49",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00174",
+    "country": "İtalya",
+    "age": "50",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00175",
+    "country": "İngiltere",
+    "age": "30",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00176",
+    "country": "Suudi Arabistan",
+    "age": "38",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00177",
+    "country": "İtalya",
+    "age": "23",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00178",
+    "country": "Suudi Arabistan",
+    "age": "37",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00179",
+    "country": "Suudi Arabistan",
+    "age": "33",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00180",
+    "country": "İtalya",
+    "age": "26",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00181",
+    "country": "İngiltere",
+    "age": "61",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00182",
+    "country": "İtalya",
+    "age": "28",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00183",
+    "country": "İspanya",
+    "age": "55",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00184",
+    "country": "Fransa",
+    "age": "31",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00185",
+    "country": "İngiltere",
+    "age": "25",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00186",
+    "country": "Almanya",
+    "age": "69",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00187",
+    "country": "Fransa",
+    "age": "24",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00188",
+    "country": "Polonya",
+    "age": "70",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00189",
+    "country": "Hollanda",
+    "age": "36",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00190",
+    "country": "İtalya",
+    "age": "74",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00191",
+    "country": "Almanya",
+    "age": "29",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00192",
+    "country": "Hollanda",
+    "age": "31",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00193",
+    "country": "İngiltere",
+    "age": "29",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00194",
+    "country": "Almanya",
+    "age": "54",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00195",
+    "country": "İspanya",
+    "age": "51",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00196",
+    "country": "Almanya",
+    "age": "52",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00197",
+    "country": "Suudi Arabistan",
+    "age": "58",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00198",
+    "country": "BAE",
+    "age": "56",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00199",
+    "country": "Suudi Arabistan",
+    "age": "42",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00200",
+    "country": "Suudi Arabistan",
+    "age": "65",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00201",
+    "country": "Fransa",
+    "age": "71",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00202",
+    "country": "Rusya",
+    "age": "65",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00203",
+    "country": "Almanya",
+    "age": "63",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00204",
+    "country": "Rusya",
+    "age": "52",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00205",
+    "country": "İngiltere",
+    "age": "44",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00206",
+    "country": "Hollanda",
+    "age": "62",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00207",
+    "country": "Almanya",
+    "age": "38",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00208",
+    "country": "İtalya",
+    "age": "59",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00209",
+    "country": "Almanya",
+    "age": "61",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00210",
+    "country": "İspanya",
+    "age": "68",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00211",
+    "country": "Almanya",
+    "age": "42",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00212",
+    "country": "İngiltere",
+    "age": "47",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00213",
+    "country": "İngiltere",
+    "age": "26",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00214",
+    "country": "Fransa",
+    "age": "59",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00215",
+    "country": "İspanya",
+    "age": "35",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00216",
+    "country": "Polonya",
+    "age": "52",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00217",
+    "country": "Almanya",
+    "age": "31",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00218",
+    "country": "Almanya",
+    "age": "61",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00219",
+    "country": "İspanya",
+    "age": "74",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00220",
+    "country": "Almanya",
+    "age": "37",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00221",
+    "country": "Hollanda",
+    "age": "42",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00222",
+    "country": "İspanya",
+    "age": "33",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00223",
+    "country": "İngiltere",
+    "age": "24",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00224",
+    "country": "Rusya",
+    "age": "57",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00225",
+    "country": "Hollanda",
+    "age": "47",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00226",
+    "country": "Almanya",
+    "age": "38",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00227",
+    "country": "Fransa",
+    "age": "44",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00228",
+    "country": "İngiltere",
+    "age": "24",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00229",
+    "country": "Polonya",
+    "age": "35",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00230",
+    "country": "Polonya",
+    "age": "44",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00231",
+    "country": "Suudi Arabistan",
+    "age": "43",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00232",
+    "country": "İngiltere",
+    "age": "32",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00233",
+    "country": "Hollanda",
+    "age": "65",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00234",
+    "country": "İngiltere",
+    "age": "24",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00235",
+    "country": "Hollanda",
+    "age": "52",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00236",
+    "country": "Rusya",
+    "age": "49",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00237",
+    "country": "İngiltere",
+    "age": "30",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00238",
+    "country": "Fransa",
+    "age": "25",
+    "gender": "Erkek",
+    "preferred_language": "Fransızca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00239",
+    "country": "Suudi Arabistan",
+    "age": "44",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00240",
+    "country": "Suudi Arabistan",
+    "age": "73",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00241",
+    "country": "İngiltere",
+    "age": "32",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00242",
+    "country": "Fransa",
+    "age": "44",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00243",
+    "country": "Rusya",
+    "age": "50",
+    "gender": "Kadın",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00244",
+    "country": "Fransa",
+    "age": "34",
+    "gender": "Erkek",
+    "preferred_language": "Fransızca",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00245",
+    "country": "İngiltere",
+    "age": "53",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00246",
+    "country": "Polonya",
+    "age": "35",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00247",
+    "country": "İngiltere",
+    "age": "44",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00248",
+    "country": "Fransa",
+    "age": "46",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00249",
+    "country": "Polonya",
+    "age": "55",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00250",
+    "country": "Rusya",
+    "age": "62",
+    "gender": "Kadın",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00251",
+    "country": "İspanya",
+    "age": "58",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00252",
+    "country": "İtalya",
+    "age": "71",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00253",
+    "country": "Rusya",
+    "age": "26",
+    "gender": "Kadın",
+    "preferred_language": "Rusça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00254",
+    "country": "Fransa",
+    "age": "55",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00255",
+    "country": "Almanya",
+    "age": "22",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00256",
+    "country": "Almanya",
+    "age": "33",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00257",
+    "country": "İngiltere",
+    "age": "53",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00258",
+    "country": "İngiltere",
+    "age": "36",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00259",
+    "country": "Polonya",
+    "age": "60",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00260",
+    "country": "Almanya",
+    "age": "73",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00261",
+    "country": "Suudi Arabistan",
+    "age": "57",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00262",
+    "country": "Rusya",
+    "age": "60",
+    "gender": "Kadın",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00263",
+    "country": "Fransa",
+    "age": "70",
+    "gender": "Erkek",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00264",
+    "country": "İngiltere",
+    "age": "48",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00265",
+    "country": "İngiltere",
+    "age": "68",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00266",
+    "country": "Rusya",
+    "age": "37",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00267",
+    "country": "Almanya",
+    "age": "67",
+    "gender": "Kadın",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00268",
+    "country": "Almanya",
+    "age": "70",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00269",
+    "country": "Suudi Arabistan",
+    "age": "58",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00270",
+    "country": "Suudi Arabistan",
+    "age": "36",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00271",
+    "country": "İtalya",
+    "age": "56",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00272",
+    "country": "Fransa",
+    "age": "65",
+    "gender": "Erkek",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00273",
+    "country": "Fransa",
+    "age": "39",
+    "gender": "Erkek",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00274",
+    "country": "Rusya",
+    "age": "26",
+    "gender": "Erkek",
+    "preferred_language": "Rusça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00275",
+    "country": "BAE",
+    "age": "53",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00276",
+    "country": "İngiltere",
+    "age": "69",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00277",
+    "country": "Rusya",
+    "age": "71",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00278",
+    "country": "İngiltere",
+    "age": "67",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00279",
+    "country": "Fransa",
+    "age": "67",
+    "gender": "Kadın",
+    "preferred_language": "Fransızca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00280",
+    "country": "İngiltere",
+    "age": "54",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00281",
+    "country": "İspanya",
+    "age": "22",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00282",
+    "country": "Almanya",
+    "age": "49",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00283",
+    "country": "İspanya",
+    "age": "70",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00284",
+    "country": "Almanya",
+    "age": "51",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00285",
+    "country": "Rusya",
+    "age": "48",
+    "gender": "Kadın",
+    "preferred_language": "Rusça",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00286",
+    "country": "Hollanda",
+    "age": "23",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00287",
+    "country": "Suudi Arabistan",
+    "age": "23",
+    "gender": "Kadın",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00288",
+    "country": "Almanya",
+    "age": "61",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00289",
+    "country": "Hollanda",
+    "age": "69",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00290",
+    "country": "Almanya",
+    "age": "63",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00291",
+    "country": "Almanya",
+    "age": "56",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00292",
+    "country": "İngiltere",
+    "age": "32",
+    "gender": "Erkek",
+    "preferred_language": "İngilizce",
+    "companion_count": "0"
+  },
+  {
+    "patient_id": "PAT-00293",
+    "country": "Almanya",
+    "age": "27",
+    "gender": "Erkek",
+    "preferred_language": "Almanca",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00294",
+    "country": "Suudi Arabistan",
+    "age": "69",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00295",
+    "country": "Hollanda",
+    "age": "59",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  },
+  {
+    "patient_id": "PAT-00296",
+    "country": "İngiltere",
+    "age": "33",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00297",
+    "country": "Suudi Arabistan",
+    "age": "64",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00298",
+    "country": "İngiltere",
+    "age": "27",
+    "gender": "Belirtilmemiş",
+    "preferred_language": "İngilizce",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00299",
+    "country": "BAE",
+    "age": "26",
+    "gender": "Erkek",
+    "preferred_language": "Arapça",
+    "companion_count": "1"
+  },
+  {
+    "patient_id": "PAT-00300",
+    "country": "İngiltere",
+    "age": "43",
+    "gender": "Kadın",
+    "preferred_language": "İngilizce",
+    "companion_count": "2"
+  }
+]

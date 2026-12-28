@@ -1,0 +1,301 @@
+flight_id,trip_id,origin_country,destination_city,airline,scheduled_arrival,delay_minutes,flight_cost_eur
+FLT-00001,TRP-00001,Rusya,İstanbul,Pegasus,2025-02-17 16:00,29,455.12
+FLT-00002,TRP-00002,Hollanda,Ankara,Pegasus,2025-11-14 18:00,42,632.32
+FLT-00003,TRP-00003,İspanya,İstanbul,AJet,2025-05-14 12:00,108,329.05
+FLT-00004,TRP-00004,Suudi Arabistan,İzmir,Pegasus,2025-01-04 11:00,33,875.22
+FLT-00005,TRP-00005,BAE,İzmir,Turkish Airlines,2025-03-18 17:00,0,605.12
+FLT-00006,TRP-00006,Rusya,Ankara,SunExpress,2025-04-25 10:00,90,1342.15
+FLT-00007,TRP-00007,Suudi Arabistan,İstanbul,SunExpress,2025-02-04 11:00,33,1082.57
+FLT-00008,TRP-00008,İtalya,İzmir,SunExpress,2025-08-24 13:00,0,288.99
+FLT-00009,TRP-00009,Suudi Arabistan,İzmir,Lufthansa,2025-11-07 08:00,0,604.64
+FLT-00010,TRP-00010,Almanya,İzmir,Lufthansa,2025-05-03 18:00,0,854.48
+FLT-00011,TRP-00011,İngiltere,Antalya,AJet,2025-02-24 14:00,0,385.83
+FLT-00012,TRP-00012,Hollanda,Antalya,Lufthansa,2025-11-24 18:00,0,315.59
+FLT-00013,TRP-00013,İtalya,İzmir,Turkish Airlines,2025-02-26 10:00,0,299.04
+FLT-00014,TRP-00014,Suudi Arabistan,Antalya,Turkish Airlines,2025-10-20 11:00,23,1014.25
+FLT-00015,TRP-00015,Rusya,Antalya,Lufthansa,2025-04-02 15:00,0,1127.04
+FLT-00016,TRP-00016,BAE,İzmir,Turkish Airlines,2025-04-17 17:00,179,595.3
+FLT-00017,TRP-00017,BAE,Antalya,Lufthansa,2025-05-15 11:00,0,610.49
+FLT-00018,TRP-00018,İngiltere,Antalya,Turkish Airlines,2025-03-16 14:00,60,375.63
+FLT-00019,TRP-00019,İtalya,İstanbul,Turkish Airlines,2025-10-13 13:00,15,333.35
+FLT-00020,TRP-00020,BAE,İzmir,AJet,2025-07-24 18:00,160,1174.88
+FLT-00021,TRP-00021,BAE,Ankara,AJet,2025-10-27 10:00,11,535.26
+FLT-00022,TRP-00022,İngiltere,Ankara,Pegasus,2025-11-21 10:00,36,346.35
+FLT-00023,TRP-00023,Polonya,Ankara,Pegasus,2025-04-06 17:00,30,302.43
+FLT-00024,TRP-00024,Almanya,Antalya,SunExpress,2025-04-08 09:00,0,354.26
+FLT-00025,TRP-00025,İngiltere,Antalya,Lufthansa,2025-07-21 10:00,38,364.22
+FLT-00026,TRP-00026,BAE,Antalya,Lufthansa,2025-04-11 12:00,0,1027.24
+FLT-00027,TRP-00027,Almanya,İstanbul,Turkish Airlines,2025-09-16 15:00,40,748.83
+FLT-00028,TRP-00028,İspanya,Antalya,Lufthansa,2025-06-27 17:00,0,608.57
+FLT-00029,TRP-00029,İspanya,İzmir,Turkish Airlines,2025-05-05 09:00,0,334.87
+FLT-00030,TRP-00030,Almanya,İstanbul,AJet,2025-12-13 16:00,0,297.79
+FLT-00031,TRP-00031,Hollanda,Ankara,AJet,2025-03-27 18:00,92,723.92
+FLT-00032,TRP-00032,Suudi Arabistan,İstanbul,SunExpress,2025-11-10 16:00,0,506.11
+FLT-00033,TRP-00033,Suudi Arabistan,Ankara,Turkish Airlines,2025-06-14 10:00,202,1097.98
+FLT-00034,TRP-00034,Almanya,Ankara,SunExpress,2025-06-13 12:00,50,327.78
+FLT-00035,TRP-00035,Hollanda,İstanbul,SunExpress,2025-09-21 17:00,0,677.86
+FLT-00036,TRP-00036,BAE,İstanbul,SunExpress,2025-12-03 17:00,0,1350.59
+FLT-00037,TRP-00037,İtalya,İstanbul,Turkish Airlines,2025-12-19 11:00,0,564.97
+FLT-00038,TRP-00038,Suudi Arabistan,Antalya,Lufthansa,2025-08-21 08:00,0,1260.99
+FLT-00039,TRP-00039,Almanya,İstanbul,AJet,2025-11-25 18:00,110,1006.61
+FLT-00040,TRP-00040,İtalya,İzmir,Pegasus,2025-09-17 09:00,0,557.11
+FLT-00041,TRP-00041,Rusya,İzmir,Turkish Airlines,2025-04-15 09:00,212,471.05
+FLT-00042,TRP-00042,İngiltere,İzmir,AJet,2025-06-04 15:00,0,428.04
+FLT-00043,TRP-00043,İtalya,İzmir,Lufthansa,2025-04-18 10:00,0,665.86
+FLT-00044,TRP-00044,Suudi Arabistan,Antalya,SunExpress,2025-08-22 15:00,0,876.75
+FLT-00045,TRP-00045,BAE,Ankara,Turkish Airlines,2025-06-26 13:00,64,1009.87
+FLT-00046,TRP-00046,Suudi Arabistan,İstanbul,Pegasus,2025-10-14 13:00,31,875.57
+FLT-00047,TRP-00047,Almanya,Antalya,Turkish Airlines,2025-03-11 18:00,0,427.4
+FLT-00048,TRP-00048,Almanya,İstanbul,Pegasus,2025-11-26 14:00,0,1264.8
+FLT-00049,TRP-00049,Suudi Arabistan,Antalya,Lufthansa,2025-02-06 17:00,0,932.06
+FLT-00050,TRP-00050,İspanya,Antalya,Turkish Airlines,2025-05-19 14:00,0,645.89
+FLT-00051,TRP-00051,Almanya,İstanbul,Lufthansa,2025-03-23 10:00,0,303.76
+FLT-00052,TRP-00052,Almanya,İstanbul,Pegasus,2025-08-18 18:00,0,289.99
+FLT-00053,TRP-00053,Almanya,İstanbul,Turkish Airlines,2025-08-05 14:00,0,1062.71
+FLT-00054,TRP-00054,Almanya,İstanbul,Turkish Airlines,2025-08-26 18:00,10,949.05
+FLT-00055,TRP-00055,Almanya,Antalya,Lufthansa,2025-12-27 13:00,0,625.34
+FLT-00056,TRP-00056,Fransa,İstanbul,Turkish Airlines,2025-11-11 10:00,0,659.64
+FLT-00057,TRP-00057,Suudi Arabistan,İzmir,SunExpress,2025-05-05 09:00,35,1494.39
+FLT-00058,TRP-00058,Suudi Arabistan,İstanbul,Pegasus,2025-06-07 13:00,0,1916.77
+FLT-00059,TRP-00059,İtalya,İstanbul,Lufthansa,2025-07-27 13:00,18,756.84
+FLT-00060,TRP-00060,Hollanda,Antalya,AJet,2025-06-08 09:00,0,373.44
+FLT-00061,TRP-00061,Almanya,İstanbul,Lufthansa,2025-10-03 09:00,0,345.83
+FLT-00062,TRP-00062,Rusya,Antalya,Pegasus,2025-01-19 10:00,0,1038.37
+FLT-00063,TRP-00063,Almanya,İstanbul,Turkish Airlines,2025-11-13 15:00,207,368.87
+FLT-00064,TRP-00064,Rusya,İstanbul,Pegasus,2025-12-25 14:00,0,730.43
+FLT-00065,TRP-00065,İtalya,Antalya,AJet,2025-02-09 09:00,0,622.13
+FLT-00066,TRP-00066,İngiltere,İzmir,AJet,2025-08-04 08:00,0,770.41
+FLT-00067,TRP-00067,Almanya,İstanbul,AJet,2025-04-23 12:00,0,851.72
+FLT-00068,TRP-00068,İtalya,İzmir,Turkish Airlines,2025-05-17 18:00,42,738.81
+FLT-00069,TRP-00069,Polonya,Antalya,Lufthansa,2025-08-24 16:00,0,267.31
+FLT-00070,TRP-00070,Almanya,Antalya,Pegasus,2025-07-20 12:00,0,409.02
+FLT-00071,TRP-00071,Almanya,İstanbul,SunExpress,2025-09-05 14:00,0,658.53
+FLT-00072,TRP-00072,İtalya,İzmir,Lufthansa,2025-11-11 14:00,0,284.18
+FLT-00073,TRP-00073,Fransa,İstanbul,AJet,2025-09-27 08:00,0,730.94
+FLT-00074,TRP-00074,Almanya,Antalya,Pegasus,2025-07-04 12:00,31,695.55
+FLT-00075,TRP-00075,İngiltere,Antalya,Lufthansa,2025-03-23 13:00,0,478.33
+FLT-00076,TRP-00076,Almanya,İstanbul,Pegasus,2025-08-05 18:00,0,656.65
+FLT-00077,TRP-00077,Fransa,Antalya,Pegasus,2025-05-22 18:00,0,948.95
+FLT-00078,TRP-00078,Hollanda,Antalya,SunExpress,2025-08-21 11:00,29,368.96
+FLT-00079,TRP-00079,Fransa,İstanbul,AJet,2025-02-15 10:00,0,1317.41
+FLT-00080,TRP-00080,Fransa,İstanbul,Turkish Airlines,2025-01-14 15:00,0,715.72
+FLT-00081,TRP-00081,BAE,Ankara,SunExpress,2025-09-05 13:00,168,511.21
+FLT-00082,TRP-00082,BAE,İzmir,Turkish Airlines,2025-05-24 08:00,0,602.99
+FLT-00083,TRP-00083,İngiltere,İstanbul,Lufthansa,2025-11-15 10:00,72,661.21
+FLT-00084,TRP-00084,Almanya,İstanbul,SunExpress,2025-08-18 15:00,0,292.33
+FLT-00085,TRP-00085,BAE,Ankara,AJet,2025-09-04 12:00,26,1277.18
+FLT-00086,TRP-00086,Suudi Arabistan,İstanbul,Pegasus,2025-09-26 15:00,81,1193.87
+FLT-00087,TRP-00087,Suudi Arabistan,İstanbul,Lufthansa,2025-05-26 10:00,18,1181.42
+FLT-00088,TRP-00088,Rusya,İzmir,Pegasus,2025-08-12 16:00,0,804.46
+FLT-00089,TRP-00089,Rusya,İstanbul,Turkish Airlines,2025-09-07 18:00,25,858.13
+FLT-00090,TRP-00090,Fransa,İstanbul,AJet,2025-05-10 16:00,21,821.37
+FLT-00091,TRP-00091,İngiltere,İzmir,SunExpress,2025-08-13 10:00,0,897.6
+FLT-00092,TRP-00092,Almanya,İstanbul,Lufthansa,2025-10-19 17:00,0,1226.54
+FLT-00093,TRP-00093,İngiltere,Antalya,AJet,2025-11-07 11:00,0,849.03
+FLT-00094,TRP-00094,Rusya,İstanbul,SunExpress,2025-09-27 10:00,104,513.07
+FLT-00095,TRP-00095,Polonya,Ankara,Pegasus,2025-06-25 12:00,19,751.04
+FLT-00096,TRP-00096,Rusya,İstanbul,Pegasus,2025-11-12 12:00,0,1030.01
+FLT-00097,TRP-00097,Polonya,Antalya,SunExpress,2025-04-23 12:00,0,358.17
+FLT-00098,TRP-00098,Hollanda,İstanbul,Lufthansa,2025-02-25 12:00,20,439.02
+FLT-00099,TRP-00099,Fransa,Antalya,AJet,2025-12-05 08:00,59,336.28
+FLT-00100,TRP-00100,Rusya,İstanbul,SunExpress,2025-04-22 13:00,0,833.59
+FLT-00101,TRP-00101,Almanya,İzmir,Pegasus,2025-06-23 14:00,0,362.74
+FLT-00102,TRP-00102,İtalya,Ankara,Pegasus,2025-08-22 14:00,36,358.81
+FLT-00103,TRP-00103,İspanya,İstanbul,Turkish Airlines,2025-10-06 09:00,0,625.66
+FLT-00104,TRP-00104,İtalya,İstanbul,AJet,2025-05-01 12:00,73,680.48
+FLT-00105,TRP-00105,İngiltere,İzmir,Lufthansa,2025-12-20 15:00,50,384.51
+FLT-00106,TRP-00106,Suudi Arabistan,Ankara,AJet,2025-11-09 09:00,0,575.42
+FLT-00107,TRP-00107,Suudi Arabistan,Antalya,Lufthansa,2025-05-08 11:00,0,545.45
+FLT-00108,TRP-00108,Hollanda,İzmir,SunExpress,2025-04-17 11:00,0,367.98
+FLT-00109,TRP-00109,Suudi Arabistan,İstanbul,Turkish Airlines,2025-12-26 15:00,0,1235.95
+FLT-00110,TRP-00110,Almanya,İstanbul,Pegasus,2025-11-24 16:00,0,369.26
+FLT-00111,TRP-00111,Polonya,Antalya,AJet,2025-08-11 15:00,0,263.68
+FLT-00112,TRP-00112,Almanya,İstanbul,AJet,2025-05-17 13:00,0,1086.28
+FLT-00113,TRP-00113,BAE,Antalya,AJet,2025-06-05 12:00,92,893.98
+FLT-00114,TRP-00114,İspanya,Antalya,Turkish Airlines,2025-02-23 10:00,115,960.75
+FLT-00115,TRP-00115,İspanya,İstanbul,Pegasus,2025-07-11 08:00,0,754.97
+FLT-00116,TRP-00116,İspanya,İstanbul,AJet,2025-07-14 15:00,48,1034.62
+FLT-00117,TRP-00117,Almanya,İstanbul,Pegasus,2025-09-19 10:00,0,391.08
+FLT-00118,TRP-00118,Polonya,Antalya,Lufthansa,2025-06-15 12:00,0,602.67
+FLT-00119,TRP-00119,Rusya,Ankara,SunExpress,2025-11-26 11:00,166,765.8
+FLT-00120,TRP-00120,BAE,İzmir,Pegasus,2025-01-18 08:00,88,479
+FLT-00121,TRP-00121,İtalya,Antalya,Turkish Airlines,2025-06-10 09:00,0,699.4
+FLT-00122,TRP-00122,Suudi Arabistan,İstanbul,Pegasus,2025-10-16 16:00,38,1768.24
+FLT-00123,TRP-00123,Rusya,İstanbul,Turkish Airlines,2025-02-27 13:00,181,1297.47
+FLT-00124,TRP-00124,İngiltere,İstanbul,Turkish Airlines,2025-04-27 16:00,0,383.58
+FLT-00125,TRP-00125,Rusya,Antalya,Turkish Airlines,2025-07-16 10:00,0,1138.39
+FLT-00126,TRP-00126,Fransa,İzmir,Lufthansa,2025-02-19 16:00,0,894.69
+FLT-00127,TRP-00127,Hollanda,Antalya,Lufthansa,2025-04-08 17:00,218,1316.56
+FLT-00128,TRP-00128,Fransa,İstanbul,Turkish Airlines,2025-04-15 13:00,0,715.38
+FLT-00129,TRP-00129,Almanya,İzmir,Lufthansa,2025-10-13 11:00,61,933.66
+FLT-00130,TRP-00130,Almanya,Antalya,Turkish Airlines,2025-06-15 12:00,24,781.51
+FLT-00131,TRP-00131,Almanya,Antalya,SunExpress,2025-03-26 13:00,0,743.39
+FLT-00132,TRP-00132,Almanya,İstanbul,Turkish Airlines,2025-07-11 17:00,0,299.42
+FLT-00133,TRP-00133,Fransa,Ankara,Pegasus,2025-05-18 12:00,0,367.84
+FLT-00134,TRP-00134,Suudi Arabistan,Antalya,AJet,2025-01-06 11:00,0,870.09
+FLT-00135,TRP-00135,İngiltere,Antalya,SunExpress,2025-04-04 15:00,0,884.49
+FLT-00136,TRP-00136,Almanya,İstanbul,Turkish Airlines,2025-08-08 09:00,0,835.3
+FLT-00137,TRP-00137,İtalya,İstanbul,AJet,2025-07-18 10:00,0,1014.81
+FLT-00138,TRP-00138,İngiltere,İstanbul,Turkish Airlines,2025-12-24 10:00,23,707.31
+FLT-00139,TRP-00139,Almanya,Antalya,Lufthansa,2025-05-07 11:00,0,843.78
+FLT-00140,TRP-00140,Almanya,İstanbul,Lufthansa,2025-06-13 10:00,0,750.87
+FLT-00141,TRP-00141,Suudi Arabistan,Ankara,SunExpress,2025-12-03 13:00,81,980.06
+FLT-00142,TRP-00142,Almanya,İstanbul,Turkish Airlines,2025-09-11 16:00,0,1028.59
+FLT-00143,TRP-00143,İspanya,İzmir,SunExpress,2025-06-21 18:00,128,709.47
+FLT-00144,TRP-00144,İspanya,İstanbul,SunExpress,2025-07-26 13:00,90,317.61
+FLT-00145,TRP-00145,Fransa,Antalya,Turkish Airlines,2025-12-03 14:00,0,404.01
+FLT-00146,TRP-00146,Almanya,Ankara,Lufthansa,2025-06-17 18:00,42,727.64
+FLT-00147,TRP-00147,İspanya,İstanbul,AJet,2025-04-09 17:00,29,423.84
+FLT-00148,TRP-00148,Polonya,İstanbul,SunExpress,2025-10-22 11:00,0,257
+FLT-00149,TRP-00149,Rusya,İzmir,Lufthansa,2025-10-10 08:00,0,995.14
+FLT-00150,TRP-00150,İngiltere,İzmir,Lufthansa,2025-11-18 13:00,0,903.43
+FLT-00151,TRP-00151,Rusya,İzmir,Turkish Airlines,2025-04-23 16:00,0,988.02
+FLT-00152,TRP-00152,Hollanda,İstanbul,Lufthansa,2025-03-12 17:00,0,874.4
+FLT-00153,TRP-00153,İngiltere,İstanbul,Pegasus,2025-04-13 18:00,42,1415.22
+FLT-00154,TRP-00154,İngiltere,Antalya,Lufthansa,2025-09-15 08:00,0,435.34
+FLT-00155,TRP-00155,İngiltere,Antalya,AJet,2025-04-13 10:00,69,364.39
+FLT-00156,TRP-00156,Suudi Arabistan,Antalya,SunExpress,2025-09-10 15:00,38,559.02
+FLT-00157,TRP-00157,İngiltere,İzmir,Lufthansa,2025-01-01 12:00,0,921.12
+FLT-00158,TRP-00158,İtalya,Antalya,Lufthansa,2025-02-21 14:00,0,359.17
+FLT-00159,TRP-00159,İngiltere,Ankara,SunExpress,2025-07-03 18:00,0,456.08
+FLT-00160,TRP-00160,Polonya,Ankara,Turkish Airlines,2025-12-15 12:00,40,342.87
+FLT-00161,TRP-00161,İngiltere,Ankara,Pegasus,2025-04-07 17:00,259,364.47
+FLT-00162,TRP-00162,İngiltere,İzmir,SunExpress,2025-11-06 17:00,0,705.89
+FLT-00163,TRP-00163,Almanya,İstanbul,Turkish Airlines,2025-07-03 11:00,0,366.15
+FLT-00164,TRP-00164,BAE,İzmir,AJet,2025-01-24 14:00,0,1055.33
+FLT-00165,TRP-00165,Suudi Arabistan,İstanbul,Lufthansa,2025-06-19 08:00,0,1232.26
+FLT-00166,TRP-00166,Hollanda,Antalya,Turkish Airlines,2025-06-01 09:00,0,595.52
+FLT-00167,TRP-00167,İngiltere,İstanbul,Pegasus,2025-07-27 13:00,27,652
+FLT-00168,TRP-00168,İngiltere,Antalya,Turkish Airlines,2025-10-15 16:00,14,334.08
+FLT-00169,TRP-00169,İtalya,Ankara,Turkish Airlines,2025-09-24 16:00,102,349.86
+FLT-00170,TRP-00170,Almanya,İstanbul,Lufthansa,2025-08-12 10:00,0,300.56
+FLT-00171,TRP-00171,Hollanda,İstanbul,Lufthansa,2025-05-06 15:00,0,607.9
+FLT-00172,TRP-00172,Almanya,Antalya,Turkish Airlines,2025-03-22 13:00,32,342.51
+FLT-00173,TRP-00173,Fransa,Antalya,SunExpress,2025-07-09 11:00,0,1362.48
+FLT-00174,TRP-00174,İtalya,İstanbul,SunExpress,2025-03-12 13:00,180,1105.25
+FLT-00175,TRP-00175,İngiltere,İzmir,Turkish Airlines,2025-10-21 14:00,0,477.96
+FLT-00176,TRP-00176,Suudi Arabistan,Antalya,Lufthansa,2025-09-21 14:00,0,548.43
+FLT-00177,TRP-00177,İtalya,İstanbul,Lufthansa,2025-01-16 18:00,0,308.11
+FLT-00178,TRP-00178,Suudi Arabistan,Antalya,SunExpress,2025-09-15 10:00,0,642.22
+FLT-00179,TRP-00179,Suudi Arabistan,İstanbul,Lufthansa,2025-05-18 18:00,0,1217.58
+FLT-00180,TRP-00180,İtalya,İzmir,Pegasus,2025-09-05 13:00,0,638
+FLT-00181,TRP-00181,İngiltere,Ankara,Turkish Airlines,2025-04-22 09:00,0,475.71
+FLT-00182,TRP-00182,İtalya,İstanbul,AJet,2025-06-24 09:00,161,309.48
+FLT-00183,TRP-00183,İspanya,İstanbul,AJet,2025-09-08 16:00,31,846.21
+FLT-00184,TRP-00184,Fransa,İstanbul,AJet,2025-06-20 18:00,0,475.33
+FLT-00185,TRP-00185,İngiltere,İstanbul,AJet,2025-08-05 17:00,22,948.12
+FLT-00186,TRP-00186,Almanya,İzmir,Pegasus,2025-07-05 16:00,32,312.55
+FLT-00187,TRP-00187,Fransa,İstanbul,Pegasus,2025-05-23 16:00,0,975.53
+FLT-00188,TRP-00188,Polonya,Ankara,Lufthansa,2025-09-25 16:00,22,373
+FLT-00189,TRP-00189,Hollanda,Antalya,Lufthansa,2025-05-19 17:00,0,366.48
+FLT-00190,TRP-00190,İtalya,İstanbul,Lufthansa,2025-09-12 15:00,0,299
+FLT-00191,TRP-00191,Almanya,Antalya,Pegasus,2025-06-26 15:00,38,609.19
+FLT-00192,TRP-00192,Hollanda,Ankara,AJet,2025-08-17 08:00,0,403.87
+FLT-00193,TRP-00193,İngiltere,Antalya,Turkish Airlines,2025-03-27 17:00,0,449.91
+FLT-00194,TRP-00194,Almanya,İzmir,SunExpress,2025-02-23 08:00,0,746.42
+FLT-00195,TRP-00195,İspanya,İzmir,AJet,2025-02-01 17:00,29,338.27
+FLT-00196,TRP-00196,Almanya,İzmir,Pegasus,2025-09-25 09:00,20,1025.75
+FLT-00197,TRP-00197,Suudi Arabistan,Antalya,Pegasus,2025-08-15 14:00,0,1097.33
+FLT-00198,TRP-00198,BAE,İstanbul,SunExpress,2025-03-02 15:00,0,546.8
+FLT-00199,TRP-00199,Suudi Arabistan,Antalya,Lufthansa,2025-08-12 15:00,0,994.39
+FLT-00200,TRP-00200,Suudi Arabistan,İstanbul,Lufthansa,2025-07-03 15:00,0,479.36
+FLT-00201,TRP-00201,Fransa,İzmir,AJet,2025-11-03 14:00,224,348.67
+FLT-00202,TRP-00202,Rusya,Antalya,Turkish Airlines,2025-03-07 18:00,71,1027.34
+FLT-00203,TRP-00203,Almanya,Antalya,Pegasus,2025-06-19 17:00,0,364.43
+FLT-00204,TRP-00204,Rusya,Antalya,Lufthansa,2025-10-18 16:00,0,970.96
+FLT-00205,TRP-00205,İngiltere,İstanbul,SunExpress,2025-09-24 12:00,0,938.51
+FLT-00206,TRP-00206,Hollanda,İstanbul,Turkish Airlines,2025-04-19 17:00,35,631.01
+FLT-00207,TRP-00207,Almanya,İzmir,AJet,2025-11-19 09:00,0,775.51
+FLT-00208,TRP-00208,İtalya,İstanbul,Turkish Airlines,2025-07-24 14:00,0,610.34
+FLT-00209,TRP-00209,Almanya,İzmir,Turkish Airlines,2025-07-10 13:00,0,403.32
+FLT-00210,TRP-00210,İspanya,Antalya,Lufthansa,2025-07-05 12:00,0,410.02
+FLT-00211,TRP-00211,Almanya,Ankara,Turkish Airlines,2025-03-26 09:00,0,616.17
+FLT-00212,TRP-00212,İngiltere,Ankara,Pegasus,2025-10-01 12:00,0,800.09
+FLT-00213,TRP-00213,İngiltere,Ankara,Lufthansa,2025-10-19 14:00,14,839.97
+FLT-00214,TRP-00214,Fransa,İzmir,Pegasus,2025-09-04 18:00,99,342.69
+FLT-00215,TRP-00215,İspanya,İstanbul,Pegasus,2025-04-05 18:00,84,384.2
+FLT-00216,TRP-00216,Polonya,İstanbul,Pegasus,2025-08-01 10:00,35,516.18
+FLT-00217,TRP-00217,Almanya,İstanbul,Lufthansa,2025-04-10 09:00,192,819.89
+FLT-00218,TRP-00218,Almanya,İstanbul,Turkish Airlines,2025-12-18 08:00,0,377.78
+FLT-00219,TRP-00219,İspanya,İstanbul,Turkish Airlines,2025-07-26 16:00,0,402.8
+FLT-00220,TRP-00220,Almanya,Antalya,AJet,2025-05-23 18:00,0,345.15
+FLT-00221,TRP-00221,Hollanda,Antalya,Pegasus,2025-06-17 12:00,0,915.55
+FLT-00222,TRP-00222,İspanya,İstanbul,Pegasus,2025-01-03 14:00,0,730.74
+FLT-00223,TRP-00223,İngiltere,Ankara,Pegasus,2025-10-03 11:00,0,823.86
+FLT-00224,TRP-00224,Rusya,Ankara,Lufthansa,2025-06-26 12:00,0,827.11
+FLT-00225,TRP-00225,Hollanda,İzmir,SunExpress,2025-07-07 13:00,0,668.46
+FLT-00226,TRP-00226,Almanya,İzmir,Turkish Airlines,2025-10-17 15:00,0,352.38
+FLT-00227,TRP-00227,Fransa,İstanbul,Lufthansa,2025-07-03 11:00,0,673.86
+FLT-00228,TRP-00228,İngiltere,Ankara,Pegasus,2025-12-24 11:00,27,465.61
+FLT-00229,TRP-00229,Polonya,İstanbul,Pegasus,2025-03-08 15:00,96,690.69
+FLT-00230,TRP-00230,Polonya,Ankara,Lufthansa,2025-08-07 18:00,0,555.85
+FLT-00231,TRP-00231,Suudi Arabistan,İstanbul,Lufthansa,2025-03-27 11:00,0,1710.85
+FLT-00232,TRP-00232,İngiltere,Ankara,SunExpress,2025-03-14 13:00,0,736.15
+FLT-00233,TRP-00233,Hollanda,Ankara,Pegasus,2025-09-22 14:00,24,765.58
+FLT-00234,TRP-00234,İngiltere,İstanbul,Turkish Airlines,2025-04-06 16:00,0,1274.16
+FLT-00235,TRP-00235,Hollanda,İstanbul,Turkish Airlines,2025-04-16 08:00,132,345.37
+FLT-00236,TRP-00236,Rusya,Ankara,AJet,2025-04-06 15:00,0,922.01
+FLT-00237,TRP-00237,İngiltere,Antalya,Turkish Airlines,2025-03-14 17:00,0,453.22
+FLT-00238,TRP-00238,Fransa,Antalya,SunExpress,2025-11-22 08:00,0,1443.84
+FLT-00239,TRP-00239,Suudi Arabistan,İstanbul,Lufthansa,2025-03-14 16:00,99,585.8
+FLT-00240,TRP-00240,Suudi Arabistan,Antalya,Pegasus,2025-09-25 16:00,0,1159.63
+FLT-00241,TRP-00241,İngiltere,İstanbul,Lufthansa,2025-09-06 18:00,170,861.19
+FLT-00242,TRP-00242,Fransa,Antalya,SunExpress,2025-03-11 14:00,264,899.91
+FLT-00243,TRP-00243,Rusya,Antalya,SunExpress,2025-11-14 10:00,54,827.09
+FLT-00244,TRP-00244,Fransa,İzmir,AJet,2025-11-26 18:00,0,993.11
+FLT-00245,TRP-00245,İngiltere,İstanbul,AJet,2025-12-27 17:00,19,827.57
+FLT-00246,TRP-00246,Polonya,İzmir,AJet,2025-06-11 10:00,0,591.14
+FLT-00247,TRP-00247,İngiltere,Antalya,SunExpress,2025-05-12 14:00,0,1242.79
+FLT-00248,TRP-00248,Fransa,Antalya,SunExpress,2025-02-23 12:00,17,751.06
+FLT-00249,TRP-00249,Polonya,İzmir,Pegasus,2025-12-16 12:00,0,714.03
+FLT-00250,TRP-00250,Rusya,Ankara,AJet,2025-11-22 14:00,0,384.21
+FLT-00251,TRP-00251,İspanya,Ankara,Lufthansa,2025-03-17 09:00,186,429
+FLT-00252,TRP-00252,İtalya,Antalya,Lufthansa,2025-07-17 11:00,28,346.54
+FLT-00253,TRP-00253,Rusya,İstanbul,Lufthansa,2025-04-15 14:00,0,858.46
+FLT-00254,TRP-00254,Fransa,İstanbul,Pegasus,2025-02-01 10:00,0,482.56
+FLT-00255,TRP-00255,Almanya,Antalya,Turkish Airlines,2025-02-10 13:00,0,377.86
+FLT-00256,TRP-00256,Almanya,Antalya,AJet,2025-09-18 11:00,0,310.5
+FLT-00257,TRP-00257,İngiltere,İstanbul,SunExpress,2025-12-02 11:00,215,441.76
+FLT-00258,TRP-00258,İngiltere,Ankara,SunExpress,2025-01-07 09:00,24,718.09
+FLT-00259,TRP-00259,Polonya,İstanbul,Pegasus,2025-06-15 08:00,32,334.25
+FLT-00260,TRP-00260,Almanya,İstanbul,Turkish Airlines,2025-01-11 15:00,11,674.08
+FLT-00261,TRP-00261,Suudi Arabistan,Ankara,AJet,2025-06-17 13:00,10,1059.05
+FLT-00262,TRP-00262,Rusya,İstanbul,Turkish Airlines,2025-04-03 10:00,0,489.42
+FLT-00263,TRP-00263,Fransa,İstanbul,Lufthansa,2025-08-17 08:00,0,470.5
+FLT-00264,TRP-00264,İngiltere,İstanbul,SunExpress,2025-11-18 16:00,0,850.32
+FLT-00265,TRP-00265,İngiltere,İzmir,SunExpress,2025-03-23 18:00,0,329.05
+FLT-00266,TRP-00266,Rusya,Antalya,SunExpress,2025-08-15 16:00,84,390.99
+FLT-00267,TRP-00267,Almanya,Antalya,SunExpress,2025-06-02 11:00,0,720.71
+FLT-00268,TRP-00268,Almanya,İstanbul,Turkish Airlines,2025-07-24 17:00,235,425.14
+FLT-00269,TRP-00269,Suudi Arabistan,İzmir,Turkish Airlines,2025-07-23 10:00,21,1283.29
+FLT-00270,TRP-00270,Suudi Arabistan,İstanbul,AJet,2025-07-05 17:00,18,458.27
+FLT-00271,TRP-00271,İtalya,İstanbul,AJet,2025-06-15 11:00,0,350.85
+FLT-00272,TRP-00272,Fransa,İzmir,SunExpress,2025-03-24 08:00,16,456.22
+FLT-00273,TRP-00273,Fransa,İstanbul,Lufthansa,2025-06-02 17:00,28,484.1
+FLT-00274,TRP-00274,Rusya,Antalya,SunExpress,2025-10-19 09:00,0,1348.92
+FLT-00275,TRP-00275,BAE,İzmir,Lufthansa,2025-04-23 10:00,0,498.49
+FLT-00276,TRP-00276,İngiltere,İzmir,Pegasus,2025-05-27 18:00,0,820.6
+FLT-00277,TRP-00277,Rusya,İstanbul,Pegasus,2025-11-03 12:00,26,467.8
+FLT-00278,TRP-00278,İngiltere,Ankara,AJet,2025-06-16 09:00,0,1318.56
+FLT-00279,TRP-00279,Fransa,İstanbul,Pegasus,2025-12-04 10:00,188,456.94
+FLT-00280,TRP-00280,İngiltere,İstanbul,Pegasus,2025-12-22 12:00,0,669.79
+FLT-00281,TRP-00281,İspanya,Ankara,Turkish Airlines,2025-07-14 11:00,0,366.69
+FLT-00282,TRP-00282,Almanya,İstanbul,Turkish Airlines,2025-06-02 10:00,0,790.78
+FLT-00283,TRP-00283,İspanya,İstanbul,AJet,2025-01-25 08:00,0,756.73
+FLT-00284,TRP-00284,Almanya,Ankara,Lufthansa,2025-05-09 15:00,0,419.26
+FLT-00285,TRP-00285,Rusya,İstanbul,SunExpress,2025-11-03 14:00,0,415.16
+FLT-00286,TRP-00286,Hollanda,İstanbul,AJet,2025-11-13 18:00,0,712.24
+FLT-00287,TRP-00287,Suudi Arabistan,İstanbul,Pegasus,2025-08-05 18:00,0,1168.88
+FLT-00288,TRP-00288,Almanya,Antalya,Lufthansa,2025-06-26 11:00,0,614.02
+FLT-00289,TRP-00289,Hollanda,İstanbul,Pegasus,2025-06-27 16:00,0,296.06
+FLT-00290,TRP-00290,Almanya,Antalya,AJet,2025-06-08 12:00,0,585.81
+FLT-00291,TRP-00291,Almanya,İstanbul,AJet,2025-05-07 11:00,0,315.12
+FLT-00292,TRP-00292,İngiltere,İzmir,SunExpress,2025-03-21 15:00,0,477.22
+FLT-00293,TRP-00293,Almanya,İstanbul,Pegasus,2025-05-02 10:00,0,667.19
+FLT-00294,TRP-00294,Suudi Arabistan,İstanbul,Turkish Airlines,2025-03-25 14:00,0,1662.79
+FLT-00295,TRP-00295,Hollanda,İstanbul,Lufthansa,2025-09-06 15:00,74,1075.44
+FLT-00296,TRP-00296,İngiltere,İstanbul,SunExpress,2025-10-19 09:00,0,800.33
+FLT-00297,TRP-00297,Suudi Arabistan,İstanbul,AJet,2025-08-22 09:00,21,1162.22
+FLT-00298,TRP-00298,İngiltere,Antalya,SunExpress,2025-04-15 11:00,45,686.02
+FLT-00299,TRP-00299,BAE,Ankara,AJet,2025-06-15 18:00,17,909.88
+FLT-00300,TRP-00300,İngiltere,İstanbul,AJet,2025-07-13 08:00,0,1110.41

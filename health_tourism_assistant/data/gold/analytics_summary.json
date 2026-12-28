@@ -1,0 +1,203 @@
+{
+  "scale": "small",
+  "generatedAt": "2026-12-27T23:43:29.370Z",
+  "kpis": {
+    "totalPatients": 300,
+    "totalClinics": 24,
+    "totalHotels": 30,
+    "avgTripCostEur": 6169.8,
+    "avgSatisfaction": 4.34,
+    "totalTrips": 300
+  },
+  "byCountry": [
+    {
+      "country": "Almanya",
+      "count": 61,
+      "avgCost": 5749.87
+    },
+    {
+      "country": "İngiltere",
+      "count": 50,
+      "avgCost": 6555.83
+    },
+    {
+      "country": "Suudi Arabistan",
+      "count": 37,
+      "avgCost": 6807.54
+    },
+    {
+      "country": "Rusya",
+      "count": 28,
+      "avgCost": 5834.15
+    },
+    {
+      "country": "Fransa",
+      "count": 26,
+      "avgCost": 6027.33
+    },
+    {
+      "country": "İtalya",
+      "count": 24,
+      "avgCost": 5934.03
+    },
+    {
+      "country": "Hollanda",
+      "count": 22,
+      "avgCost": 6014.14
+    },
+    {
+      "country": "İspanya",
+      "count": 20,
+      "avgCost": 6309.23
+    },
+    {
+      "country": "BAE",
+      "count": 17,
+      "avgCost": 5779.2
+    },
+    {
+      "country": "Polonya",
+      "count": 15,
+      "avgCost": 6753.4
+    }
+  ],
+  "byTreatment": [
+    {
+      "treatment_type": "Diş Tedavisi",
+      "count": 73,
+      "avgCost": 6263.27
+    },
+    {
+      "treatment_type": "Saç Ekimi",
+      "count": 60,
+      "avgCost": 4718.42
+    },
+    {
+      "treatment_type": "Estetik Cerrahi",
+      "count": 45,
+      "avgCost": 8112.93
+    },
+    {
+      "treatment_type": "Göz Tedavisi",
+      "count": 41,
+      "avgCost": 5483.49
+    },
+    {
+      "treatment_type": "Check-Up Paketi",
+      "count": 28,
+      "avgCost": 3793.2
+    },
+    {
+      "treatment_type": "Termal ve Fizik Tedavi",
+      "count": 27,
+      "avgCost": 5981.39
+    },
+    {
+      "treatment_type": "Ortopedi",
+      "count": 26,
+      "avgCost": 9730.9
+    }
+  ],
+  "byCity": [
+    {
+      "city": "Ankara",
+      "count": 43,
+      "avgCost": 6613.18
+    },
+    {
+      "city": "İstanbul",
+      "count": 124,
+      "avgCost": 6487.72
+    },
+    {
+      "city": "İzmir",
+      "count": 54,
+      "avgCost": 6324.95
+    },
+    {
+      "city": "Antalya",
+      "count": 79,
+      "avgCost": 5323.39
+    }
+  ],
+  "bySeason": [
+    {
+      "season": "İlkbahar",
+      "count": 83
+    },
+    {
+      "season": "Yaz",
+      "count": 92
+    },
+    {
+      "season": "Sonbahar",
+      "count": 77
+    },
+    {
+      "season": "Kış",
+      "count": 48
+    }
+  ],
+  "byExpenseCategory": [
+    {
+      "category": "Tedavi",
+      "totalEur": 1069099.11,
+      "avgEur": 3563.66,
+      "sharePct": 57.8
+    },
+    {
+      "category": "Otel",
+      "totalEur": 339124.7,
+      "avgEur": 1130.42,
+      "sharePct": 18.3
+    },
+    {
+      "category": "Uçak",
+      "totalEur": 208919.82,
+      "avgEur": 696.4,
+      "sharePct": 11.3
+    },
+    {
+      "category": "Yemek ve Diğer",
+      "totalEur": 190006.38,
+      "avgEur": 633.35,
+      "sharePct": 10.3
+    },
+    {
+      "category": "Transfer",
+      "totalEur": 43789.23,
+      "avgEur": 145.96,
+      "sharePct": 2.4
+    }
+  ],
+  "flightDelays": [
+    {
+      "bucket": "Zamanında (0 dk)",
+      "count": 185,
+      "avgDelay": 0
+    },
+    {
+      "bucket": "Kısa (1-44 dk)",
+      "count": 62,
+      "avgDelay": 26.7
+    },
+    {
+      "bucket": "Orta (45-119 dk)",
+      "count": 31,
+      "avgDelay": 79.5
+    },
+    {
+      "bucket": "Kritik (120+ dk)",
+      "count": 22,
+      "avgDelay": 192.1
+    }
+  ],
+  "insights": {
+    "country": "En fazla hasta %20 pay ile Almanya (61 seyahat) üzerinden gelmektedir.",
+    "treatment": "En çok tercih edilen branş Diş Tedavisi (73 işlem, ort. €6.263,27) olmuştur.",
+    "city": "Ortalama maliyet en yüksek Ankara (€6.613,18), en ekonomik Antalya (€5.323,39) olarak hesaplanmıştır.",
+    "season": "En yüksek hasta yoğunluğu Yaz mevsiminde (92 seyahat) gözlemlenmiştir.",
+    "expense": "Toplam bütçenin en büyük kalemi %57.8 pay ile Tedavi harcamalarıdır.",
+    "delay": "Uçuşların %61.7'i zamanında gerçekleşirken, %7.3'i 120 dk üzeri kritik gecikme yaşamıştır."
+  }
+}
