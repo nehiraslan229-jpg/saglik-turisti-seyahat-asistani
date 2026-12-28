@@ -1,6 +1,7 @@
 import { ArrowRight, Building2, Info, ShieldAlert } from 'lucide-react';
 import type { AnalyticsSummary, PageId } from '../types.ts';
 import { formatEur, formatNumber } from '../utils/format.ts';
+import { trAcademicNotice, useLang } from '../i18n.tsx';
 
 interface HomeSectionProps {
   academicNotice: string;
@@ -12,7 +13,9 @@ const HERO_IMG = '/src/assets/images/hero_health_istanbul_1798414761333.jpg';
 const CLINIC_IMG = '/src/assets/images/clinic_modern_interior_1798414761079.jpg';
 const HOTEL_IMG = '/src/assets/images/hotel_serenity_suite_1798414761316.jpg';
 
-export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSectionProps) {
+export function HomeSection({ analytics, onNavigate }: HomeSectionProps) {
+  const { lang } = useLang();
+  const isEn = lang === 'en';
   const { kpis } = analytics;
 
   return (
@@ -20,7 +23,7 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
       {/* Sleek academic notice banner */}
       <div className="flex items-start gap-3 rounded-xl border border-amber-500/25 bg-amber-500/[0.08] px-4 py-3 text-[13px] leading-relaxed text-amber-800 backdrop-blur-md dark:border-amber-400/20 dark:bg-amber-400/[0.06] dark:text-amber-200/95">
         <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-amber-500 dark:text-amber-400" />
-        <p>{academicNotice}</p>
+        <p>{trAcademicNotice(lang)}</p>
       </div>
 
       {/* Hero Split */}
@@ -28,20 +31,19 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
         <div className="flex flex-col justify-between gap-8 p-7 sm:p-10 lg:col-span-6">
           <div className="space-y-5">
             <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-400">
-              <span>Sağlık Bilgi Sistemleri</span>
+              <span>{isEn ? 'Health Information Systems' : 'Sağlık Bilgi Sistemleri'}</span>
               <span aria-hidden="true">·</span>
-              <span>Büyük Veri Projesi</span>
+              <span>{isEn ? 'Big Data Project' : 'Büyük Veri Projesi'}</span>
               <span aria-hidden="true">·</span>
-              <span>Sentetik Veri Seti</span>
+              <span>{isEn ? 'Synthetic Dataset' : 'Sentetik Veri Seti'}</span>
             </div>
             <h1 className="text-3xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-[2.5rem] sm:leading-[1.1]">
-              Sağlık Turisti Seyahat Asistanı
+              {isEn ? 'Health Tourist Travel Assistant' : 'Sağlık Turisti Seyahat Asistanı'}
             </h1>
             <p className="max-w-xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
-              Hoş geldiniz. Bu platform, Türkiye’ye sağlık turizmi amacıyla gelen yabancı
-              hastaların ülke, tedavi türü, bütçe, tarih ve öncelik tercihlerine göre en uygun
-              sentetik klinik ve otelleri önerir; tahmini maliyeti hesaplar ve gün gün seyahat
-              planı oluşturur.
+              {isEn
+                ? 'Welcome. This platform recommends the most suitable synthetic clinics and hotels in Türkiye based on country, treatment type, budget, dates, and priorities; estimates travel costs and builds a day-by-day itinerary.'
+                : 'Hoş geldiniz. Bu platform, Türkiye’ye sağlık turizmi amacıyla gelen yabancı hastaların ülke, tedavi türü, bütçe, tarih ve öncelik tercihlerine göre en uygun sentetik klinik ve otelleri önerir; tahmini maliyeti hesaplar ve gün gün seyahat planı oluşturur.'}
             </p>
           </div>
 
@@ -51,7 +53,7 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
               onClick={() => onNavigate('planning')}
               className="inline-flex min-h-[44px] items-center gap-2.5 rounded-lg bg-emerald-600 px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:bg-emerald-500 whitespace-nowrap shrink-0"
             >
-              <span>Seyahat planı oluştur</span>
+              <span>{isEn ? 'Create travel plan' : 'Seyahat planı oluştur'}</span>
               <ArrowRight className="h-4 w-4" />
             </button>
             <button
@@ -59,7 +61,7 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
               onClick={() => onNavigate('quality')}
               className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-slate-300/80 bg-white/60 px-5 py-2.5 text-sm font-medium text-slate-800 transition-colors duration-150 hover:border-emerald-500/40 hover:bg-white dark:border-white/[0.12] dark:bg-white/[0.04] dark:text-slate-100 dark:hover:border-emerald-400/40 dark:hover:bg-white/[0.08] whitespace-nowrap shrink-0"
             >
-              <span>Medallion veri kalitesi</span>
+              <span>{isEn ? 'Medallion data quality' : 'Medallion veri kalitesi'}</span>
             </button>
           </div>
         </div>
@@ -67,7 +69,11 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
         <div className="relative min-h-[260px] bg-gradient-to-br from-[#0B2229] to-[#0E3F3D] lg:col-span-6 lg:min-h-full">
           <img
             src={HERO_IMG}
-            alt="İstanbul Boğazı manzaralı modern sağlık turizmi terası"
+            alt={
+              isEn
+                ? 'Modern medical tourism terrace overlooking Istanbul Bosphorus'
+                : 'İstanbul Boğazı manzaralı modern sağlık turizmi terası'
+            }
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover"
           />
@@ -83,27 +89,29 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
       <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {[
           {
-            label: 'Toplam hasta sayısı',
+            label: isEn ? 'Total patients' : 'Toplam hasta sayısı',
             value: formatNumber(kpis.totalPatients),
-            sub: 'Silver katmanında doğrulanan',
+            sub: isEn ? 'Validated in Silver layer' : 'Silver katmanında doğrulanan',
             accent: 'text-slate-900 dark:text-white',
           },
           {
-            label: 'Toplam klinik sayısı',
+            label: isEn ? 'Total clinics' : 'Toplam klinik sayısı',
             value: formatNumber(kpis.totalClinics),
-            sub: '4 şehir · 7 tedavi branşı',
+            sub: isEn ? '4 cities · 7 specialties' : '4 şehir · 7 tedavi branşı',
             accent: 'text-slate-900 dark:text-white',
           },
           {
-            label: 'Toplam otel sayısı',
+            label: isEn ? 'Total hotels' : 'Toplam otel sayısı',
             value: formatNumber(kpis.totalHotels),
-            sub: '3, 4 ve 5 yıldızlı sentetik',
+            sub: isEn ? '3, 4 & 5-star synthetic' : '3, 4 ve 5 yıldızlı sentetik',
             accent: 'text-slate-900 dark:text-white',
           },
           {
-            label: 'Ortalama seyahat maliyeti',
+            label: isEn ? 'Average trip cost' : 'Ortalama seyahat maliyeti',
             value: formatEur(kpis.avgTripCostEur),
-            sub: `${formatNumber(kpis.totalTrips)} seyahat ortalaması`,
+            sub: isEn
+              ? `Average of ${formatNumber(kpis.totalTrips)} trips`
+              : `${formatNumber(kpis.totalTrips)} seyahat ortalaması`,
             accent: 'text-emerald-700 dark:text-emerald-400',
           },
         ].map((kpi) => (
@@ -131,7 +139,7 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
           <div className="aspect-[16/9] overflow-hidden bg-slate-900/40">
             <img
               src={CLINIC_IMG}
-              alt="Aydınlık modern klinik karşılama alanı"
+              alt={isEn ? 'Bright modern clinic reception area' : 'Aydınlık modern klinik karşılama alanı'}
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
             />
@@ -139,14 +147,15 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
           <div className="p-6">
             <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
               <Building2 className="h-3.5 w-3.5 text-emerald-500" />
-              <span>Öneri Motoru</span>
+              <span>{isEn ? 'Recommendation Engine' : 'Öneri Motoru'}</span>
             </div>
             <h2 className="mt-2 text-lg font-semibold text-slate-900 dark:text-white">
-              Klinik ve otel eşleştirme
+              {isEn ? 'Clinic and hotel matching' : 'Klinik ve otel eşleştirme'}
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              Bütçe, dil, yakınlık ve memnuniyet önceliklerinize göre en uygun 3 sentetik klinik
-              ve 3 otel ağırlıklı puanlama ile gerekçeleriyle sıralanır.
+              {isEn
+                ? 'Top 3 synthetic clinics and 3 hotels are ranked with transparent reasons based on your budget, language, proximity, and satisfaction priorities.'
+                : 'Bütçe, dil, yakınlık ve memnuniyet önceliklerinize göre en uygun 3 sentetik klinik ve 3 otel ağırlıklı puanlama ile gerekçeleriyle sıralanır.'}
             </p>
           </div>
         </button>
@@ -159,7 +168,11 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
           <div className="aspect-[16/9] overflow-hidden bg-slate-900/40">
             <img
               src={HOTEL_IMG}
-              alt="Sakin ve konforlu sağlık turizmi konaklama odası"
+              alt={
+                isEn
+                  ? 'Calm and comfortable medical tourism hotel suite'
+                  : 'Sakin ve konforlu sağlık turizmi konaklama odası'
+              }
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
             />
@@ -174,11 +187,12 @@ export function HomeSection({ academicNotice, analytics, onNavigate }: HomeSecti
               <span className="text-[#EAB308]">Gold</span>
             </div>
             <h2 className="mt-2 text-lg font-semibold text-slate-900 dark:text-white">
-              Uçtan uca büyük veri mimarisi
+              {isEn ? 'End-to-end Big Data architecture' : 'Uçtan uca büyük veri mimarisi'}
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              9 sentetik tablo ham CSV/JSON katmanından temizlenir, kalite raporuna aktarılır,
-              maliyet tahmin modeli eğitilir ve canlı uçuş gecikmeleri takip edilir.
+              {isEn
+                ? '9 synthetic tables are cleaned from the raw layer into quality reports, used to train a cost prediction model, and paired with live flight delay monitoring.'
+                : '9 sentetik tablo ham CSV/JSON katmanından temizlenir, kalite raporuna aktarılır, maliyet tahmin modeli eğitilir ve canlı uçuş gecikmeleri takip edilir.'}
             </p>
           </div>
         </button>

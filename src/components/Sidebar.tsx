@@ -14,6 +14,7 @@ import {
   X,
 } from 'lucide-react';
 import type { PageId } from '../types.ts';
+import { NAV_GROUP_LABELS, PAGE_TITLES_BY_LANG, useLang } from '../i18n.tsx';
 
 interface SidebarProps {
   activePage: PageId;
@@ -25,35 +26,36 @@ interface SidebarProps {
 }
 
 const NAV_GROUPS: {
-  label: string;
-  items: { id: PageId; title: string; icon: typeof Home }[];
+  key: 'general' | 'assistant' | 'bigdata';
+  items: { id: PageId; icon: typeof Home }[];
 }[] = [
   {
-    label: 'Genel',
-    items: [{ id: 'home', title: 'Ana Sayfa', icon: Home }],
+    key: 'general',
+    items: [{ id: 'home', icon: Home }],
   },
   {
-    label: 'Seyahat Asistanı',
+    key: 'assistant',
     items: [
-      { id: 'planning', title: 'Seyahat Planlama', icon: Compass },
-      { id: 'recommendations', title: 'Klinik ve Otel Önerileri', icon: Building2 },
-      { id: 'costs', title: 'Maliyet Hesaplama', icon: Wallet },
-      { id: 'itinerary', title: 'Günlük Seyahat Planı', icon: CalendarDays },
+      { id: 'planning', icon: Compass },
+      { id: 'recommendations', icon: Building2 },
+      { id: 'costs', icon: Wallet },
+      { id: 'itinerary', icon: CalendarDays },
     ],
   },
   {
-    label: 'Büyük Veri ve Analitik',
+    key: 'bigdata',
     items: [
-      { id: 'analytics', title: 'Büyük Veri Analiz Paneli', icon: BarChart3 },
-      { id: 'ml', title: 'Makine Öğrenmesi', icon: BrainCircuit },
-      { id: 'streaming', title: 'Canlı Durum Paneli', icon: Activity },
-      { id: 'quality', title: 'Veri Kalitesi', icon: Database },
-      { id: 'admin', title: 'Yönetici Paneli', icon: LayoutDashboard },
+      { id: 'analytics', icon: BarChart3 },
+      { id: 'ml', icon: BrainCircuit },
+      { id: 'streaming', icon: Activity },
+      { id: 'quality', icon: Database },
+      { id: 'admin', icon: LayoutDashboard },
     ],
   },
 ];
 
 export function BrandMark({ compact = false }: { compact?: boolean }) {
+  const { lang } = useLang();
   return (
     <div className="flex items-center gap-3 min-w-0">
       <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-emerald-500/30 bg-emerald-500/12 text-emerald-600 dark:text-emerald-400">
@@ -65,10 +67,10 @@ export function BrandMark({ compact = false }: { compact?: boolean }) {
       {!compact && (
         <div className="min-w-0">
           <div className="truncate text-[13.5px] font-semibold tracking-tight text-slate-900 dark:text-slate-100">
-            Sağlık Turisti
+            {lang === 'en' ? 'Health Tourist' : 'Sağlık Turisti'}
           </div>
           <div className="truncate text-[11px] text-slate-500 dark:text-slate-400">
-            Seyahat Asistanı
+            {lang === 'en' ? 'Travel Assistant' : 'Seyahat Asistanı'}
           </div>
         </div>
       )}
@@ -84,6 +86,10 @@ export function Sidebar({
   collapsed,
   onToggleCollapse,
 }: SidebarProps) {
+  const { lang } = useLang();
+  const pageTitles = PAGE_TITLES_BY_LANG[lang];
+  const groupLabels = NAV_GROUP_LABELS[lang];
+
   const renderNav = (isCollapsed: boolean) => (
     <div className="flex h-full flex-col border-r border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-white/[0.08] dark:bg-[#091118]/90">
       <div
@@ -95,7 +101,7 @@ export function Sidebar({
         <button
           type="button"
           onClick={onCloseMobile}
-          aria-label="Menüyü kapat"
+          aria-label={lang === 'en' ? 'Close menu' : 'Menüyü kapat'}
           className="rounded-md p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/10 dark:hover:text-white lg:hidden"
         >
           <X className="h-4.5 w-4.5" />
@@ -104,24 +110,25 @@ export function Sidebar({
 
       <nav
         className="flex-1 space-y-5 overflow-y-auto px-2.5 py-5"
-        aria-label="Ana menü"
+        aria-label={lang === 'en' ? 'Main menu' : 'Ana menü'}
       >
         {NAV_GROUPS.map((group) => (
-          <div key={group.label}>
+          <div key={group.key}>
             {!isCollapsed && (
               <div className="mb-1.5 px-3 text-[11px] font-medium tracking-wide text-slate-400 dark:text-slate-500">
-                {group.label}
+                {groupLabels[group.key]}
               </div>
             )}
             <ul className="space-y-0.5">
               {group.items.map((item) => {
                 const Icon = item.icon;
                 const active = activePage === item.id;
+                const title = pageTitles[item.id];
                 return (
                   <li key={item.id}>
                     <button
                       type="button"
-                      title={isCollapsed ? item.title : undefined}
+                      title={isCollapsed ? title : undefined}
                       onClick={() => {
                         onSelect(item.id);
                         onCloseMobile();
@@ -134,7 +141,6 @@ export function Sidebar({
                           : 'text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.05] dark:hover:text-slate-100'
                       }`}
                     >
-                      {/* Active vertical accent indicator requested by user */}
                       <span
                         aria-hidden="true"
                         className={`absolute left-0 top-1/2 h-5 w-[3px] -translate-y-1/2 rounded-r-full transition-opacity ${
@@ -149,7 +155,7 @@ export function Sidebar({
                         }`}
                       />
                       {!isCollapsed && (
-                        <span className="truncate whitespace-nowrap">{item.title}</span>
+                        <span className="truncate whitespace-nowrap">{title}</span>
                       )}
                     </button>
                   </li>
@@ -164,12 +170,24 @@ export function Sidebar({
         <button
           type="button"
           onClick={onToggleCollapse}
-          aria-label={isCollapsed ? 'Menüyü genişlet' : 'Menüyü daralt'}
+          aria-label={
+            isCollapsed
+              ? lang === 'en'
+                ? 'Expand sidebar'
+                : 'Menüyü genişlet'
+              : lang === 'en'
+                ? 'Collapse sidebar'
+                : 'Menüyü daralt'
+          }
           className={`hidden w-full items-center rounded-lg py-2 text-xs font-medium text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.06] dark:hover:text-slate-100 lg:flex ${
             isCollapsed ? 'justify-center px-1' : 'justify-between px-3'
           }`}
         >
-          {!isCollapsed && <span className="whitespace-nowrap">Menüyü daralt</span>}
+          {!isCollapsed && (
+            <span className="whitespace-nowrap">
+              {lang === 'en' ? 'Collapse menu' : 'Menüyü daralt'}
+            </span>
+          )}
           {isCollapsed ? (
             <ChevronRight className="h-4 w-4" />
           ) : (
@@ -178,7 +196,9 @@ export function Sidebar({
         </button>
         {!isCollapsed && (
           <div className="mt-2 px-3 text-[11px] leading-relaxed text-slate-400 dark:text-slate-500">
-            Akademik proje · Sentetik veri seti
+            {lang === 'en'
+              ? 'Academic project · Synthetic dataset'
+              : 'Akademik proje · Sentetik veri seti'}
           </div>
         )}
       </div>

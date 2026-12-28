@@ -7,10 +7,12 @@ import {
   Menu,
   Moon,
   Printer,
+  QrCode,
   Sun,
   X,
 } from 'lucide-react';
 import { BrandMark, Sidebar } from './components/Sidebar.tsx';
+import { QrModal } from './components/QrModal.tsx';
 import { HomeSection } from './components/HomeSection.tsx';
 import {
   CostsSection,
@@ -38,19 +40,15 @@ import {
   ingestEventBatchInMemory,
   regenerateInMemory,
 } from './data/inMemoryPipeline.ts';
-
-const PAGE_TITLES: Record<PageId, string> = {
-  home: 'Ana Sayfa',
-  planning: 'Seyahat Planlama',
-  recommendations: 'Klinik ve Otel Önerileri',
-  costs: 'Maliyet Hesaplama',
-  itinerary: 'Günlük Seyahat Planı',
-  analytics: 'Büyük Veri Analiz Paneli',
-  ml: 'Makine Öğrenmesi',
-  streaming: 'Canlı Durum Paneli',
-  quality: 'Veri Kalitesi',
-  admin: 'Yönetici Paneli',
-};
+import {
+  PAGE_TITLES_BY_LANG,
+  trAcademicNotice,
+  trCountry,
+  trLanguage,
+  trPriority,
+  trTreatment,
+  useLang,
+} from './i18n.tsx';
 
 const DEFAULT_PLAN_INPUT: TravelPlanInput = {
   country: 'Almanya',
@@ -65,6 +63,8 @@ const DEFAULT_PLAN_INPUT: TravelPlanInput = {
 };
 
 export default function App() {
+  const { lang, setLang } = useLang();
+  const isEn = lang === 'en';
   const [activePage, setActivePage] = useState<PageId>('home');
   const [mobileOpen, setMobileOpen] = useState(false);
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
@@ -93,6 +93,7 @@ export default function App() {
   const [loadingPlan, setLoadingPlan] = useState(false);
   const [ingesting, setIngesting] = useState(false);
   const [regenerating, setRegenerating] = useState(false);
+  const [showQrModal, setShowQrModal] = useState(false);
   const [toast, setToast] = useState<{
     message: string;
     actionLabel?: string;
@@ -166,7 +167,11 @@ export default function App() {
         streaming: updated.streaming,
       }));
       setPlan(buildTravelPlanInMemory(planInput));
-      showToast('Sentetik veri seti ve metrikler güncellendi');
+      showToast(
+        isEn
+          ? 'Synthetic dataset and metrics updated'
+          : 'Sentetik veri seti ve metrikler güncellendi'
+      );
     } finally {
       setRegenerating(false);
     }
@@ -178,7 +183,9 @@ export default function App() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `veri_kalitesi_raporu_${data.quality.scale}.json`;
+    a.download = isEn
+      ? `data_quality_report_${data.quality.scale}.json`
+      : `veri_kalitesi_raporu_${data.quality.scale}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -187,22 +194,40 @@ export default function App() {
     if (!plan) return;
     const c = plan.clinics.find((x) => x.clinic_id === plan.selectedClinicId) || plan.clinics[0];
     const h = plan.hotels.find((x) => x.hotel_id === plan.selectedHotelId) || plan.hotels[0];
-    const text = [
-      'Sağlık Turisti Seyahat Asistanı — Aktif Plan Özeti',
-      `Ülke / Dil: ${plan.input.country} (${plan.input.language})`,
-      `Şehir / Tedavi: ${plan.input.city} · ${plan.input.treatment}`,
-      `Tarih: ${plan.input.startDate} – ${plan.input.endDate} (${plan.durationDays} gece, ${plan.input.companions} refakatçi)`,
-      `Seçili Klinik: ${c?.name || '—'} (€${Math.round(plan.cost.treatmentEur)})`,
-      `Seçili Otel: ${h?.name || '—'} (€${Math.round(plan.cost.hotelEur)})`,
-      `Toplam Tahmini Maliyet: €${Math.round(plan.cost.totalEur)} (Bütçe: €${Math.round(plan.cost.budgetEur)})`,
-      `ML Tahmini: €${Math.round(plan.cost.mlPredictedEur)}`,
-      'Not: Tüm veriler sentetiktir. Bu plan tıbbi tavsiye değildir.',
-    ].join('\n');
+    const text = isEn
+      ? [
+          'Medical Tourist Travel Assistant — Active Plan Summary',
+          `Country / Language: ${trCountry(plan.input.country, 'en')} (${trLanguage(plan.input.language, 'en')})`,
+          `City / Treatment: ${plan.input.city} · ${trTreatment(plan.input.treatment, 'en')}`,
+          `Dates: ${plan.input.startDate} – ${plan.input.endDate} (${plan.durationDays} nights, ${plan.input.companions} companions)`,
+          `Selected Clinic: ${c?.name || '—'} (€${Math.round(plan.cost.treatmentEur)})`,
+          `Selected Hotel: ${h?.name || '—'} (€${Math.round(plan.cost.hotelEur)})`,
+          `Total Estimated Cost: €${Math.round(plan.cost.totalEur)} (Budget: €${Math.round(plan.cost.budgetEur)})`,
+          `ML Estimate: €${Math.round(plan.cost.mlPredictedEur)}`,
+          'Note: All data is synthetic. This plan is not medical advice.',
+        ].join('\n')
+      : [
+          'Sağlık Turisti Seyahat Asistanı — Aktif Plan Özeti',
+          `Ülke / Dil: ${plan.input.country} (${plan.input.language})`,
+          `Şehir / Tedavi: ${plan.input.city} · ${plan.input.treatment}`,
+          `Tarih: ${plan.input.startDate} – ${plan.input.endDate} (${plan.durationDays} gece, ${plan.input.companions} refakatçi)`,
+          `Seçili Klinik: ${c?.name || '—'} (€${Math.round(plan.cost.treatmentEur)})`,
+          `Seçili Otel: ${h?.name || '—'} (€${Math.round(plan.cost.hotelEur)})`,
+          `Toplam Tahmini Maliyet: €${Math.round(plan.cost.totalEur)} (Bütçe: €${Math.round(plan.cost.budgetEur)})`,
+          `ML Tahmini: €${Math.round(plan.cost.mlPredictedEur)}`,
+          'Not: Tüm veriler sentetiktir. Bu plan tıbbi tavsiye değildir.',
+        ].join('\n');
     try {
       await navigator.clipboard.writeText(text);
-      showToast('Aktif plan özeti panoya kopyalandı');
+      showToast(
+        isEn ? 'Active plan summary copied to clipboard' : 'Aktif plan özeti panoya kopyalandı'
+      );
     } catch {
-      showToast('Özet metni kopyalanamadı; tarayıcı iznini kontrol edin.');
+      showToast(
+        isEn
+          ? 'Could not copy summary; check browser clipboard permissions.'
+          : 'Özet metni kopyalanamadı; tarayıcı iznini kontrol edin.'
+      );
     }
   };
 
@@ -224,7 +249,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
-              aria-label="Menüyü aç"
+              aria-label={isEn ? 'Open menu' : 'Menüyü aç'}
               className="rounded-lg p-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/[0.08] lg:hidden"
             >
               <Menu className="h-5 w-5" />
@@ -232,13 +257,18 @@ export default function App() {
             <div className="lg:hidden">
               <BrandMark compact />
             </div>
-            <nav className="flex min-w-0 items-center gap-2 text-[13px]" aria-label="Konum yolu">
+            <nav
+              className="flex min-w-0 items-center gap-2 text-[13px]"
+              aria-label={isEn ? 'Breadcrumb' : 'Konum yolu'}
+            >
               <span className="hidden text-slate-500 dark:text-slate-400 sm:inline whitespace-nowrap shrink-0">
-                Sağlık Turisti Seyahat Asistanı
+                {isEn
+                  ? 'Medical Tourist Travel Assistant'
+                  : 'Sağlık Turisti Seyahat Asistanı'}
               </span>
               <span className="hidden text-slate-300 dark:text-slate-600 sm:inline">/</span>
               <span className="truncate font-semibold text-slate-900 dark:text-slate-100 whitespace-nowrap">
-                {PAGE_TITLES[activePage]}
+                {PAGE_TITLES_BY_LANG[lang][activePage]}
               </span>
             </nav>
           </div>
@@ -249,7 +279,15 @@ export default function App() {
               onClick={() => setShowPlanSummary((v) => !v)}
               disabled={!plan}
               aria-pressed={showPlanSummary}
-              title={showPlanSummary ? 'Aktif plan özetini gizle' : 'Aktif plan özetini göster'}
+              title={
+                showPlanSummary
+                  ? isEn
+                    ? 'Hide active plan summary'
+                    : 'Aktif plan özetini gizle'
+                  : isEn
+                    ? 'Show active plan summary'
+                    : 'Aktif plan özetini göster'
+              }
               className={`relative inline-flex h-9 cursor-pointer items-center gap-2 rounded-lg border px-3 text-xs font-medium transition-colors disabled:opacity-50 whitespace-nowrap shrink-0 ${
                 showPlanSummary
                   ? 'border-emerald-500/45 bg-emerald-500/12 text-emerald-700 dark:border-emerald-400/35 dark:bg-emerald-500/[0.12] dark:text-emerald-300'
@@ -257,10 +295,10 @@ export default function App() {
               }`}
             >
               <ClipboardList className="h-3.5 w-3.5" />
-              <span className="hidden md:inline">Plan Özeti</span>
+              <span className="hidden md:inline">{isEn ? 'Plan Summary' : 'Plan Özeti'}</span>
               {plan && (
                 <span
-                  aria-label="Aktif plan seçili"
+                  aria-label={isEn ? 'Active plan selected' : 'Aktif plan seçili'}
                   className="h-2 w-2 rounded-full bg-emerald-500"
                 />
               )}
@@ -270,18 +308,76 @@ export default function App() {
               type="button"
               onClick={handleDownloadJsonReport}
               disabled={!data?.quality}
-              title="Veri kalitesi JSON raporunu indir"
+              title={
+                isEn
+                  ? 'Download data quality JSON report'
+                  : 'Veri kalitesi JSON raporunu indir'
+              }
               className="inline-flex h-9 items-center gap-2 rounded-lg border border-slate-200/90 bg-white/80 px-3 text-xs font-medium text-slate-700 transition-colors hover:border-emerald-500/40 hover:text-emerald-700 disabled:opacity-50 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-200 dark:hover:border-emerald-400/40 dark:hover:text-emerald-300 whitespace-nowrap shrink-0"
             >
               <Download className="h-3.5 w-3.5" />
-              <span className="hidden md:inline">JSON Raporu</span>
+              <span className="hidden md:inline">{isEn ? 'JSON Report' : 'JSON Raporu'}</span>
             </button>
 
             <button
               type="button"
+              onClick={() => setShowQrModal(true)}
+              title={
+                isEn
+                  ? 'View and download project QR code'
+                  : 'Proje QR kodunu görüntüle ve indir'
+              }
+              aria-label={isEn ? 'Project QR code' : 'Proje QR kodu'}
+              className="inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-lg border border-slate-200/90 bg-white/80 px-3 text-xs font-medium text-slate-700 transition-colors hover:border-emerald-500/40 hover:text-emerald-700 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-200 dark:hover:border-emerald-400/40 dark:hover:text-emerald-300 whitespace-nowrap shrink-0"
+            >
+              <QrCode className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">QR</span>
+            </button>
+
+            <div
+              role="group"
+              aria-label={isEn ? 'Language switcher' : 'Dil seçimi'}
+              className="inline-flex h-9 items-center rounded-lg border border-slate-200/90 bg-white/80 p-0.5 dark:border-white/[0.1] dark:bg-white/[0.04] shrink-0"
+            >
+              {(['tr', 'en'] as const).map((code) => (
+                <button
+                  key={code}
+                  type="button"
+                  onClick={() => setLang(code)}
+                  aria-pressed={lang === code}
+                  title={code === 'tr' ? 'Türkçe' : 'English'}
+                  className={`inline-flex h-7 cursor-pointer items-center rounded-md px-2 text-[11px] font-semibold uppercase tracking-wide transition-colors ${
+                    lang === code
+                      ? 'bg-emerald-600 text-white shadow-xs'
+                      : 'text-slate-600 hover:text-emerald-700 dark:text-slate-300 dark:hover:text-emerald-300'
+                  }`}
+                >
+                  {code.toUpperCase()}
+                </button>
+              ))}
+            </div>
+
+            <button
+              type="button"
               onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-              aria-label={theme === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'}
-              title={theme === 'dark' ? 'Açık temaya geç' : 'Koyu temaya geç'}
+              aria-label={
+                theme === 'dark'
+                  ? isEn
+                    ? 'Switch to light theme'
+                    : 'Açık temaya geç'
+                  : isEn
+                    ? 'Switch to dark theme'
+                    : 'Koyu temaya geç'
+              }
+              title={
+                theme === 'dark'
+                  ? isEn
+                    ? 'Switch to light theme'
+                    : 'Açık temaya geç'
+                  : isEn
+                    ? 'Switch to dark theme'
+                    : 'Koyu temaya geç'
+              }
               className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/90 bg-white/80 text-slate-700 transition-colors hover:border-emerald-500/40 hover:text-emerald-700 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-200 dark:hover:border-emerald-400/40 dark:hover:text-emerald-300 shrink-0"
             >
               {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
@@ -292,7 +388,7 @@ export default function App() {
               onClick={() => setActivePage('planning')}
               className="inline-flex h-9 items-center rounded-lg bg-emerald-600 px-3.5 text-xs font-semibold text-white transition-colors hover:bg-emerald-500 whitespace-nowrap shrink-0"
             >
-              Yeni plan
+              {isEn ? 'New plan' : 'Yeni plan'}
             </button>
           </div>
         </header>
@@ -304,7 +400,7 @@ export default function App() {
                 <div className="ci-card no-print mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl px-4 py-2.5 text-xs">
                   <div className="flex min-w-0 flex-wrap items-center gap-x-2.5 gap-y-1 text-slate-600 dark:text-slate-300">
                     <span className="font-semibold text-emerald-600 dark:text-emerald-400 whitespace-nowrap">
-                      Aktif Plan Özeti
+                      {isEn ? 'Active Plan Summary' : 'Aktif Plan Özeti'}
                     </span>
                     <span aria-hidden="true" className="text-slate-300 dark:text-slate-600">
                       ·
@@ -325,8 +421,8 @@ export default function App() {
                       ·
                     </span>
                     <span className="font-mono font-semibold text-slate-900 dark:text-white tabular-nums whitespace-nowrap">
-                      €{Math.round(plan.cost.totalEur).toLocaleString('tr-TR')} / €
-                      {Math.round(plan.cost.budgetEur).toLocaleString('tr-TR')}
+                      €{Math.round(plan.cost.totalEur).toLocaleString(isEn ? 'en-US' : 'tr-TR')} / €
+                      {Math.round(plan.cost.budgetEur).toLocaleString(isEn ? 'en-US' : 'tr-TR')}
                     </span>
                   </div>
 
@@ -337,7 +433,7 @@ export default function App() {
                       className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-slate-200/80 bg-white/70 px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:border-emerald-500/40 hover:text-emerald-700 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-200 dark:hover:border-emerald-400/40 dark:hover:text-emerald-300 whitespace-nowrap"
                     >
                       <ClipboardCopy className="h-3 w-3" />
-                      <span>Özeti Kopyala</span>
+                      <span>{isEn ? 'Copy Summary' : 'Özeti Kopyala'}</span>
                     </button>
                     <button
                       type="button"
@@ -345,13 +441,13 @@ export default function App() {
                       className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-slate-200/80 bg-white/70 px-2.5 py-1 text-[11px] font-medium text-slate-700 hover:border-emerald-500/40 hover:text-emerald-700 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-200 dark:hover:border-emerald-400/40 dark:hover:text-emerald-300 whitespace-nowrap"
                     >
                       <Printer className="h-3 w-3" />
-                      <span>Yazdır</span>
+                      <span>{isEn ? 'Print' : 'Yazdır'}</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => setShowPlanSummary(false)}
-                      aria-label="Aktif plan özetini gizle"
-                      title="Gizle / Kapat"
+                      aria-label={isEn ? 'Hide active plan summary' : 'Aktif plan özetini gizle'}
+                      title={isEn ? 'Hide / Close' : 'Gizle / Kapat'}
                       className="inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-md border border-slate-200/80 bg-white/70 text-slate-500 transition-colors hover:border-amber-500/40 hover:text-slate-900 dark:border-white/[0.1] dark:bg-white/[0.04] dark:text-slate-400 dark:hover:border-white/25 dark:hover:text-white"
                     >
                       <X className="h-3.5 w-3.5" />
@@ -397,7 +493,11 @@ export default function App() {
                     const next = { ...planInput, priority };
                     setPlanInput(next);
                     void requestPlan(next);
-                    showToast(`“${priority}” senaryosu uygulandı`);
+                    showToast(
+                      isEn
+                        ? `“${trPriority(priority, 'en')}” scenario applied`
+                        : `“${priority}” senaryosu uygulandı`
+                    );
                   }}
                   theme={theme}
                 />
@@ -433,9 +533,7 @@ export default function App() {
               )}
 
               <footer className="mt-10 border-t border-slate-200/70 pt-4 text-[11.5px] leading-relaxed text-slate-500 dark:border-white/[0.06] dark:text-slate-500">
-                Bu uygulama Büyük Veri dersi kapsamında geliştirilmiş akademik bir projedir.
-                Kullanılan tüm klinik, otel, hasta ve uçuş verileri sentetiktir. Uygulama tıbbi
-                teşhis veya tedavi önerisi sunmaz.
+                {trAcademicNotice(lang)}
               </footer>
             </>
         </main>
@@ -464,13 +562,15 @@ export default function App() {
           <button
             type="button"
             onClick={() => setToast(null)}
-            aria-label="Bildirimi kapat"
+            aria-label={isEn ? 'Dismiss notification' : 'Bildirimi kapat'}
             className="shrink-0 rounded p-0.5 text-slate-400 hover:text-slate-700 dark:hover:text-white"
           >
             <X className="h-3.5 w-3.5" />
           </button>
         </div>
       )}
+
+      <QrModal open={showQrModal} onClose={() => setShowQrModal(false)} />
     </div>
   );
 }
