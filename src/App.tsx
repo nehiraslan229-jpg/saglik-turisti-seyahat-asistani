@@ -32,6 +32,12 @@ import type {
   PlanResponse,
   TravelPlanInput,
 } from './types.ts';
+import {
+  buildTravelPlanInMemory,
+  getBootstrapInMemory,
+  ingestEventBatchInMemory,
+  regenerateInMemory,
+} from './data/inMemoryPipeline.ts';
 
 const PAGE_TITLES: Record<PageId, string> = {
   home: 'Ana Sayfa',
@@ -79,13 +85,14 @@ export default function App() {
   useEffect(() => {
     window.localStorage.setItem('stsa-show-plan-summary', showPlanSummary ? '1' : '0');
   }, [showPlanSummary]);
-  const [data, setData] = useState<BootstrapResponse | null>(null);
+  const [data, setData] = useState<BootstrapResponse>(() => getBootstrapInMemory());
   const [planInput, setPlanInput] = useState<TravelPlanInput>(DEFAULT_PLAN_INPUT);
-  const [plan, setPlan] = useState<PlanResponse | null>(null);
+  const [plan, setPlan] = useState<PlanResponse>(() =>
+    buildTravelPlanInMemory(DEFAULT_PLAN_INPUT)
+  );
   const [loadingPlan, setLoadingPlan] = useState(false);
   const [ingesting, setIngesting] = useState(false);
   const [regenerating, setRegenerating] = useState(false);
-  const [error, setError] = useState<string | null>(null);
   const [toast, setToast] = useState<{
     message: string;
     actionLabel?: string;
@@ -120,7 +127,7 @@ export default function App() {
     window.localStorage.setItem('stsa-theme', theme);
   }, [theme]);
 
-  const requestPlan = async (
+  const requestPlan = (
     nextInput: TravelPlanInput,
     selectedClinicId?: string,
     selectedHotelId?: string,
@@ -128,93 +135,38 @@ export default function App() {
   ) => {
     setLoadingPlan(true);
     try {
-      const res = await fetch('/api/plan', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...nextInput,
-          selectedClinicId,
-          selectedHotelId,
-        }),
-      });
-      if (!res.ok) throw new Error('Plan hesaplanırken sunucu hatası oluştu.');
-      const json = (await res.json()) as PlanResponse;
-      setPlan(json);
+      const nextPlan = buildTravelPlanInMemory(nextInput, selectedClinicId, selectedHotelId);
+      setPlan(nextPlan);
       if (navigateToRecommendations) setActivePage('recommendations');
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'Beklenmeyen bir hata oluştu.');
     } finally {
       setLoadingPlan(false);
     }
   };
 
-  useEffect(() => {
-    let active = true;
-    (async () => {
-      try {
-        const res = await fetch('/api/bootstrap');
-        if (!res.ok) throw new Error('Veri katmanı yüklenemedi.');
-        const boot = (await res.json()) as BootstrapResponse;
-        if (!active) return;
-        setData(boot);
-        const pRes = await fetch('/api/plan', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(DEFAULT_PLAN_INPUT),
-        });
-        if (pRes.ok && active) {
-          setPlan((await pRes.json()) as PlanResponse);
-        }
-      } catch (e) {
-        if (active) {
-          setError(e instanceof Error ? e.message : 'Veri yüklenirken hata oluştu.');
-        }
-      }
-    })();
-    return () => {
-      active = false;
-    };
-  }, []);
-
-  const handleIngestBatch = async () => {
+  const handleIngestBatch = () => {
     setIngesting(true);
     try {
-      const res = await fetch('/api/streaming/ingest', { method: 'POST' });
-      if (!res.ok) throw new Error('Yeni olay paketi işlenemedi.');
-      const streaming = await res.json();
-      setData((prev) => (prev ? { ...prev, streaming } : prev));
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'Akış hatası oluştu.');
+      const streaming = ingestEventBatchInMemory();
+      setData((prev) => ({ ...prev, streaming }));
     } finally {
       setIngesting(false);
     }
   };
 
-  const handleRegenerate = async (scale: DatasetScale) => {
+  const handleRegenerate = (scale: DatasetScale) => {
     setRegenerating(true);
     try {
-      const res = await fetch('/api/admin/regenerate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ scale }),
-      });
-      if (!res.ok) throw new Error('Veri seti yeniden üretilemedi.');
-      const updated = await res.json();
-      setData((prev) =>
-        prev
-          ? {
-              ...prev,
-              meta: { ...prev.meta, scale: updated.scale },
-              analytics: updated.analytics,
-              mlMetrics: updated.mlMetrics,
-              quality: updated.quality,
-              streaming: updated.streaming,
-            }
-          : prev
-      );
-      await requestPlan(planInput);
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'Yeniden üretim hatası.');
+      const updated = regenerateInMemory(scale);
+      setData((prev) => ({
+        ...prev,
+        meta: { ...prev.meta, scale: updated.scale },
+        analytics: updated.analytics,
+        mlMetrics: updated.mlMetrics,
+        quality: updated.quality,
+        streaming: updated.streaming,
+      }));
+      setPlan(buildTravelPlanInMemory(planInput));
+      showToast('Sentetik veri seti ve metrikler güncellendi');
     } finally {
       setRegenerating(false);
     }
@@ -346,29 +298,6 @@ export default function App() {
         </header>
 
         <main className="mx-auto w-full max-w-[1320px] flex-1 px-4 py-6 sm:px-8 sm:py-8">
-          {error && (
-            <div className="mb-6 flex items-center justify-between rounded-xl border border-amber-500/35 bg-amber-500/10 px-4 py-3 text-sm text-amber-800 dark:text-amber-200">
-              <span>{error}</span>
-              <button
-                type="button"
-                onClick={() => setError(null)}
-                className="text-xs font-semibold underline"
-              >
-                Kapat
-              </button>
-            </div>
-          )}
-
-          {!data || !plan ? (
-            <div className="space-y-4">
-              <div className="ci-card h-44 animate-pulse rounded-2xl" />
-              <div className="grid gap-4 sm:grid-cols-4">
-                {[1, 2, 3, 4].map((k) => (
-                  <div key={k} className="ci-card h-24 animate-pulse rounded-xl" />
-                ))}
-              </div>
-            </div>
-          ) : (
             <>
               {/* Compact collapsible Active Plan Summary Strip */}
               {showPlanSummary && (
@@ -509,7 +438,6 @@ export default function App() {
                 teşhis veya tedavi önerisi sunmaz.
               </footer>
             </>
-          )}
         </main>
       </div>
 

@@ -35,6 +35,7 @@ import type {
   StreamingResponse,
 } from '../types.ts';
 import { formatEur, formatNumber } from '../utils/format.ts';
+import { predictSingleCostInMemory } from '../data/inMemoryPipeline.ts';
 
 function getChartTheme(theme: 'dark' | 'light') {
   return theme === 'dark'
@@ -328,16 +329,11 @@ export function MlSection({
   const [pred, setPred] = useState<{ predictedEur: number; baselineMeanEur: number } | null>(null);
   const [loading, setLoading] = useState(false);
 
-  const runPredict = async (e: React.FormEvent) => {
+  const runPredict = (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
     try {
-      const res = await fetch('/api/ml/predict', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      });
-      const data = await res.json();
+      const data = predictSingleCostInMemory(form);
       setPred(data);
     } finally {
       setLoading(false);
@@ -1297,9 +1293,9 @@ export function AdminSection({
         <strong className="text-slate-900 dark:text-slate-200">
           Çalışma ortamı şeffaflık notu:
         </strong>{' '}
-        Canlı web önizlemesi, disk üzerindeki gerçek sentetik CSV/JSON dosyalarını
-        (`health_tourism_assistant/data/`) işleyen Express + React + TypeScript motoruyla
-        çalışmaktadır. Yerel ortamda Java ve PySpark kurarak{' '}
+        Canlı web önizlemesi, harici bir API veya dosya çağrısı gerektirmeden doğrudan
+        tarayıcı belleğindeki (in-memory) sentetik veri motoruyla çalışmaktadır. Yerel ortamda
+        Java ve PySpark kurarak{' '}
         <span className="font-mono text-emerald-600 dark:text-emerald-400">
           health_tourism_assistant/app.py
         </span>{' '}
